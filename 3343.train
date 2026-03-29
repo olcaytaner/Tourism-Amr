@@ -1,0 +1,35 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/beğen" positionX="650" positionY="200"/>
+<Connection from="and" to="4/beğen" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="4/beğen" to="ben" with="ARG0"/>
+<Word name="1/yemek" positionX="650" positionY="300"/>
+<Connection from="4/beğen" to="1/yemek" with="location"/>
+<Word name="2/i" positionX="550" positionY="400"/>
+<Connection from="1/yemek" to="2/i" with="cond"/>
+<Word name="o" positionX="450" positionY="500"/>
+<Connection from="2/i" to="o" with="ARG0"/>
+<Word name="3/zeytinyağlı" positionX="750" positionY="300"/>
+<Connection from="4/beğen" to="3/zeytinyağlı" with="ARG1"/>
+<Word name="14/işte" positionX="750" positionY="200"/>
+<Connection from="and" to="14/işte" with="op2"/>
+<Word name="11/fakat" positionX="650" positionY="300"/>
+<Connection from="14/işte" to="11/fakat"/>
+<Word name="12/lezzet" positionX="750" positionY="300"/>
+<Connection from="14/işte" to="12/lezzet"/>
+<Word name="13/eh" positionX="850" positionY="300"/>
+<Connection from="14/işte" to="13/eh"/>
+<Word name="10/yap" positionX="850" positionY="200"/>
+<Connection from="and" to="10/yap" with="op3"/>
+<Word name="7/gün" positionX="750" positionY="300"/>
+<Connection from="10/yap" to="7/gün"/>
+<Word name="6/her" positionX="650" positionY="400"/>
+<Connection from="7/gün" to="6/her"/>
+<Word name="5/hemen" positionX="550" positionY="500"/>
+<Connection from="6/her" to="5/hemen" with="manner"/>
+<Word name="9/gün" positionX="850" positionY="300"/>
+<Connection from="10/yap" to="9/gün" with="ARG1"/>
+<Word name="8/ızgara" positionX="750" positionY="400"/>
+<Connection from="9/gün" to="8/ızgara" with="mod"/>
+</Amr>

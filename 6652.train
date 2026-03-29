@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/ol" positionX="750" positionY="100"/>
+<Word name="amr-unkown" positionX="650" positionY="200"/>
+<Connection from="2/ol" to="amr-unkown" with="cause"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="2/ol" to="o" with="domain"/>
+</Amr>

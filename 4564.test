@@ -1,0 +1,9 @@
+<Amr>
+<Word name="1/herkes" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="1/herkes" to="onlar" with="poss"/>
+<Word name="2/göre" positionX="750" positionY="200"/>
+<Connection from="1/herkes" to="2/göre"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="1/herkes" to="-" with="polarity"/>
+</Amr>

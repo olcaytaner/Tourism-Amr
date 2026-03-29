@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/iste 1/çok" positionX="750" positionY="100"/>
+<Word name="2/fatura" positionX="650" positionY="200"/>
+<Connection from="5/iste 1/çok" to="2/fatura" with="ARG1"/>
+<Word name="3/taraf" positionX="750" positionY="200"/>
+<Connection from="5/iste 1/çok" to="3/taraf" with="ARG1"/>
+<Word name="4/ilet" positionX="850" positionY="200"/>
+<Connection from="5/iste 1/çok" to="4/ilet" with="ARG1"/>
+</Amr>

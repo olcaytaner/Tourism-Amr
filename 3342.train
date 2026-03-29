@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/fena" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="4/fena" to="and" with="domain"/>
+<Word name="1/oda" positionX="550" positionY="300"/>
+<Connection from="and" to="1/oda" with="op1"/>
+<Word name="3/temizlik" positionX="650" positionY="300"/>
+<Connection from="and" to="3/temizlik" with="op2"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="4/fena" to="-" with="polarity"/>
+</Amr>

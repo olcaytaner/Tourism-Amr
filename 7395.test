@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/çalış" positionX="750" positionY="100"/>
+<Word name="1/ben" positionX="650" positionY="200"/>
+<Connection from="5/çalış" to="1/ben" with="ARG0"/>
+<Word name="4/değerlendir" positionX="750" positionY="200"/>
+<Connection from="5/çalış" to="4/değerlendir"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/değerlendir" to="o" with="ARG0"/>
+<Word name="2/bak" positionX="750" positionY="300"/>
+<Connection from="4/değerlendir" to="2/bak" with="manner"/>
+<Word name="3/araştır" positionX="850" positionY="300"/>
+<Connection from="4/değerlendir" to="3/araştır" with="manner"/>
+</Amr>

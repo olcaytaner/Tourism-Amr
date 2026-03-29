@@ -1,0 +1,31 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="9/de" positionX="650" positionY="200"/>
+<Connection from="and" to="9/de" with="op1"/>
+<Word name="1/misafir" positionX="550" positionY="300"/>
+<Connection from="9/de" to="1/misafir" with="ARG0"/>
+<Word name="4/şekil" positionX="650" positionY="300"/>
+<Connection from="9/de" to="4/şekil" with="mod"/>
+<Word name="2/sesli" positionX="550" positionY="400"/>
+<Connection from="4/şekil" to="2/sesli" with="mod"/>
+<Word name="8/ayarla" positionX="750" positionY="300"/>
+<Connection from="9/de" to="8/ayarla" with="ARG1"/>
+<Word name="sen" positionX="650" positionY="400"/>
+<Connection from="8/ayarla" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="400"/>
+<Connection from="8/ayarla" to="imperative" with="mode"/>
+<Word name="5/yarın" positionX="850" positionY="400"/>
+<Connection from="8/ayarla" to="5/yarın" with="mod"/>
+<Word name="6/ben" positionX="950" positionY="400"/>
+<Connection from="8/ayarla" to="6/ben"/>
+<Word name="7/şura" positionX="1050" positionY="400"/>
+<Connection from="8/ayarla" to="7/şura"/>
+<Word name="13/de" positionX="750" positionY="200"/>
+<Connection from="and" to="13/de" with="op2"/>
+<Word name="10/o" positionX="650" positionY="300"/>
+<Connection from="13/de" to="10/o" with="ARG0"/>
+<Word name="11/da" positionX="550" positionY="400"/>
+<Connection from="10/o" to="11/da"/>
+<Word name="12/tamam" positionX="750" positionY="300"/>
+<Connection from="13/de" to="12/tamam" with="ARG1"/>
+</Amr>

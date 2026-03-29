@@ -1,0 +1,13 @@
+<Amr>
+<Word name="2/söyle" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="2/söyle" to="o" with="ARG0"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="2/söyle" to="mümkün"/>
+<Word name="1/getir" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="1/getir" with="ARG1"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="1/getir" to="-" with="polarity"/>
+<Connection from="1/getir" to="o" with="ARG0"/>
+<Connection from="1/getir" to="o" with="poss"/>
+</Amr>

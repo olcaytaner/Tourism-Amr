@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/kasaba" positionX="750" positionY="100"/>
+<Word name="3/küçük" positionX="650" positionY="200"/>
+<Connection from="5/kasaba" to="3/küçük" with="mod"/>
+<Word name="village" positionX="750" positionY="200"/>
+<Connection from="5/kasaba" to="village" with="domain"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="village" to="-" with="wiki"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="village" to="name" with="name"/>
+<Word name="2/göreme" positionX="650" positionY="400"/>
+<Connection from="name" to="2/göreme" with="op1"/>
+</Amr>

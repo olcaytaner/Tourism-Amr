@@ -1,0 +1,18 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="and" to="-" with="polarity"/>
+<Word name="7/var" positionX="750" positionY="200"/>
+<Connection from="and" to="7/var" with="op2"/>
+<Word name="1/iç" positionX="650" positionY="300"/>
+<Connection from="7/var" to="1/iç" with="location"/>
+<Connection from="7/var" to="and"/>
+<Word name="6/sünger" positionX="650" positionY="400"/>
+<Connection from="and" to="6/sünger" with="op1"/>
+<Word name="4/koltuk" positionX="750" positionY="400"/>
+<Connection from="and" to="4/koltuk" with="op2"/>
+<Word name="10/boş" positionX="850" positionY="200"/>
+<Connection from="and" to="10/boş" with="op3"/>
+<Word name="9/koltuk" positionX="750" positionY="300"/>
+<Connection from="10/boş" to="9/koltuk"/>
+</Amr>

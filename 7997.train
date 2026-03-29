@@ -1,0 +1,23 @@
+<Amr>
+<Word name="9/mükemmel" positionX="750" positionY="100"/>
+<Word name="6/otel" positionX="650" positionY="200"/>
+<Connection from="9/mükemmel" to="6/otel" with="location"/>
+<Word name="5/konakla" positionX="550" positionY="300"/>
+<Connection from="6/otel" to="5/konakla"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="5/konakla" to="ben" with="poss"/>
+<Word name="date-entity" positionX="550" positionY="400"/>
+<Connection from="5/konakla" to="date-entity" with="date"/>
+<Word name="1/26" positionX="450" positionY="500"/>
+<Connection from="date-entity" to="1/26" with="day"/>
+<Word name="2/temmuz" positionX="550" positionY="500"/>
+<Connection from="date-entity" to="2/temmuz" with="month"/>
+<Word name="4/gece" positionX="650" positionY="400"/>
+<Connection from="5/konakla" to="4/gece" with="mod"/>
+<Word name="3/6" positionX="550" positionY="500"/>
+<Connection from="4/gece" to="3/6"/>
+<Word name="8/şey" positionX="750" positionY="200"/>
+<Connection from="9/mükemmel" to="8/şey"/>
+<Word name="7/her" positionX="650" positionY="300"/>
+<Connection from="8/şey" to="7/her"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/ol" positionX="750" positionY="100"/>
+<Word name="2/iletişim" positionX="650" positionY="200"/>
+<Connection from="3/ol" to="2/iletişim" with="ARG0"/>
+<Word name="1/personel" positionX="550" positionY="300"/>
+<Connection from="2/iletişim" to="1/personel" with="cotheme"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/iletişim" to="ben" with="poss"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="3/ol" to="-" with="polarity"/>
+</Amr>

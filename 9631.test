@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/aynı" positionX="750" positionY="100"/>
+<Word name="1/hep" positionX="650" positionY="200"/>
+<Connection from="2/aynı" to="1/hep" with="frequency"/>
+<Word name="3/yemek" positionX="750" positionY="200"/>
+<Connection from="2/aynı" to="3/yemek"/>
+</Amr>

@@ -1,0 +1,17 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="3/ara" positionX="650" positionY="200"/>
+<Connection from="yap" to="3/ara"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="3/ara" to="-" with="polarity"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/ara" to="o" with="ARG0"/>
+<Word name="2/yemek" positionX="750" positionY="300"/>
+<Connection from="3/ara" to="2/yemek"/>
+<Word name="1/ev" positionX="650" positionY="400"/>
+<Connection from="2/yemek" to="1/ev" with="mod"/>
+<Word name="5/yemek" positionX="850" positionY="300"/>
+<Connection from="3/ara" to="5/yemek"/>
+<Word name="4/otel" positionX="750" positionY="400"/>
+<Connection from="5/yemek" to="4/otel" with="mod"/>
+</Amr>

@@ -1,0 +1,26 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/dikkat 6/et" positionX="650" positionY="200"/>
+<Connection from="and" to="5/dikkat 6/et" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="5/dikkat 6/et" to="o" with="ARG0"/>
+<Word name="3/konu" positionX="650" positionY="300"/>
+<Connection from="5/dikkat 6/et" to="3/konu" with="ARG1"/>
+<Word name="1/yemek" positionX="550" positionY="400"/>
+<Connection from="3/konu" to="1/yemek" with="location"/>
+<Word name="2/sağlık" positionX="650" positionY="400"/>
+<Connection from="3/konu" to="2/sağlık" with="mod"/>
+<Word name="4/da" positionX="750" positionY="400"/>
+<Connection from="3/konu" to="4/da"/>
+<Word name="11/sun" positionX="750" positionY="200"/>
+<Connection from="and" to="11/sun" with="op2"/>
+<Connection from="11/sun" to="o" with="ARG0"/>
+<Word name="7/büfe" positionX="750" positionY="300"/>
+<Connection from="11/sun" to="7/büfe" with="location"/>
+<Word name="9/menü" positionX="850" positionY="300"/>
+<Connection from="11/sun" to="9/menü"/>
+<Word name="8/diyet" positionX="750" positionY="400"/>
+<Connection from="9/menü" to="8/diyet" with="mod"/>
+<Word name="10/de" positionX="850" positionY="400"/>
+<Connection from="9/menü" to="10/de"/>
+</Amr>

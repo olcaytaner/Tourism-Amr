@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/temiz" positionX="650" positionY="200"/>
+<Connection from="and" to="3/temiz" with="op1"/>
+<Word name="2/oda" positionX="550" positionY="300"/>
+<Connection from="3/temiz" to="2/oda" with="domain"/>
+<Word name="1/otel" positionX="450" positionY="400"/>
+<Connection from="2/oda" to="1/otel" with="poaa"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="and" to="and" with="op2"/>
+<Word name="5/güleryüzlü" positionX="650" positionY="300"/>
+<Connection from="and" to="5/güleryüzlü" with="op1"/>
+<Word name="7/cana 8/yakın" positionX="750" positionY="300"/>
+<Connection from="and" to="7/cana 8/yakın" with="op2"/>
+<Word name="4/personel" positionX="850" positionY="300"/>
+<Connection from="and" to="4/personel" with="domain"/>
+</Amr>

@@ -1,0 +1,5 @@
+<Amr>
+<Word name="10/otel" positionX="750" positionY="100"/>
+<Word name="7/tercih 8/et" positionX="650" positionY="200"/>
+<Connection from="10/otel" to="7/tercih 8/et"/>
+</Amr>

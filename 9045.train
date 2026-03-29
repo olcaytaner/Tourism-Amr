@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/yok" positionX="750" positionY="100"/>
+<Word name="3/olanak" positionX="650" positionY="200"/>
+<Connection from="4/yok" to="3/olanak" with="ARG1"/>
+<Word name="1/öyle" positionX="550" positionY="300"/>
+<Connection from="3/olanak" to="1/öyle" with="mod"/>
+</Amr>

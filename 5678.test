@@ -1,0 +1,12 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="2/bul" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="2/bul" with="ARG1"/>
+<Word name="1/iste" positionX="550" positionY="300"/>
+<Connection from="2/bul" to="1/iste" with="ARG1"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/iste" to="ben" with="ARG0"/>
+<Connection from="2/bul" to="ben" with="ARG0"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+</Amr>

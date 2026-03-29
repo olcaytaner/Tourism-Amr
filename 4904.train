@@ -1,0 +1,31 @@
+<Amr>
+<Word name="5/karar 6/ver" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="5/karar 6/ver" to="biz" with="ARG0"/>
+<Word name="4/konaklama" positionX="750" positionY="200"/>
+<Connection from="5/karar 6/ver" to="4/konaklama" with="ARG1"/>
+<Word name="1/sene" positionX="650" positionY="300"/>
+<Connection from="4/konaklama" to="1/sene" with="mod"/>
+<Word name="2/tekrar" positionX="750" positionY="300"/>
+<Connection from="4/konaklama" to="2/tekrar" with="manner"/>
+<Word name="3/bura" positionX="850" positionY="300"/>
+<Connection from="4/konaklama" to="3/bura" with="location"/>
+<Word name="person" positionX="850" positionY="200"/>
+<Connection from="5/karar 6/ver" to="person"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="13/SÜRELİĞİNE" positionX="650" positionY="400"/>
+<Connection from="name" to="13/SÜRELİĞİNE" with="op1"/>
+<Word name="-" positionX="850" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="11/uzun" positionX="950" positionY="300"/>
+<Connection from="person" to="11/uzun" with="mod"/>
+<Word name="10/daha" positionX="850" positionY="400"/>
+<Connection from="11/uzun" to="10/daha" with="manner"/>
+<Word name="8/kez" positionX="750" positionY="500"/>
+<Connection from="10/daha" to="8/kez" with="mod"/>
+<Word name="7/bu" positionX="650" positionY="600"/>
+<Connection from="8/kez" to="7/bu"/>
+<Word name="9/biraz" positionX="850" positionY="500"/>
+<Connection from="10/daha" to="9/biraz" with="manner"/>
+</Amr>

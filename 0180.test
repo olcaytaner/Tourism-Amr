@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/puan 4/ver" positionX="750" positionY="100"/>
+<Word name="2/fiyat" positionX="650" positionY="200"/>
+<Connection from="3/puan 4/ver" to="2/fiyat" with="ARG2"/>
+<Word name="1/çok" positionX="750" positionY="200"/>
+<Connection from="3/puan 4/ver" to="1/çok" with="degree"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="3/puan 4/ver" to="ben" with="ARG0"/>
+</Amr>

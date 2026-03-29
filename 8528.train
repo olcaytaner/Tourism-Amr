@@ -1,0 +1,15 @@
+<Amr>
+<Word name="8/ayrıl" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="8/ayrıl" to="biz" with="ARG0"/>
+<Word name="1/otel" positionX="750" positionY="200"/>
+<Connection from="8/ayrıl" to="1/otel" with="ARG1"/>
+<Word name="3/hizmet" positionX="850" positionY="200"/>
+<Connection from="8/ayrıl" to="3/hizmet" with="ARG1"/>
+<Word name="6/memnun 7/kal" positionX="950" positionY="200"/>
+<Connection from="8/ayrıl" to="6/memnun 7/kal" with="manner"/>
+<Word name="4/gerçekten" positionX="850" positionY="300"/>
+<Connection from="6/memnun 7/kal" to="4/gerçekten" with="mod"/>
+<Word name="5/çok" positionX="950" positionY="300"/>
+<Connection from="6/memnun 7/kal" to="5/çok" with="degree"/>
+</Amr>

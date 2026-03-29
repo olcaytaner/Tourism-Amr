@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/ücretli" positionX="750" positionY="100"/>
+<Word name="2/kahve" positionX="650" positionY="200"/>
+<Connection from="3/ücretli" to="2/kahve" with="domain"/>
+<Word name="1/tur" positionX="550" positionY="300"/>
+<Connection from="2/kahve" to="1/tur"/>
+</Amr>

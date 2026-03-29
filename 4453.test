@@ -1,0 +1,39 @@
+<Amr>
+<Word name="18/teşekkür 19/et" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="18/teşekkür 19/et" to="ben" with="ARG0"/>
+<Word name="13/var" positionX="750" positionY="200"/>
+<Connection from="18/teşekkür 19/et" to="13/var" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="13/var" to="o" with="ARG0"/>
+<Word name="and" positionX="750" positionY="300"/>
+<Connection from="13/var" to="and"/>
+<Word name="person" positionX="650" positionY="400"/>
+<Connection from="and" to="person" with="op1"/>
+<Word name="name" positionX="550" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="2/cansu" positionX="450" positionY="600"/>
+<Connection from="name" to="2/cansu" with="op1"/>
+<Word name="3/büşra" positionX="550" positionY="600"/>
+<Connection from="name" to="3/büşra" with="op2"/>
+<Word name="3/emir" positionX="650" positionY="600"/>
+<Connection from="name" to="3/emir" with="op3"/>
+<Word name="-" positionX="650" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+<Connection from="and" to="person" with="op2"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/andrea" positionX="550" positionY="600"/>
+<Connection from="name" to="1/andrea" with="op1"/>
+<Connection from="name" to="2/cansu" with="op2"/>
+<Word name="2/büşra" positionX="750" positionY="600"/>
+<Connection from="name" to="2/büşra" with="op3"/>
+<Word name="2/emir" positionX="850" positionY="600"/>
+<Connection from="name" to="2/emir" with="op4"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="14/hepsi" positionX="850" positionY="200"/>
+<Connection from="18/teşekkür 19/et" to="14/hepsi" with="ARG1"/>
+<Word name="onlar" positionX="750" positionY="300"/>
+<Connection from="14/hepsi" to="onlar" with="poss"/>
+<Word name="15/çok 16/çok 17/çok" positionX="950" positionY="200"/>
+<Connection from="18/teşekkür 19/et" to="15/çok 16/çok 17/çok" with="degree"/>
+</Amr>

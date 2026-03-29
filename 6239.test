@@ -1,0 +1,13 @@
+<Amr>
+<Word name="karşılaştır 1/personel" positionX="750" positionY="100"/>
+<Word name="2/say morphological" positionX="650" positionY="200"/>
+<Connection from="karşılaştır 1/personel" to="2/say morphological"/>
+<Word name="3/yetersiz" positionX="750" positionY="200"/>
+<Connection from="karşılaştır 1/personel" to="3/yetersiz"/>
+<Word name="4/ama" positionX="850" positionY="200"/>
+<Connection from="karşılaştır 1/personel" to="4/ama"/>
+<Word name="5/ilgili" positionX="950" positionY="200"/>
+<Connection from="karşılaştır 1/personel" to="5/ilgili"/>
+<Word name="6/." positionX="1050" positionY="200"/>
+<Connection from="karşılaştır 1/personel" to="6/."/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/çık" positionX="750" positionY="100"/>
+<Word name="rate-entity" positionX="650" positionY="200"/>
+<Connection from="5/çık" to="rate-entity" with="frequency"/>
+<Word name="1" positionX="550" positionY="300"/>
+<Connection from="rate-entity" to="1" with="quant"/>
+<Word name="2/gün" positionX="650" positionY="300"/>
+<Connection from="rate-entity" to="2/gün" with="unit"/>
+<Word name="4/yemek" positionX="750" positionY="200"/>
+<Connection from="5/çık" to="4/yemek" with="ARG0"/>
+<Word name="3/aynı" positionX="650" positionY="300"/>
+<Connection from="4/yemek" to="3/aynı" with="mod"/>
+</Amr>

@@ -1,0 +1,46 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/uğraş" positionX="650" positionY="200"/>
+<Connection from="and" to="3/uğraş" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="3/uğraş" to="-" with="polarity"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="3/uğraş" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="300"/>
+<Connection from="3/uğraş" to="imperative" with="mode"/>
+<Word name="2/gez" positionX="850" positionY="300"/>
+<Connection from="3/uğraş" to="2/gez" with="ARG1"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="2/gez" to="o" with="ARG0"/>
+<Word name="1/dünya" positionX="850" positionY="400"/>
+<Connection from="2/gez" to="1/dünya"/>
+<Word name="16/unut" positionX="750" positionY="200"/>
+<Connection from="and" to="16/unut" with="op2"/>
+<Connection from="16/unut" to="-" with="polarity"/>
+<Connection from="16/unut" to="o" with="ARG0"/>
+<Word name="14/tatil" positionX="850" positionY="300"/>
+<Connection from="16/unut" to="14/tatil" with="ARG1"/>
+<Word name="13/yap" positionX="750" positionY="400"/>
+<Connection from="14/tatil" to="13/yap"/>
+<Connection from="13/yap" to="siz" with="poss"/>
+<Word name="12/hotel" positionX="750" positionY="500"/>
+<Connection from="13/yap" to="12/hotel" with="mod"/>
+<Word name="6/var" positionX="650" positionY="600"/>
+<Connection from="12/hotel" to="6/var"/>
+<Word name="7/et" positionX="550" positionY="700"/>
+<Connection from="6/var" to="7/et"/>
+<Word name="5/cennet" positionX="450" positionY="800"/>
+<Connection from="7/et" to="5/cennet"/>
+<Word name="4/yeryüz" positionX="350" positionY="900"/>
+<Connection from="5/cennet" to="4/yeryüz" with="mod"/>
+<Word name="8/hatta" positionX="650" positionY="700"/>
+<Connection from="6/var" to="8/hatta"/>
+<Word name="10/ver" positionX="750" positionY="600"/>
+<Connection from="12/hotel" to="10/ver"/>
+<Word name="9/fazla" positionX="650" positionY="700"/>
+<Connection from="10/ver" to="9/fazla" with="degree"/>
+<Word name="11/bu" positionX="850" positionY="600"/>
+<Connection from="12/hotel" to="11/bu"/>
+<Word name="15/kesinlikle" positionX="950" positionY="300"/>
+<Connection from="16/unut" to="15/kesinlikle" with="manner"/>
+</Amr>

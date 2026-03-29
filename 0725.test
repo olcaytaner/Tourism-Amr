@@ -1,0 +1,7 @@
+<Amr>
+<Word name="5/yok" positionX="750" positionY="100"/>
+<Word name="2/hiç 3/bir 4/şey" positionX="650" positionY="200"/>
+<Connection from="5/yok" to="2/hiç 3/bir 4/şey" with="ARG1"/>
+<Word name="1/olumsuz" positionX="550" positionY="300"/>
+<Connection from="2/hiç 3/bir 4/şey" to="1/olumsuz" with="mod"/>
+</Amr>

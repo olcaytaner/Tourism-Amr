@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/güzel" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="5/güzel" to="and" with="domain"/>
+<Word name="1/yemek" positionX="550" positionY="300"/>
+<Connection from="and" to="1/yemek" with="op1"/>
+<Word name="3/içecek" positionX="650" positionY="300"/>
+<Connection from="and" to="3/içecek" with="op2"/>
+</Amr>

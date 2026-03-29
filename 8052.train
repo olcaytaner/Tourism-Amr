@@ -1,0 +1,29 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/de" positionX="650" positionY="200"/>
+<Connection from="and" to="4/de" with="op1"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="4/de" to="onlar" with="ARG0"/>
+<Word name="3/yok" positionX="650" positionY="300"/>
+<Connection from="4/de" to="3/yok" with="ARG1"/>
+<Word name="1/otel" positionX="550" positionY="400"/>
+<Connection from="3/yok" to="1/otel" with="location"/>
+<Word name="2/çocuk" positionX="650" positionY="400"/>
+<Connection from="3/yok" to="2/çocuk"/>
+<Word name="12/otel" positionX="750" positionY="200"/>
+<Connection from="and" to="12/otel" with="location"/>
+<Word name="11/çocuk" positionX="650" positionY="300"/>
+<Connection from="12/otel" to="11/çocuk"/>
+<Word name="7/çift" positionX="550" positionY="400"/>
+<Connection from="11/çocuk" to="7/çift" with="mod"/>
+<Word name="6/tane" positionX="450" positionY="500"/>
+<Connection from="7/çift" to="6/tane" with="mod"/>
+<Word name="5/3" positionX="350" positionY="600"/>
+<Connection from="6/tane" to="5/3"/>
+<Word name="10/yaş" positionX="650" positionY="400"/>
+<Connection from="11/çocuk" to="10/yaş" with="mod"/>
+<Word name="9/say" positionX="550" positionY="500"/>
+<Connection from="10/yaş" to="9/say"/>
+<Word name="8/bebek" positionX="450" positionY="600"/>
+<Connection from="9/say" to="8/bebek"/>
+</Amr>

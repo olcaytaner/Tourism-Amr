@@ -1,0 +1,15 @@
+<Amr>
+<Word name="1/memnun 2/kal" positionX="750" positionY="100"/>
+<Word name="3/çok" positionX="650" positionY="200"/>
+<Connection from="1/memnun 2/kal" to="3/çok"/>
+<Word name="4/alacarte" positionX="750" positionY="200"/>
+<Connection from="1/memnun 2/kal" to="4/alacarte" with="ARG1"/>
+<Word name="5/evet" positionX="850" positionY="200"/>
+<Connection from="1/memnun 2/kal" to="5/evet"/>
+<Word name="6/çok" positionX="950" positionY="200"/>
+<Connection from="1/memnun 2/kal" to="6/çok"/>
+<Word name="7/güzel" positionX="1050" positionY="200"/>
+<Connection from="1/memnun 2/kal" to="7/güzel"/>
+<Word name="8/." positionX="1150" positionY="200"/>
+<Connection from="1/memnun 2/kal" to="8/."/>
+</Amr>

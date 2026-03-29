@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/ara" positionX="750" positionY="100"/>
+<Word name="3/ol" positionX="650" positionY="200"/>
+<Connection from="5/ara" to="3/ol" with="cause"/>
+<Word name="2/şikayet" positionX="550" positionY="300"/>
+<Connection from="3/ol" to="2/şikayet" with="ARG1"/>
+<Word name="1/misafir" positionX="450" positionY="400"/>
+<Connection from="2/şikayet" to="1/misafir" with="poss"/>
+<Word name="biz" positionX="350" positionY="500"/>
+<Connection from="1/misafir" to="biz" with="poss"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="5/ara" to="o" with="ARG1"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="5/ara" to="-" with="polarity"/>
+</Amr>

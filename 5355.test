@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/davran" positionX="750" positionY="100"/>
+<Word name="2/ilgili" positionX="650" positionY="200"/>
+<Connection from="3/davran" to="2/ilgili" with="manner"/>
+<Word name="1/çok" positionX="750" positionY="200"/>
+<Connection from="3/davran" to="1/çok" with="degree"/>
+<Word name="onlar" positionX="850" positionY="200"/>
+<Connection from="3/davran" to="onlar" with="ARG0"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="3/davran" to="-" with="polarity"/>
+</Amr>

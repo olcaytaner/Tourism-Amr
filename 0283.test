@@ -1,0 +1,17 @@
+<Amr>
+<Word name="8/talep 9/et" positionX="750" positionY="100"/>
+<Word name="2/gece" positionX="650" positionY="200"/>
+<Connection from="8/talep 9/et" to="2/gece" with="time"/>
+<Word name="ordial-entity" positionX="550" positionY="300"/>
+<Connection from="2/gece" to="ordial-entity" with="ord"/>
+<Word name="1/ikinci" positionX="450" positionY="400"/>
+<Connection from="ordial-entity" to="1/ikinci" with="value"/>
+<Word name="3/yemek" positionX="750" positionY="200"/>
+<Connection from="8/talep 9/et" to="3/yemek" with="cause"/>
+<Word name="5/biz" positionX="850" positionY="200"/>
+<Connection from="8/talep 9/et" to="5/biz" with="ARG2"/>
+<Word name="7/ücret" positionX="950" positionY="200"/>
+<Connection from="8/talep 9/et" to="7/ücret" with="ARG1"/>
+<Word name="6/ekstra" positionX="850" positionY="300"/>
+<Connection from="7/ücret" to="6/ekstra" with="mod"/>
+</Amr>

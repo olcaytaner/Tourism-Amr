@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/lezzetsiz" positionX="650" positionY="200"/>
+<Connection from="and" to="5/lezzetsiz" with="op1"/>
+<Word name="3/var" positionX="750" positionY="200"/>
+<Connection from="and" to="3/var" with="op2"/>
+<Word name="sen" positionX="650" positionY="300"/>
+<Connection from="3/var" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="300"/>
+<Connection from="3/var" to="imperative" with="mode"/>
+<Word name="2/çeşit" positionX="850" positionY="300"/>
+<Connection from="3/var" to="2/çeşit"/>
+<Word name="1/çok" positionX="750" positionY="400"/>
+<Connection from="2/çeşit" to="1/çok" with="degree"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/kararsız" positionX="750" positionY="100"/>
+<Word name="1/memnun 2/kal" positionX="650" positionY="200"/>
+<Connection from="4/kararsız" to="1/memnun 2/kal" with="cause"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="1/memnun 2/kal" to="ben" with="ARG0"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="1/memnun 2/kal" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="4/kararsız" to="ben" with="domain"/>
+</Amr>

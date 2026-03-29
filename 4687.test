@@ -1,0 +1,15 @@
+<Amr>
+<Word name="3/hitap 4/et" positionX="750" positionY="100"/>
+<Word name="2/mutfak" positionX="650" positionY="200"/>
+<Connection from="3/hitap 4/et" to="2/mutfak" with="ARG1"/>
+<Word name="country" positionX="550" positionY="300"/>
+<Connection from="2/mutfak" to="country" with="mod"/>
+<Word name="Türkiye" positionX="450" positionY="400"/>
+<Connection from="country" to="Türkiye" with="wiki"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="1/türk" positionX="450" positionY="500"/>
+<Connection from="name" to="1/türk" with="op1"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/hitap 4/et" to="o" with="ARG0"/>
+</Amr>

@@ -1,0 +1,29 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="3/ol" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="3/ol" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="3/ol" to="biz" with="ARG0"/>
+<Word name="1/kusur 2/ara" positionX="650" positionY="300"/>
+<Connection from="3/ol" to="1/kusur 2/ara" with="mod"/>
+<Word name="5/zaman" positionX="750" positionY="300"/>
+<Connection from="3/ol" to="5/zaman" with="time"/>
+<Word name="4/hiçbir" positionX="650" positionY="400"/>
+<Connection from="5/zaman" to="4/hiçbir" with="mod"/>
+<Word name="15/vakit 16/gel" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="15/vakit 16/gel" with="op2"/>
+<Word name="11/başla" positionX="650" positionY="300"/>
+<Connection from="15/vakit 16/gel" to="11/başla" with="time"/>
+<Word name="10/etkile" positionX="550" positionY="400"/>
+<Connection from="11/başla" to="10/etkile" with="ARG1"/>
+<Word name="8/kusur" positionX="450" positionY="500"/>
+<Connection from="10/etkile" to="8/kusur" with="ARG0"/>
+<Word name="7/o" positionX="350" positionY="600"/>
+<Connection from="8/kusur" to="7/o" with="domain"/>
+<Word name="9/tatil" positionX="550" positionY="500"/>
+<Connection from="10/etkile" to="9/tatil" with="ARG1"/>
+<Word name="biz" positionX="450" positionY="600"/>
+<Connection from="9/tatil" to="biz" with="poss"/>
+<Word name="13/ses 14/çık" positionX="750" positionY="300"/>
+<Connection from="15/vakit 16/gel" to="13/ses 14/çık" with="ARG1"/>
+</Amr>

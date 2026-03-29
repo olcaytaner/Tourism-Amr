@@ -1,0 +1,31 @@
+<Amr>
+<Word name="8/geçir" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="8/geçir" to="ben" with="ARG0"/>
+<Word name="3/tatil" positionX="750" positionY="200"/>
+<Connection from="8/geçir" to="3/tatil" with="ARG1"/>
+<Connection from="3/tatil" to="ben" with="poss"/>
+<Word name="2/bayram" positionX="750" positionY="300"/>
+<Connection from="3/tatil" to="2/bayram"/>
+<Word name="person" positionX="650" positionY="400"/>
+<Connection from="2/bayram" to="person"/>
+<Word name="name" positionX="550" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/kurban" positionX="450" positionY="600"/>
+<Connection from="name" to="1/kurban" with="op1"/>
+<Word name="-" positionX="650" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="4/tura" positionX="850" positionY="200"/>
+<Connection from="8/geçir" to="4/tura"/>
+<Word name="sen" positionX="750" positionY="300"/>
+<Connection from="4/tura" to="sen" with="poss"/>
+<Word name="5/price" positionX="850" positionY="300"/>
+<Connection from="4/tura" to="5/price"/>
+<Connection from="4/tura" to="person"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="6/world" positionX="750" positionY="500"/>
+<Connection from="name" to="6/world" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="7/otel" positionX="1050" positionY="300"/>
+<Connection from="4/tura" to="7/otel" with="location"/>
+</Amr>

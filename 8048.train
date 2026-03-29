@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/zorunda 8/kal" positionX="750" positionY="100"/>
+<Word name="1/otel" positionX="650" positionY="200"/>
+<Connection from="7/zorunda 8/kal" to="1/otel" with="location"/>
+<Word name="6/kal" positionX="750" positionY="200"/>
+<Connection from="7/zorunda 8/kal" to="6/kal" with="ARG1"/>
+<Word name="5/oda" positionX="650" positionY="300"/>
+<Connection from="6/kal" to="5/oda" with="location"/>
+<Word name="and" positionX="550" positionY="400"/>
+<Connection from="5/oda" to="and" with="mod"/>
+<Word name="2/koku" positionX="450" positionY="500"/>
+<Connection from="and" to="2/koku" with="op1"/>
+<Word name="3/pis" positionX="550" positionY="500"/>
+<Connection from="and" to="3/pis" with="op2"/>
+<Word name="biz" positionX="850" positionY="200"/>
+<Connection from="7/zorunda 8/kal" to="biz" with="ARG0"/>
+</Amr>

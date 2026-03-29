@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/uygun" positionX="750" positionY="100"/>
+<Word name="1/kafa 2/dinle" positionX="650" positionY="200"/>
+<Connection from="4/uygun" to="1/kafa 2/dinle"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/kafa 2/dinle" to="o" with="ARG0"/>
+</Amr>

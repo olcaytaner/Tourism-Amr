@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/idare 4/et" positionX="750" positionY="100"/>
+<Word name="1/eh" positionX="650" positionY="200"/>
+<Connection from="3/idare 4/et" to="1/eh"/>
+<Word name="2/işte" positionX="550" positionY="300"/>
+<Connection from="1/eh" to="2/işte"/>
+<Word name="5/oda" positionX="750" positionY="200"/>
+<Connection from="3/idare 4/et" to="5/oda" with="ARG0"/>
+</Amr>

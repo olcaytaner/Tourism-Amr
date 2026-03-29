@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/belli" positionX="750" positionY="100"/>
+<Word name="3/yap" positionX="650" positionY="200"/>
+<Connection from="4/belli" to="3/yap" with="domain"/>
+<Word name="1/iş" positionX="550" positionY="300"/>
+<Connection from="3/yap" to="1/iş" with="ARG1"/>
+<Word name="onlar" positionX="450" positionY="400"/>
+<Connection from="1/iş" to="onlar" with="poss"/>
+<Word name="2/sev" positionX="650" positionY="300"/>
+<Connection from="3/yap" to="2/sev" with="manner"/>
+<Word name="onlar" positionX="750" positionY="300"/>
+<Connection from="3/yap" to="onlar" with="ARG0"/>
+</Amr>

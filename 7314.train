@@ -1,0 +1,40 @@
+<Amr>
+<Word name="16/uyar" positionX="750" positionY="100"/>
+<Word name="1/resepsiyon" positionX="650" positionY="200"/>
+<Connection from="16/uyar" to="1/resepsiyon" with="ARG1"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="16/uyar" to="biz" with="ARG0"/>
+<Word name="and" positionX="850" positionY="200"/>
+<Connection from="16/uyar" to="and" with="topic"/>
+<Word name="8/al" positionX="750" positionY="300"/>
+<Connection from="and" to="8/al" with="op1"/>
+<Word name="6/tarif 7/et" positionX="650" positionY="400"/>
+<Connection from="8/al" to="6/tarif 7/et" with="prep-by"/>
+<Word name="5/yer" positionX="550" positionY="500"/>
+<Connection from="6/tarif 7/et" to="5/yer" with="ARG1"/>
+<Word name="o" positionX="450" positionY="600"/>
+<Connection from="5/yer" to="o" with="poss"/>
+<Word name="4/telefon" positionX="750" positionY="400"/>
+<Connection from="8/al" to="4/telefon" with="ARG1"/>
+<Word name="3/unut" positionX="650" positionY="500"/>
+<Connection from="4/telefon" to="3/unut" with="ARG1-of"/>
+<Word name="ben" positionX="550" positionY="600"/>
+<Connection from="3/unut" to="ben" with="ARG0"/>
+<Word name="2/oda" positionX="650" positionY="600"/>
+<Connection from="3/unut" to="2/oda" with="location-of"/>
+<Word name="biz" positionX="550" positionY="700"/>
+<Connection from="2/oda" to="biz" with="poss"/>
+<Word name="14/gel" positionX="850" positionY="300"/>
+<Connection from="and" to="14/gel" with="op2"/>
+<Word name="10/temizle" positionX="750" positionY="400"/>
+<Connection from="14/gel" to="10/temizle" with="time"/>
+<Word name="9/oda" positionX="650" positionY="500"/>
+<Connection from="10/temizle" to="9/oda" with="ARG1"/>
+<Word name="11/baş" positionX="850" positionY="400"/>
+<Connection from="14/gel" to="11/baş" with="destination"/>
+<Connection from="11/baş" to="o" with="poss"/>
+<Word name="13/şey" positionX="950" positionY="400"/>
+<Connection from="14/gel" to="13/şey" with="ARG0"/>
+<Word name="-" positionX="1050" positionY="400"/>
+<Connection from="14/gel" to="-" with="polarity"/>
+</Amr>

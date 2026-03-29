@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/yap" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="6/yap" to="biz" with="ARG0"/>
+<Word name="1/otel" positionX="750" positionY="200"/>
+<Connection from="6/yap" to="1/otel"/>
+<Word name="date-entity" positionX="850" positionY="200"/>
+<Connection from="6/yap" to="date-entity" with="date"/>
+<Word name="2/1" positionX="750" positionY="300"/>
+<Connection from="date-entity" to="2/1" with="day"/>
+<Word name="3/temmuz" positionX="850" positionY="300"/>
+<Connection from="date-entity" to="3/temmuz" with="month"/>
+<Word name="5/giriş" positionX="950" positionY="200"/>
+<Connection from="6/yap" to="5/giriş" with="ARG1"/>
+</Amr>

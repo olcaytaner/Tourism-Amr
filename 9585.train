@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/uzak" positionX="750" positionY="100"/>
+<Word name="1/konum" positionX="650" positionY="200"/>
+<Connection from="4/uzak" to="1/konum" with="domain"/>
+<Word name="3/merkez" positionX="750" positionY="200"/>
+<Connection from="4/uzak" to="3/merkez" with="location"/>
+</Amr>

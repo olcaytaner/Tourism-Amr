@@ -1,0 +1,9 @@
+<Amr>
+<Word name="have-degree have-degree" positionX="750" positionY="100"/>
+<Word name="1/ücret" ücret:ARG1" positionX="650" positionY="200"/>
+<Connection from="have-degree have-degree" to="1/ücret:ARG1 ücret:ARG1"/>
+<Word name="2/hizmet" fazla:ARG2" positionX="750" positionY="200"/>
+<Connection from="have-degree have-degree" to="2/hizmet:ARG4 fazla:ARG2"/>
+<Word name="4/pahalı" kalite:ARG4" positionX="850" positionY="200"/>
+<Connection from="have-degree have-degree" to="4/pahalı:ARG2 kalite:ARG4"/>
+</Amr>

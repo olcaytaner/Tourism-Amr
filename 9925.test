@@ -1,0 +1,15 @@
+<Amr>
+<Word name="4/tercih 5/et" positionX="750" positionY="100"/>
+<Word name="1/devamlı" positionX="650" positionY="200"/>
+<Connection from="4/tercih 5/et" to="1/devamlı" with="frequency"/>
+<Word name="company" positionX="750" positionY="200"/>
+<Connection from="4/tercih 5/et" to="company" with="ARG1"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="company" to="-" with="wiki"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="company" to="name" with="name"/>
+<Word name="2/ets" positionX="650" positionY="400"/>
+<Connection from="name" to="2/ets" with="op1"/>
+<Word name="3/tur" positionX="750" positionY="400"/>
+<Connection from="name" to="3/tur" with="op2"/>
+</Amr>

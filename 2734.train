@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/var" positionX="650" positionY="200"/>
+<Connection from="and" to="5/var" with="op1"/>
+<Word name="4/pilav" positionX="550" positionY="300"/>
+<Connection from="5/var" to="4/pilav" with="ARG1"/>
+<Word name="3/pirinç" positionX="450" positionY="400"/>
+<Connection from="4/pilav" to="3/pirinç" with="consist-of"/>
+<Word name="8/doy" positionX="750" positionY="200"/>
+<Connection from="and" to="8/doy" with="op2"/>
+<Word name="6/o" positionX="650" positionY="300"/>
+<Connection from="8/doy" to="6/o" with="ARG1"/>
+<Word name="7/karın" positionX="750" positionY="300"/>
+<Connection from="8/doy" to="7/karın" with="ARG0"/>
+<Word name="ben" positionX="650" positionY="400"/>
+<Connection from="7/karın" to="ben" with="poss"/>
+</Amr>

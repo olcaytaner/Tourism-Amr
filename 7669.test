@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/uygun" positionX="750" positionY="100"/>
+<Word name="1/herkes" positionX="650" positionY="200"/>
+<Connection from="4/uygun" to="1/herkes" with="cause"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="1/herkes" to="onlar" with="poss"/>
+<Word name="3/gayet" positionX="750" positionY="200"/>
+<Connection from="4/uygun" to="3/gayet" with="degree"/>
+</Amr>

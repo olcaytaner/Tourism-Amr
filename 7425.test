@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/var" positionX="750" positionY="100"/>
+<Word name="1/üstelik" positionX="650" positionY="200"/>
+<Connection from="6/var" to="1/üstelik"/>
+<Word name="5/düzen" positionX="750" positionY="200"/>
+<Connection from="6/var" to="5/düzen"/>
+<Word name="4/ses" positionX="650" positionY="300"/>
+<Connection from="5/düzen" to="4/ses" with="mod"/>
+<Word name="2/kötü" positionX="550" positionY="400"/>
+<Connection from="4/ses" to="2/kötü" with="mod"/>
+</Amr>

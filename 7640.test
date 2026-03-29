@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/gel" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="5/gel" to="biz" with="ARG0"/>
+<Word name="2/otel" positionX="750" positionY="200"/>
+<Connection from="5/gel" to="2/otel"/>
+<Word name="1/bu" positionX="650" positionY="300"/>
+<Connection from="2/otel" to="1/bu"/>
+<Word name="4/no" positionX="850" positionY="200"/>
+<Connection from="5/gel" to="4/no" with="mod"/>
+<Word name="ordinal-entity" positionX="750" positionY="300"/>
+<Connection from="4/no" to="ordinal-entity" with="ord"/>
+<Word name="4" positionX="650" positionY="400"/>
+<Connection from="ordinal-entity" to="4" with="value"/>
+</Amr>

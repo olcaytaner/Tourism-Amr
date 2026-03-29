@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/var" positionX="750" positionY="100"/>
+<Word name="4/yemek" positionX="650" positionY="200"/>
+<Connection from="5/var" to="4/yemek" with="ARG1"/>
+<Word name="3/uygun" positionX="550" positionY="300"/>
+<Connection from="4/yemek" to="3/uygun" with="mod"/>
+<Word name="2/damak" positionX="450" positionY="400"/>
+<Connection from="3/uygun" to="2/damak" with="domain"/>
+<Word name="1/her" positionX="350" positionY="500"/>
+<Connection from="2/damak" to="1/her" with="mod"/>
+</Amr>

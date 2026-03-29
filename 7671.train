@@ -1,0 +1,17 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="3/gör" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="3/gör" with="ARG1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="3/gör" to="biz" with="ARG0"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/gör" to="o" with="ARG1"/>
+<Word name="have-degree" positionX="550" positionY="400"/>
+<Connection from="o" to="have-degree" with="ARG1-of"/>
+<Word name="1/çok" positionX="450" positionY="500"/>
+<Connection from="have-degree" to="1/çok" with="ARG3"/>
+<Word name="2/fazla" positionX="550" positionY="500"/>
+<Connection from="have-degree" to="2/fazla" with="ARG2"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="3/gör" to="-" with="polarity"/>
+</Amr>

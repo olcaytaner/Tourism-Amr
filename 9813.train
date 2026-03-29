@@ -1,0 +1,25 @@
+<Amr>
+<Word name="11/ol" positionX="750" positionY="100"/>
+<Word name="10/yetkili" positionX="650" positionY="200"/>
+<Connection from="11/ol" to="10/yetkili" with="ARG0"/>
+<Word name="or" positionX="550" positionY="300"/>
+<Connection from="10/yetkili" to="or" with="mod"/>
+<Word name="3/karşıla" positionX="450" positionY="400"/>
+<Connection from="or" to="3/karşıla" with="op1"/>
+<Word name="2/giriş" positionX="350" positionY="500"/>
+<Connection from="3/karşıla" to="2/giriş" with="location-of"/>
+<Word name="1/ben" positionX="450" positionY="500"/>
+<Connection from="3/karşıla" to="1/ben" with="ARG1"/>
+<Word name="5/uğurla" positionX="550" positionY="400"/>
+<Connection from="or" to="5/uğurla" with="op2"/>
+<Word name="4/çıkış" positionX="450" positionY="500"/>
+<Connection from="5/uğurla" to="4/çıkış" with="location-of"/>
+<Connection from="5/uğurla" to="1/ben" with="ARG1"/>
+<Word name="8/ara" positionX="650" positionY="400"/>
+<Connection from="or" to="8/ara" with="op3"/>
+<Word name="7/telefon" positionX="550" positionY="500"/>
+<Connection from="8/ara" to="7/telefon" with="medium-of"/>
+<Connection from="8/ara" to="1/ben" with="ARG1"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="11/ol" to="-" with="polarity"/>
+</Amr>

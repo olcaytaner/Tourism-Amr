@@ -1,0 +1,7 @@
+<Amr>
+<Word name="6/iste 1/bir 2/daha:ARG1" positionX="750" positionY="100"/>
+<Word name="5/ara" positionX="650" positionY="200"/>
+<Connection from="6/iste 1/bir 2/daha" to="5/ara" with="ARG1"/>
+<Word name="3/anket" positionX="550" positionY="300"/>
+<Connection from="5/ara" to="3/anket"/>
+</Amr>

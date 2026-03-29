@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/tavsiye 5/et" positionX="750" positionY="100"/>
+<Word name="2/ol" positionX="650" positionY="200"/>
+<Connection from="4/tavsiye 5/et" to="2/ol" with="cause"/>
+<Word name="1/memnun" positionX="550" positionY="300"/>
+<Connection from="2/ol" to="1/memnun" with="ARG1"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/ol" to="ben" with="ARG0"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="2/ol" to="-" with="polarity"/>
+<Connection from="4/tavsiye 5/et" to="ben" with="ARG0"/>
+<Connection from="4/tavsiye 5/et" to="-" with="polarity"/>
+</Amr>

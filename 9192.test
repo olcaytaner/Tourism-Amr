@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/yap" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="3/yap" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/yap" to="o" with="ARG0"/>
+<Word name="2/temizlik" positionX="850" positionY="200"/>
+<Connection from="3/yap" to="2/temizlik"/>
+<Word name="1/günlük" positionX="750" positionY="300"/>
+<Connection from="2/temizlik" to="1/günlük" with="mod"/>
+</Amr>

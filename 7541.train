@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/al:concession" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="4/al:concession" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="4/al:concession" to="ben" with="ARG0"/>
+</Amr>

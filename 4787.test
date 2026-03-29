@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/kapat" positionX="750" positionY="100"/>
+<Word name="1/teşekkür 2/et" positionX="650" positionY="200"/>
+<Connection from="3/kapat" to="1/teşekkür 2/et" with="prep-after"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/kapat" to="o" with="ARG0"/>
+</Amr>

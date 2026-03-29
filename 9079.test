@@ -1,0 +1,9 @@
+<Amr>
+<Word name="1/yararlan" positionX="750" positionY="100"/>
+<Word name="2/ama" positionX="650" positionY="200"/>
+<Connection from="1/yararlan" to="2/ama"/>
+<Word name="3/güzel" positionX="750" positionY="200"/>
+<Connection from="1/yararlan" to="3/güzel"/>
+<Word name="4/." positionX="850" positionY="200"/>
+<Connection from="1/yararlan" to="4/."/>
+</Amr>

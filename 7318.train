@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/büfe" positionX="750" positionY="100"/>
+<Word name="1/plaj" positionX="650" positionY="200"/>
+<Connection from="5/büfe" to="1/plaj" with="location"/>
+<Word name="3/ilgili" positionX="750" positionY="200"/>
+<Connection from="5/büfe" to="3/ilgili"/>
+<Word name="2/tek" positionX="650" positionY="300"/>
+<Connection from="3/ilgili" to="2/tek" with="mod"/>
+<Word name="4/plaj" positionX="850" positionY="200"/>
+<Connection from="5/büfe" to="4/plaj" with="mod"/>
+</Amr>

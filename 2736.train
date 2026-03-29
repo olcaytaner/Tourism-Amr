@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/temizlik 4/yap" positionX="750" positionY="100"/>
+<Word name="rate-entity" positionX="650" positionY="200"/>
+<Connection from="3/temizlik 4/yap" to="rate-entity" with="frequency"/>
+<Word name="1" positionX="550" positionY="300"/>
+<Connection from="rate-entity" to="1" with="quant"/>
+<Word name="2/gün" positionX="650" positionY="300"/>
+<Connection from="rate-entity" to="2/gün" with="unit"/>
+</Amr>

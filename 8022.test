@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/memnun 3/kal" positionX="650" positionY="200"/>
+<Connection from="and" to="2/memnun 3/kal" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="2/memnun 3/kal" to="biz" with="ARG0"/>
+<Word name="1/çok" positionX="650" positionY="300"/>
+<Connection from="2/memnun 3/kal" to="1/çok" with="degree"/>
+<Word name="6/müsait" positionX="750" positionY="200"/>
+<Connection from="and" to="6/müsait" with="op2"/>
+<Word name="5/şua" positionX="650" positionY="300"/>
+<Connection from="6/müsait" to="5/şua"/>
+<Word name="sen" positionX="550" positionY="400"/>
+<Connection from="5/şua" to="sen" with="poss"/>
+<Word name="4/şu" positionX="650" positionY="400"/>
+<Connection from="5/şua" to="4/şu"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="6/müsait" to="-" with="polarity"/>
+</Amr>

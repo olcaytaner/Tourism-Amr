@@ -1,0 +1,11 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="2/yap" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="2/yap"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="2/yap" to="-" with="polarity"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/yap" to="ben" with="ARG0"/>
+<Word name="1/puanlama" positionX="750" positionY="300"/>
+<Connection from="2/yap" to="1/puanlama" with="ARG1"/>
+</Amr>

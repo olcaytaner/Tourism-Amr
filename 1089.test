@@ -1,0 +1,11 @@
+<Amr>
+<Word name="distance-quantity" positionX="750" positionY="100"/>
+<Word name="3/400" positionX="650" positionY="200"/>
+<Connection from="distance-quantity" to="3/400" with="quant"/>
+<Word name="4/metre" positionX="750" positionY="200"/>
+<Connection from="distance-quantity" to="4/metre" with="unit"/>
+<Word name="2/sahil" positionX="850" positionY="200"/>
+<Connection from="distance-quantity" to="2/sahil" with="domain"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="distance-quantity" to="-" with="polarity"/>
+</Amr>

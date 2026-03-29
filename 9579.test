@@ -1,0 +1,7 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="3/hizmet 4/ver" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="3/hizmet 4/ver"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="3/hizmet 4/ver" to="onlar" with="ARG0"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/yap" positionX="750" positionY="100"/>
+<Word name="3/plan" positionX="650" positionY="200"/>
+<Connection from="4/yap" to="3/plan" with="ARG1"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="4/yap" to="biz" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="4/yap" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/karşıla" positionX="650" positionY="200"/>
+<Connection from="and" to="2/karşıla" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="2/karşıla" to="o" with="ARG0"/>
+<Word name="1/istek" positionX="650" positionY="300"/>
+<Connection from="2/karşıla" to="1/istek" with="ARG1"/>
+<Word name="biz" positionX="550" positionY="400"/>
+<Connection from="1/istek" to="biz" with="poss"/>
+<Word name="3/süper" positionX="750" positionY="200"/>
+<Connection from="and" to="3/süper" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/süper" to="o" with="domain"/>
+</Amr>

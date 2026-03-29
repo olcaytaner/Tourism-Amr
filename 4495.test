@@ -1,0 +1,16 @@
+<Amr>
+<Word name="5/yeşillik" positionX="750" positionY="100"/>
+<Word name="mümkün" positionX="650" positionY="200"/>
+<Connection from="5/yeşillik" to="mümkün"/>
+<Word name="1/al" positionX="550" positionY="300"/>
+<Connection from="mümkün" to="1/al"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="1/al" to="o" with="ARG0"/>
+<Connection from="1/al" to="o" with="poss"/>
+<Word name="2/otel" positionX="750" positionY="200"/>
+<Connection from="5/yeşillik" to="2/otel"/>
+<Word name="3/iç" positionX="650" positionY="300"/>
+<Connection from="2/otel" to="3/iç" with="location"/>
+<Word name="4/düz" positionX="850" positionY="200"/>
+<Connection from="5/yeşillik" to="4/düz" with="mod"/>
+</Amr>

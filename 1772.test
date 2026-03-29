@@ -1,0 +1,19 @@
+<Amr>
+<Word name="5/düşün" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/düşün" to="ben" with="ARG0"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="5/düşün" to="mümkün"/>
+<Word name="4/al" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="4/al" with="ARG1"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="4/al" to="-" with="polarity"/>
+<Connection from="4/al" to="ben" with="ARG0"/>
+<Word name="3/karşılık" positionX="750" positionY="400"/>
+<Connection from="4/al" to="3/karşılık"/>
+<Word name="2/para" positionX="650" positionY="500"/>
+<Connection from="3/karşılık" to="2/para" with="mod"/>
+<Word name="1/ver" positionX="550" positionY="600"/>
+<Connection from="2/para" to="1/ver"/>
+<Connection from="1/ver" to="ben" with="poss"/>
+</Amr>

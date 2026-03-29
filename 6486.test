@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/beğen" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="4/beğen" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="4/beğen" to="ben" with="ARG0"/>
+<Word name="1/lezzet" positionX="850" positionY="200"/>
+<Connection from="4/beğen" to="1/lezzet"/>
+<Word name="2/ol" positionX="750" positionY="300"/>
+<Connection from="1/lezzet" to="2/ol"/>
+<Word name="3/da" positionX="850" positionY="300"/>
+<Connection from="1/lezzet" to="3/da" with="manner"/>
+</Amr>

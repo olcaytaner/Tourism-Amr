@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/memnun 2/kal" positionX="750" positionY="100"/>
+<Word name="3/kesinlikle" positionX="650" positionY="200"/>
+<Connection from="1/memnun 2/kal" to="3/kesinlikle"/>
+<Word name="4/." positionX="750" positionY="200"/>
+<Connection from="1/memnun 2/kal" to="4/."/>
+</Amr>

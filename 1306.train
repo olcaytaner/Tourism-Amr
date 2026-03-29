@@ -1,0 +1,27 @@
+<Amr>
+<Word name="15/art" positionX="750" positionY="100"/>
+<Word name="13/imkan" positionX="650" positionY="200"/>
+<Connection from="15/art" to="13/imkan" with="ARG1"/>
+<Word name="12/kullan" positionX="550" positionY="300"/>
+<Connection from="13/imkan" to="12/kullan" with="purpose"/>
+<Word name="11/olanak" positionX="450" positionY="400"/>
+<Connection from="12/kullan" to="11/olanak" with="ARG1"/>
+<Word name="10/bu" positionX="350" positionY="500"/>
+<Connection from="11/olanak" to="10/bu" with="mod"/>
+<Word name="9/ziyaretçi" positionX="650" positionY="300"/>
+<Connection from="13/imkan" to="9/ziyaretçi" with="poss"/>
+<Word name="8/ol" positionX="750" positionY="200"/>
+<Connection from="15/art" to="8/ol" with="condition"/>
+<Word name="7/açık" positionX="650" positionY="300"/>
+<Connection from="8/ol" to="7/açık" with="manner"/>
+<Word name="6/etkinlik" positionX="750" positionY="300"/>
+<Connection from="8/ol" to="6/etkinlik" with="ARG0"/>
+<Word name="and" positionX="650" positionY="400"/>
+<Connection from="6/etkinlik" to="and" with="example"/>
+<Word name="1/fitness" positionX="550" positionY="500"/>
+<Connection from="and" to="1/fitness" with="op1"/>
+<Word name="2/hamam" positionX="650" positionY="500"/>
+<Connection from="and" to="2/hamam" with="op2"/>
+<Word name="4/sauna" positionX="750" positionY="500"/>
+<Connection from="and" to="4/sauna" with="op3"/>
+</Amr>

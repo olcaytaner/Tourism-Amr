@@ -1,0 +1,18 @@
+<Amr>
+<Word name="5/belirt" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="5/belirt" to="onlar" with="ARG0"/>
+<Word name="4/ol" positionX="750" positionY="200"/>
+<Connection from="5/belirt" to="4/ol" with="ARG1"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="4/ol" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="4/ol" to="o" with="ARG0"/>
+<Word name="2/an" positionX="850" positionY="300"/>
+<Connection from="4/ol" to="2/an" with="mod"/>
+<Word name="1/şu" positionX="750" positionY="400"/>
+<Connection from="2/an" to="1/şu"/>
+<Word name="3/plan" positionX="950" positionY="300"/>
+<Connection from="4/ol" to="3/plan"/>
+<Connection from="3/plan" to="o" with="poss"/>
+</Amr>

@@ -1,0 +1,20 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="7/al" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="7/al" with="ARG1"/>
+<Word name="6/hizmet" positionX="550" positionY="300"/>
+<Connection from="7/al" to="6/hizmet" with="ARG1"/>
+<Word name="have-degree" positionX="450" positionY="400"/>
+<Connection from="6/hizmet" to="have-degree" with="ARG1-of"/>
+<Word name="2/para" positionX="350" positionY="500"/>
+<Connection from="have-degree" to="2/para" with="ARG4"/>
+<Word name="1/ver" positionX="250" positionY="600"/>
+<Connection from="2/para" to="1/ver" with="ARG1-of"/>
+<Word name="ben" positionX="150" positionY="700"/>
+<Connection from="1/ver" to="ben" with="ARG0"/>
+<Word name="4/iyi" positionX="550" positionY="400"/>
+<Connection from="6/hizmet" to="4/iyi" with="mod"/>
+<Connection from="7/al" to="ben" with="ARG0"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+</Amr>

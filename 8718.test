@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/iyi" positionX="750" positionY="100"/>
+<Word name="2/profil" positionX="650" positionY="200"/>
+<Connection from="3/iyi" to="2/profil"/>
+<Word name="1/misafir" positionX="550" positionY="300"/>
+<Connection from="2/profil" to="1/misafir" with="mod"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="3/iyi" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/puan 3/ver" positionX="750" positionY="100"/>
+<Word name="1/yüz" positionX="650" positionY="200"/>
+<Connection from="2/puan 3/ver" to="1/yüz" with="quant"/>
+</Amr>

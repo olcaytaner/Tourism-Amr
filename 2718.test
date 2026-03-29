@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/iste" positionX="750" positionY="100"/>
+<Word name="2/yap" positionX="650" positionY="200"/>
+<Connection from="6/iste" to="2/yap"/>
+<Word name="3/için 1/ben" positionX="750" positionY="200"/>
+<Connection from="6/iste" to="3/için 1/ben"/>
+<Word name="4/puanla" positionX="850" positionY="200"/>
+<Connection from="6/iste" to="4/puanla" with="ARG1"/>
+<Word name="5/yap" positionX="950" positionY="200"/>
+<Connection from="6/iste" to="5/yap" with="ARG1"/>
+</Amr>

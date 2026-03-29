@@ -1,0 +1,27 @@
+<Amr>
+<Word name="12/ara:location" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="12/ara:location" to="and"/>
+<Word name="2/hizmet" positionX="550" positionY="300"/>
+<Connection from="and" to="2/hizmet" with="op1"/>
+<Connection from="2/hizmet" to="and"/>
+<Word name="6/çöz" positionX="350" positionY="500"/>
+<Connection from="and" to="6/çöz" with="op1"/>
+<Word name="o" positionX="250" positionY="600"/>
+<Connection from="6/çöz" to="o" with="ARG0"/>
+<Connection from="6/çöz" to="o" with="poss"/>
+<Word name="4/problem" positionX="450" positionY="600"/>
+<Connection from="6/çöz" to="4/problem"/>
+<Word name="5/an" positionX="550" positionY="600"/>
+<Connection from="6/çöz" to="5/an" with="location"/>
+<Word name="3/özveri" positionX="450" positionY="500"/>
+<Connection from="and" to="3/özveri" with="op2"/>
+<Word name="1/yakınlık" positionX="650" positionY="300"/>
+<Connection from="and" to="1/yakınlık" with="op2"/>
+<Connection from="1/yakınlık" to="and"/>
+<Word name="11/sebep" positionX="750" positionY="200"/>
+<Connection from="12/ara:location" to="11/sebep" with="mod"/>
+<Word name="9/tercih 10/et" positionX="650" positionY="300"/>
+<Connection from="11/sebep" to="9/tercih 10/et"/>
+<Connection from="9/tercih 10/et" to="o" with="ARG0"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/var" positionX="750" positionY="100"/>
+<Word name="sen" positionX="650" positionY="200"/>
+<Connection from="3/var" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="200"/>
+<Connection from="3/var" to="imperative" with="mode"/>
+<Word name="2/eksiklik" positionX="850" positionY="200"/>
+<Connection from="3/var" to="2/eksiklik"/>
+<Word name="1/personel" positionX="750" positionY="300"/>
+<Connection from="2/eksiklik" to="1/personel" with="mod"/>
+</Amr>

@@ -1,0 +1,26 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/eksil" positionX="650" positionY="200"/>
+<Connection from="and" to="4/eksil" with="op1"/>
+<Word name="3/malzeme" positionX="550" positionY="300"/>
+<Connection from="4/eksil" to="3/malzeme" with="ARG1"/>
+<Word name="2/banyo" positionX="450" positionY="400"/>
+<Connection from="3/malzeme" to="2/banyo" with="mod"/>
+<Word name="1/bazı" positionX="350" positionY="500"/>
+<Connection from="2/banyo" to="1/bazı"/>
+<Word name="5/iste" positionX="750" positionY="200"/>
+<Connection from="and" to="5/iste" with="op2"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="5/iste" to="ben" with="ARG0"/>
+<Word name="6/resepsiyon" positionX="750" positionY="300"/>
+<Connection from="5/iste" to="6/resepsiyon"/>
+<Word name="9/yolla" positionX="850" positionY="200"/>
+<Connection from="and" to="9/yolla" with="op3"/>
+<Word name="onlar" positionX="750" positionY="300"/>
+<Connection from="9/yolla" to="onlar" with="ARG0"/>
+<Word name="7/hemen" positionX="850" positionY="300"/>
+<Connection from="9/yolla" to="7/hemen" with="manner"/>
+<Word name="8/oda" positionX="950" positionY="300"/>
+<Connection from="9/yolla" to="8/oda" with="ARG2"/>
+<Connection from="8/oda" to="ben" with="poss"/>
+</Amr>

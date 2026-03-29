@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/tesis" positionX="750" positionY="100"/>
+<Word name="3/karşıla" positionX="650" positionY="200"/>
+<Connection from="5/tesis" to="3/karşıla"/>
+<Word name="1/gerçekten" positionX="550" positionY="300"/>
+<Connection from="3/karşıla" to="1/gerçekten" with="manner"/>
+<Word name="2/istek" positionX="650" positionY="300"/>
+<Connection from="3/karşıla" to="2/istek"/>
+<Word name="ben" positionX="550" positionY="400"/>
+<Connection from="2/istek" to="ben" with="poss"/>
+</Amr>

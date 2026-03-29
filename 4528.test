@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/iyi" positionX="750" positionY="100"/>
+<Word name="1/otel" positionX="650" positionY="200"/>
+<Connection from="6/iyi" to="1/otel"/>
+<Word name="4/ara" positionX="750" positionY="200"/>
+<Connection from="6/iyi" to="4/ara" with="mod"/>
+<Word name="3/otel" positionX="650" positionY="300"/>
+<Connection from="4/ara" to="3/otel" with="mod"/>
+<Word name="2/git" positionX="550" positionY="400"/>
+<Connection from="3/otel" to="2/git"/>
+<Word name="ben" positionX="450" positionY="500"/>
+<Connection from="2/git" to="ben" with="poss"/>
+<Word name="5/en" positionX="850" positionY="200"/>
+<Connection from="6/iyi" to="5/en" with="manner"/>
+</Amr>

@@ -1,0 +1,28 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/seç" positionX="650" positionY="200"/>
+<Connection from="and" to="6/seç" with="op1"/>
+<Word name="1/biz" positionX="550" positionY="300"/>
+<Connection from="6/seç" to="1/biz" with="ARG0"/>
+<Word name="3/aile" positionX="650" positionY="300"/>
+<Connection from="6/seç" to="3/aile" with="cotheme"/>
+<Word name="2/4" positionX="550" positionY="400"/>
+<Connection from="3/aile" to="2/4" with="quant"/>
+<Word name="ordinal-entity" positionX="750" positionY="300"/>
+<Connection from="6/seç" to="ordinal-entity" with="ord"/>
+<Word name="4/3" positionX="650" positionY="400"/>
+<Connection from="ordinal-entity" to="4/3" with="value"/>
+<Word name="8/otel" positionX="850" positionY="300"/>
+<Connection from="6/seç" to="8/otel" with="ARG1"/>
+<Word name="7/bakımsız" positionX="750" positionY="400"/>
+<Connection from="8/otel" to="7/bakımsız" with="mod"/>
+<Word name="10/tatil" positionX="950" positionY="300"/>
+<Connection from="6/seç" to="10/tatil" with="cause"/>
+<Word name="9/kış" positionX="850" positionY="400"/>
+<Connection from="10/tatil" to="9/kış" with="mod"/>
+<Word name="15/memnun 16/kal" positionX="750" positionY="200"/>
+<Connection from="and" to="15/memnun 16/kal" with="op2"/>
+<Word name="14/çok" positionX="650" positionY="300"/>
+<Connection from="15/memnun 16/kal" to="14/çok" with="degree"/>
+<Connection from="15/memnun 16/kal" to="1/biz" with="ARG0"/>
+</Amr>

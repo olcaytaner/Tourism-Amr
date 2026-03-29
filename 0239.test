@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/iste" positionX="750" positionY="100"/>
+<Word name="5/haberdar 6/ol" positionX="650" positionY="200"/>
+<Connection from="7/iste" to="5/haberdar 6/ol" with="ARG1"/>
+<Word name="2/kampanya" positionX="550" positionY="300"/>
+<Connection from="5/haberdar 6/ol" to="2/kampanya" with="ARG1"/>
+<Word name="3/mail" positionX="650" positionY="300"/>
+<Connection from="5/haberdar 6/ol" to="3/mail" with="medium"/>
+<Word name="1/çok" positionX="750" positionY="200"/>
+<Connection from="7/iste" to="1/çok" with="degree"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="7/iste" to="ben" with="ARG0"/>
+</Amr>

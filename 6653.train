@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/tak" positionX="750" positionY="100"/>
+<Word name="3/yorum" positionX="650" positionY="200"/>
+<Connection from="4/tak" to="3/yorum" with="ARG1"/>
+<Word name="2/kötü" positionX="550" positionY="300"/>
+<Connection from="3/yorum" to="2/kötü" with="mod"/>
+<Word name="siz" positionX="750" positionY="200"/>
+<Connection from="4/tak" to="siz" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="4/tak" to="-" with="polarity"/>
+</Amr>

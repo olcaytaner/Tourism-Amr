@@ -1,0 +1,5 @@
+<Amr>
+<Word name="4/ilgili" positionX="750" positionY="100"/>
+<Word name="1/yabancı" positionX="650" positionY="200"/>
+<Connection from="4/ilgili" to="1/yabancı" with="domain"/>
+</Amr>

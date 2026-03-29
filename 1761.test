@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/git" positionX="650" positionY="200"/>
+<Connection from="and" to="3/git" with="op1"/>
+<Word name="1/tesis" positionX="550" positionY="300"/>
+<Connection from="3/git" to="1/tesis" with="destination"/>
+<Word name="ordinal-entity" positionX="650" positionY="300"/>
+<Connection from="3/git" to="ordinal-entity" with="ord"/>
+<Word name="2/3" positionX="550" positionY="400"/>
+<Connection from="ordinal-entity" to="2/3" with="value"/>
+<Word name="11/kat" positionX="750" positionY="200"/>
+<Connection from="and" to="11/kat" with="op2"/>
+<Word name="7/kalite" positionX="650" positionY="300"/>
+<Connection from="11/kat" to="7/kalite" with="ARG2"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="7/kalite" to="o" with="poss"/>
+<Word name="score-quantity" positionX="750" positionY="300"/>
+<Connection from="11/kat" to="score-quantity" with="ARG1"/>
+<Word name="8/1" positionX="650" positionY="400"/>
+<Connection from="score-quantity" to="8/1" with="quant"/>
+<Word name="9/puan" positionX="750" positionY="400"/>
+<Connection from="score-quantity" to="9/puan" with="unit"/>
+<Word name="6/yıl" positionX="850" positionY="300"/>
+<Connection from="11/kat" to="6/yıl" with="time"/>
+<Word name="5/her" positionX="750" positionY="400"/>
+<Connection from="6/yıl" to="5/her" with="mod"/>
+</Amr>

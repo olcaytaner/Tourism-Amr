@@ -1,0 +1,21 @@
+<Amr>
+<Word name="10/gel" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="10/gel" to="ben" with="ARG0"/>
+<Word name="9/otel" positionX="750" positionY="200"/>
+<Connection from="10/gel" to="9/otel" with="destination"/>
+<Word name="8/bu" positionX="650" positionY="300"/>
+<Connection from="9/otel" to="8/bu" with="mod"/>
+<Word name="6/jest" positionX="850" positionY="200"/>
+<Connection from="10/gel" to="6/jest" with="cause"/>
+<Word name="5/güzel " positionX="750" positionY="300"/>
+<Connection from="6/jest" to="5/güzel " with="mod"/>
+<Word name="3/yap" positionX="850" positionY="300"/>
+<Connection from="6/jest" to="3/yap" with="ARG1-of"/>
+<Word name="1/sevgili" positionX="750" positionY="400"/>
+<Connection from="3/yap" to="1/sevgili" with="ARG0"/>
+<Word name="ben" positionX="650" positionY="500"/>
+<Connection from="1/sevgili" to="ben" with="poss"/>
+<Word name="2/ben" positionX="850" positionY="400"/>
+<Connection from="3/yap" to="2/ben" with="ARG2"/>
+</Amr>

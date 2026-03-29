@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/bardak:location" positionX="750" positionY="100"/>
+<Word name="1/içecek" positionX="650" positionY="200"/>
+<Connection from="3/bardak:location" to="1/içecek"/>
+<Word name="2/kağıt" positionX="750" positionY="200"/>
+<Connection from="3/bardak:location" to="2/kağıt" with="mod"/>
+</Amr>

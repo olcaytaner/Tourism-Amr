@@ -1,0 +1,48 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="12/teşekkür 13/et" positionX="650" positionY="200"/>
+<Connection from="and" to="12/teşekkür 13/et" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="12/teşekkür 13/et" to="ben" with="ARG0"/>
+<Word name="1/unut" positionX="650" positionY="300"/>
+<Connection from="12/teşekkür 13/et" to="1/unut"/>
+<Connection from="12/teşekkür 13/et" to="and"/>
+<Word name="9/bey" positionX="650" positionY="400"/>
+<Connection from="and" to="9/bey" with="ARG1"/>
+<Word name="person" positionX="550" positionY="500"/>
+<Connection from="9/bey" to="person"/>
+<Word name="name" positionX="450" positionY="600"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="8/hatun" positionX="350" positionY="700"/>
+<Connection from="name" to="8/hatun" with="op1"/>
+<Word name="-" positionX="550" positionY="600"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="6/bey" positionX="750" positionY="400"/>
+<Connection from="and" to="6/bey" with="ARG1"/>
+<Connection from="6/bey" to="person"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="5/kadir" positionX="450" positionY="700"/>
+<Connection from="name" to="5/kadir" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="4/personel" positionX="750" positionY="600"/>
+<Connection from="person" to="4/personel" with="mod"/>
+<Word name="3/otel" positionX="650" positionY="700"/>
+<Connection from="4/personel" to="3/otel" with="mod"/>
+<Connection from="3/otel" to="person"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="2/limak" positionX="350" positionY="1000"/>
+<Connection from="name" to="2/limak" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="18/adam" positionX="750" positionY="200"/>
+<Connection from="and" to="18/adam" with="op2"/>
+<Word name="17/muhteşem" positionX="650" positionY="300"/>
+<Connection from="18/adam" to="17/muhteşem" with="mod"/>
+<Word name="16/unut" positionX="850" positionY="200"/>
+<Connection from="and" to="16/unut" with="op3"/>
+<Connection from="16/unut" to="-" with="polarity"/>
+<Connection from="16/unut" to="ben" with="ARG0"/>
+<Word name="14/siz" positionX="950" positionY="300"/>
+<Connection from="16/unut" to="14/siz" with="ARG1"/>
+<Word name="15/hiç" positionX="1050" positionY="300"/>
+<Connection from="16/unut" to="15/hiç" with="degree"/>
+</Amr>

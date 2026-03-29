@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/beğen" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="5/beğen" to="and" with="ARG1"/>
+<Word name="1/lezzet" positionX="550" positionY="300"/>
+<Connection from="and" to="1/lezzet" with="op1"/>
+<Word name="3/çeşit" positionX="650" positionY="300"/>
+<Connection from="and" to="3/çeşit" with="op2"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="and" to="o" with="poss"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="5/beğen" to="ben" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="5/beğen" to="-" with="polarity"/>
+</Amr>

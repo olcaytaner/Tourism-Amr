@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/yön" positionX="750" positionY="100"/>
+<Word name="1/hoş 2/git" positionX="650" positionY="200"/>
+<Connection from="4/yön" to="1/hoş 2/git" with="ARG0-of"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="4/yön" to="-" with="polarity"/>
+</Amr>

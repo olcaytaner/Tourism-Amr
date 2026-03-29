@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/gel" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="2/gel" to="-" with="polarity"/>
+<Word name="1/fatura" positionX="750" positionY="200"/>
+<Connection from="2/gel" to="1/fatura" with="ARG0"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="1/fatura" to="ben" with="poss"/>
+</Amr>

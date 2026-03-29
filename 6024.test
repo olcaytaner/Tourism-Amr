@@ -1,0 +1,13 @@
+<Amr>
+<Word name="ordinal-entity:ord" positionX="750" positionY="100"/>
+<Word name="4" positionX="650" positionY="200"/>
+<Connection from="ordinal-entity:ord" to="4" with="value"/>
+<Word name="2/ol" positionX="750" positionY="200"/>
+<Connection from="ordinal-entity:ord" to="2/ol" with="cause"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="2/ol" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="2/ol" to="o" with="poss"/>
+<Word name="1/kusursuz" positionX="850" positionY="300"/>
+<Connection from="2/ol" to="1/kusursuz" with="manner"/>
+</Amr>

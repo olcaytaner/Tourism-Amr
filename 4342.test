@@ -1,0 +1,14 @@
+<Amr>
+<Word name="4/uğra" positionX="750" positionY="100"/>
+<Word name="2/belirle" positionX="650" positionY="200"/>
+<Connection from="4/uğra" to="2/belirle" with="prep-after"/>
+<Word name="1/tarih" positionX="550" positionY="300"/>
+<Connection from="2/belirle" to="1/tarih" with="ARG1"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="2/belirle" to="onlar" with="ARG0"/>
+<Word name="3/acenta" positionX="750" positionY="200"/>
+<Connection from="4/uğra" to="3/acenta" with="ARG1"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="3/acenta" to="biz" with="poss"/>
+<Connection from="4/uğra" to="onlar" with="ARG0"/>
+</Amr>

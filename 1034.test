@@ -1,0 +1,19 @@
+<Amr>
+<Word name="9/iyi" positionX="750" positionY="100"/>
+<Word name="8/en" positionX="650" positionY="200"/>
+<Connection from="9/iyi" to="8/en" with="degree"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="9/iyi" to="o" with="domain"/>
+<Word name="6/otel" positionX="850" positionY="200"/>
+<Connection from="9/iyi" to="6/otel" with="poss"/>
+<Word name="5/yıldızlı" positionX="750" positionY="300"/>
+<Connection from="6/otel" to="5/yıldızlı" with="mod"/>
+<Word name="score-quantity" positionX="650" positionY="400"/>
+<Connection from="5/yıldızlı" to="score-quantity" with="mod"/>
+<Word name="4/5" positionX="550" positionY="500"/>
+<Connection from="score-quantity" to="4/5" with="quant"/>
+<Word name="3/git" positionX="850" positionY="300"/>
+<Connection from="6/otel" to="3/git" with="ARG1-of"/>
+<Word name="ben" positionX="750" positionY="400"/>
+<Connection from="3/git" to="ben" with="ARG0"/>
+</Amr>

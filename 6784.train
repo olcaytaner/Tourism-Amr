@@ -1,0 +1,17 @@
+<Amr>
+<Word name="9/sahip 1/bugün" positionX="750" positionY="100"/>
+<Word name="2/kadar" positionX="650" positionY="200"/>
+<Connection from="9/sahip 1/bugün" to="2/kadar"/>
+<Word name="3/kal" positionX="750" positionY="200"/>
+<Connection from="9/sahip 1/bugün" to="3/kal"/>
+<Word name="4/otel" positionX="850" positionY="200"/>
+<Connection from="9/sahip 1/bugün" to="4/otel"/>
+<Word name="5/iç" positionX="950" positionY="200"/>
+<Connection from="9/sahip 1/bugün" to="5/iç"/>
+<Word name="6/en" positionX="1050" positionY="200"/>
+<Connection from="9/sahip 1/bugün" to="6/en"/>
+<Word name="7/iyi" positionX="1150" positionY="200"/>
+<Connection from="9/sahip 1/bugün" to="7/iyi"/>
+<Word name="8/yemek" positionX="1250" positionY="200"/>
+<Connection from="9/sahip 1/bugün" to="8/yemek"/>
+</Amr>

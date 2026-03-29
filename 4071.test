@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/düşün" positionX="750" positionY="100"/>
+<Word name="2/tur" positionX="650" positionY="200"/>
+<Connection from="3/düşün" to="2/tur" with="ARG1"/>
+<Word name="1/gap" positionX="550" positionY="300"/>
+<Connection from="2/tur" to="1/gap" with="mod"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="3/düşün" to="biz" with="ARG0"/>
+</Amr>

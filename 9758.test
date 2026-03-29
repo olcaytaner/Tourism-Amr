@@ -1,0 +1,10 @@
+<Amr>
+<Word name="3/sor" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/sor" to="o" with="ARG0"/>
+<Word name="1/devamlı" positionX="750" positionY="200"/>
+<Connection from="3/sor" to="1/devamlı" with="manner"/>
+<Word name="2/ara" positionX="850" positionY="200"/>
+<Connection from="3/sor" to="2/ara"/>
+<Connection from="2/ara" to="o" with="ARG0"/>
+</Amr>

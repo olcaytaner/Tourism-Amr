@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/türk 2/yönelik" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="1/türk 2/yönelik" to="o" with="domain"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="1/türk 2/yönelik" to="-" with="polarity"/>
+</Amr>

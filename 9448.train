@@ -1,0 +1,37 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/gel" positionX="650" positionY="200"/>
+<Connection from="and" to="2/gel" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="2/gel" to="biz" with="ARG0"/>
+<Word name="1/resepsiyon" positionX="650" positionY="300"/>
+<Connection from="2/gel" to="1/resepsiyon" with="location"/>
+<Word name="8/de" positionX="750" positionY="200"/>
+<Connection from="and" to="8/de" with="op2"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="8/de" to="and" with="ARG1"/>
+<Word name="4/yor" positionX="550" positionY="400"/>
+<Connection from="and" to="4/yor" with="op1"/>
+<Word name="3/arkadaş" positionX="450" positionY="500"/>
+<Connection from="4/yor" to="3/arkadaş"/>
+<Word name="-" positionX="550" positionY="500"/>
+<Connection from="4/yor" to="-" with="polarity"/>
+<Word name="6/getir" positionX="650" positionY="400"/>
+<Connection from="and" to="6/getir" with="op2"/>
+<Word name="5/biz" positionX="550" positionY="500"/>
+<Connection from="6/getir" to="5/biz" with="ARG0"/>
+<Word name="7/bavul" positionX="650" positionY="500"/>
+<Connection from="6/getir" to="7/bavul" with="ARG1"/>
+<Word name="10/karşılık 11/ver" positionX="850" positionY="200"/>
+<Connection from="and" to="10/karşılık 11/ver" with="op3"/>
+<Word name="onlar" positionX="750" positionY="300"/>
+<Connection from="10/karşılık 11/ver" to="onlar" with="ARG0"/>
+<Word name="9/tamam" positionX="850" positionY="300"/>
+<Connection from="10/karşılık 11/ver" to="9/tamam" with="ARG1"/>
+<Word name="12/gül" positionX="950" positionY="200"/>
+<Connection from="and" to="12/gül" with="op4"/>
+<Connection from="12/gül" to="5/biz" with="ARG0"/>
+<Word name="13/geç" positionX="1050" positionY="200"/>
+<Connection from="and" to="13/geç" with="op5"/>
+<Connection from="13/geç" to="5/biz" with="ARG0"/>
+</Amr>

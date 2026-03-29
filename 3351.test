@@ -1,0 +1,13 @@
+<Amr>
+<Word name="have-degree" positionX="750" positionY="100"/>
+<Word name="2/hizmet" positionX="650" positionY="200"/>
+<Connection from="have-degree" to="2/hizmet" with="ARG4"/>
+<Word name="1/al" positionX="550" positionY="300"/>
+<Connection from="2/hizmet" to="1/al" with="ARG1-of"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/al" to="ben" with="ARG0"/>
+<Word name="4/pahalı" positionX="750" positionY="200"/>
+<Connection from="have-degree" to="4/pahalı" with="ARG2"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="have-degree" to="o" with="ARG1"/>
+</Amr>

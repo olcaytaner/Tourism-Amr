@@ -1,0 +1,19 @@
+<Amr>
+<Word name="10/sık" positionX="750" positionY="100"/>
+<Word name="3/ol" positionX="650" positionY="200"/>
+<Connection from="10/sık" to="3/ol" with="concession"/>
+<Word name="1/yer 2/yer" positionX="550" positionY="300"/>
+<Connection from="3/ol" to="1/yer 2/yer" with="manner"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/ol" to="o" with="ARG0"/>
+<Word name="6/alacart" positionX="750" positionY="200"/>
+<Connection from="10/sık" to="6/alacart" with="ARG1"/>
+<Word name="5/tüm" positionX="650" positionY="300"/>
+<Connection from="6/alacart" to="5/tüm" with="mod"/>
+<Word name="9/yer" positionX="850" positionY="200"/>
+<Connection from="10/sık" to="9/yer" with="location"/>
+<Word name="7/tek" positionX="750" positionY="300"/>
+<Connection from="9/yer" to="7/tek" with="mod"/>
+<Word name="onlar" positionX="950" positionY="200"/>
+<Connection from="10/sık" to="onlar" with="ARG0"/>
+</Amr>

@@ -1,0 +1,10 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/iyi" positionX="650" positionY="200"/>
+<Connection from="and" to="1/iyi"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/iyi" to="o" with="domain"/>
+<Word name="2/ilgili" positionX="750" positionY="200"/>
+<Connection from="and" to="2/ilgili"/>
+<Connection from="2/ilgili" to="o" with="domain"/>
+</Amr>

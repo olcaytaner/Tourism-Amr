@@ -1,0 +1,24 @@
+<Amr>
+<Word name="8/ayrıl" positionX="750" positionY="100"/>
+<Word name="2/gel" positionX="650" positionY="200"/>
+<Connection from="8/ayrıl" to="2/gel" with="time"/>
+<Word name="ordinal-entity" positionX="550" positionY="300"/>
+<Connection from="2/gel" to="ordinal-entity" with="ord"/>
+<Word name="1/2" positionX="450" positionY="400"/>
+<Connection from="ordinal-entity" to="1/2" with="value"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="2/gel" to="biz" with="poss"/>
+<Word name="6/kal" positionX="750" positionY="200"/>
+<Connection from="8/ayrıl" to="6/kal" with="prep-by"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="6/kal" to="biz" with="ARG0"/>
+<Word name="5/temporal-quantity" positionX="750" positionY="300"/>
+<Connection from="6/kal" to="5/temporal-quantity" with="duration"/>
+<Word name="4/8" positionX="650" positionY="400"/>
+<Connection from="5/temporal-quantity" to="4/8" with="quant"/>
+<Word name="5/gece" positionX="750" positionY="400"/>
+<Connection from="5/temporal-quantity" to="5/gece" with="unit"/>
+<Word name="7/memnun" positionX="850" positionY="200"/>
+<Connection from="8/ayrıl" to="7/memnun" with="manner"/>
+<Connection from="8/ayrıl" to="biz" with="ARG0"/>
+</Amr>

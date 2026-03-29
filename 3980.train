@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/kibar" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="2/kibar" to="o" with="domain"/>
+<Word name="1/çok" positionX="750" positionY="200"/>
+<Connection from="2/kibar" to="1/çok" with="degree"/>
+</Amr>

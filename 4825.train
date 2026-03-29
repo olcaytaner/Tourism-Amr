@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and 1/bar" positionX="750" positionY="100"/>
+<Word name="2/hizmet" positionX="650" positionY="200"/>
+<Connection from="and 1/bar" to="2/hizmet"/>
+<Word name="3/son" positionX="750" positionY="200"/>
+<Connection from="and 1/bar" to="3/son"/>
+<Word name="4/derece" positionX="850" positionY="200"/>
+<Connection from="and 1/bar" to="4/derece"/>
+<Word name="5/memnun" positionX="950" positionY="200"/>
+<Connection from="and 1/bar" to="5/memnun"/>
+<Word name="6/et" positionX="1050" positionY="200"/>
+<Connection from="and 1/bar" to="6/et"/>
+<Word name="7/personel" positionX="1150" positionY="200"/>
+<Connection from="and 1/bar" to="7/personel"/>
+<Word name="8/hızlı" positionX="1250" positionY="200"/>
+<Connection from="and 1/bar" to="8/hızlı"/>
+</Amr>

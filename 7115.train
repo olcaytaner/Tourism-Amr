@@ -1,0 +1,34 @@
+<Amr>
+<Word name="9/belirt" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="9/belirt" to="onlar" with="ARG0"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="9/belirt" to="and"/>
+<Word name="8/gel" positionX="650" positionY="300"/>
+<Connection from="and" to="8/gel" with="ARG1"/>
+<Connection from="8/gel" to="onlar" with="ARG0"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="8/gel" to="o" with="poss"/>
+<Word name="6/ol" positionX="750" positionY="400"/>
+<Connection from="8/gel" to="6/ol"/>
+<Connection from="6/ol" to="o" with="ARG0"/>
+<Connection from="6/ol" to="o" with="poss"/>
+<Word name="7/acenta" positionX="850" positionY="400"/>
+<Connection from="8/gel" to="7/acenta"/>
+<Word name="biz" positionX="750" positionY="500"/>
+<Connection from="7/acenta" to="biz" with="poss"/>
+<Word name="5/ol" positionX="750" positionY="300"/>
+<Connection from="and" to="5/ol" with="ARG1"/>
+<Word name="-" positionX="650" positionY="400"/>
+<Connection from="5/ol" to="-" with="polarity"/>
+<Connection from="5/ol" to="o" with="ARG0"/>
+<Word name="2/an" positionX="850" positionY="400"/>
+<Connection from="5/ol" to="2/an" with="mod"/>
+<Word name="1/şu" positionX="750" positionY="500"/>
+<Connection from="2/an" to="1/şu"/>
+<Word name="3/için" positionX="850" positionY="500"/>
+<Connection from="2/an" to="3/için"/>
+<Word name="4/plan" positionX="950" positionY="400"/>
+<Connection from="5/ol" to="4/plan"/>
+<Connection from="4/plan" to="o" with="poss"/>
+</Amr>

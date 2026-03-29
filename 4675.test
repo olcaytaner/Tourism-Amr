@@ -1,0 +1,9 @@
+<Amr>
+<Word name="score-quantity" positionX="750" positionY="100"/>
+<Word name="1/on" positionX="650" positionY="200"/>
+<Connection from="score-quantity" to="1/on" with="scale"/>
+<Word name="3/on" positionX="750" positionY="200"/>
+<Connection from="score-quantity" to="3/on" with="quant"/>
+<Word name="4/puan" positionX="850" positionY="200"/>
+<Connection from="score-quantity" to="4/puan" with="unit"/>
+</Amr>

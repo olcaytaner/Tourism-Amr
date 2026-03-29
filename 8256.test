@@ -1,0 +1,11 @@
+<Amr>
+<Word name="2/sev" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="2/sev" to="biz" with="ARG0"/>
+<Word name="1/çok" positionX="750" positionY="200"/>
+<Connection from="2/sev" to="1/çok" with="degree"/>
+<Word name="3/kendi" positionX="850" positionY="200"/>
+<Connection from="2/sev" to="3/kendi" with="ARG1"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="3/kendi" to="o" with="poss"/>
+</Amr>

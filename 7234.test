@@ -1,0 +1,52 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="21/art" positionX="650" positionY="200"/>
+<Connection from="and" to="21/art" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="21/art" to="o" with="ARG0"/>
+<Word name="19/yet" positionX="650" positionY="300"/>
+<Connection from="21/art" to="19/yet"/>
+<Connection from="19/yet" to="o" with="ARG0"/>
+<Word name="10/bura" positionX="650" positionY="400"/>
+<Connection from="19/yet" to="10/bura" with="location"/>
+<Word name="16/çeşit" positionX="750" positionY="400"/>
+<Connection from="19/yet" to="16/çeşit"/>
+<Word name="15/yemek" positionX="650" positionY="500"/>
+<Connection from="16/çeşit" to="15/yemek" with="mod"/>
+<Word name="mümkün" positionX="550" positionY="600"/>
+<Connection from="15/yemek" to="mümkün"/>
+<Word name="12/ye" positionX="450" positionY="700"/>
+<Connection from="mümkün" to="12/ye"/>
+<Word name="sen" positionX="350" positionY="800"/>
+<Connection from="12/ye" to="sen" with="poss"/>
+<Word name="11/gerçekten" positionX="450" positionY="800"/>
+<Connection from="12/ye" to="11/gerçekten" with="manner"/>
+<Word name="13/az" positionX="650" positionY="600"/>
+<Connection from="15/yemek" to="13/az" with="mod"/>
+<Word name="14/öz" positionX="750" positionY="600"/>
+<Connection from="15/yemek" to="14/öz" with="mod"/>
+<Word name="17/ile" positionX="750" positionY="500"/>
+<Connection from="16/çeşit" to="17/ile"/>
+<Word name="18/biz" positionX="850" positionY="400"/>
+<Connection from="19/yet" to="18/biz"/>
+<Word name="20/de" positionX="950" positionY="400"/>
+<Connection from="19/yet" to="20/de"/>
+<Word name="22/bile" positionX="750" positionY="300"/>
+<Connection from="21/art" to="22/bile"/>
+<Word name="7/şaşır" positionX="750" positionY="200"/>
+<Connection from="and" to="7/şaşır" with="op2"/>
+<Word name="4/tesis" positionX="650" positionY="300"/>
+<Connection from="7/şaşır" to="4/tesis" with="location"/>
+<Word name="3/dahil" positionX="550" positionY="400"/>
+<Connection from="4/tesis" to="3/dahil" with="mod"/>
+<Word name="2/şey" positionX="450" positionY="500"/>
+<Connection from="3/dahil" to="2/şey"/>
+<Word name="1/her" positionX="350" positionY="600"/>
+<Connection from="2/şey" to="1/her"/>
+<Word name="6/yiyecek" positionX="750" positionY="300"/>
+<Connection from="7/şaşır" to="6/yiyecek"/>
+<Word name="5/ne" positionX="650" positionY="400"/>
+<Connection from="6/yiyecek" to="5/ne" with="mod"/>
+<Word name="8/insan" positionX="850" positionY="300"/>
+<Connection from="7/şaşır" to="8/insan" with="ARG0"/>
+</Amr>

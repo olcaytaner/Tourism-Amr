@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/var" positionX="750" positionY="100"/>
+<Word name="benze" positionX="650" positionY="200"/>
+<Connection from="5/var" to="benze" with="ARG1"/>
+<Word name="1/film" positionX="550" positionY="300"/>
+<Connection from="benze" to="1/film" with="ARG0"/>
+<Word name="4/deniz" positionX="650" positionY="300"/>
+<Connection from="benze" to="4/deniz" with="ARG1"/>
+</Amr>

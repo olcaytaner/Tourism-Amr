@@ -1,0 +1,15 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="2/küçük" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="2/küçük" with="ARG1"/>
+<Word name="1/çok" positionX="550" positionY="300"/>
+<Connection from="2/küçük" to="1/çok" with="degree"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/küçük" to="o" with="domain"/>
+<Word name="4/iyi" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="4/iyi" with="ARG2"/>
+<Word name="3/temizlik" positionX="650" positionY="300"/>
+<Connection from="4/iyi" to="3/temizlik" with="domain"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="3/temizlik" to="o" with="poss"/>
+</Amr>

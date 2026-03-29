@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/al" positionX="650" positionY="200"/>
+<Connection from="and" to="2/al" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="2/al" to="biz" with="ARG0"/>
+<Word name="1/masaj" positionX="650" positionY="300"/>
+<Connection from="2/al" to="1/masaj" with="ARG1"/>
+<Word name="6/profesyonel" positionX="750" positionY="200"/>
+<Connection from="and" to="6/profesyonel" with="op2"/>
+<Word name="4/kız" positionX="650" positionY="300"/>
+<Connection from="6/profesyonel" to="4/kız"/>
+<Word name="3/yap" positionX="550" positionY="400"/>
+<Connection from="4/kız" to="3/yap"/>
+<Word name="5/iş" positionX="750" positionY="300"/>
+<Connection from="6/profesyonel" to="5/iş" with="mod"/>
+</Amr>

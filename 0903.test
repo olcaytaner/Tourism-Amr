@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/uygun" positionX="750" positionY="100"/>
+<Word name="2/damak 3/tat" positionX="650" positionY="200"/>
+<Connection from="4/uygun" to="2/damak 3/tat" with="beneficiary"/>
+<Word name="country" positionX="550" positionY="300"/>
+<Connection from="2/damak 3/tat" to="country" with="poss"/>
+<Word name="Türkiye" positionX="450" positionY="400"/>
+<Connection from="country" to="Türkiye" with="wiki"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="Türkiye" positionX="450" positionY="500"/>
+<Connection from="name" to="Türkiye" with="op1"/>
+</Amr>

@@ -1,0 +1,18 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="6/konakla" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="6/konakla"/>
+<Word name="2/ücret" positionX="550" positionY="300"/>
+<Connection from="6/konakla" to="2/ücret" with="instrunment"/>
+<Word name="1/öde" positionX="450" positionY="400"/>
+<Connection from="2/ücret" to="1/öde" with="ARG1-of"/>
+<Word name="ben" positionX="550" positionY="400"/>
+<Connection from="2/ücret" to="ben" with="ARG0"/>
+<Word name="5/tesis" positionX="650" positionY="300"/>
+<Connection from="6/konakla" to="5/tesis" with="location"/>
+<Word name="4/iyi" positionX="550" positionY="400"/>
+<Connection from="5/tesis" to="4/iyi" with="mod"/>
+<Word name="3/daha" positionX="450" positionY="500"/>
+<Connection from="4/iyi" to="3/daha" with="degree"/>
+<Connection from="6/konakla" to="ben" with="ARG0"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="have-degree" positionX="750" positionY="100"/>
+<Word name="2/para" positionX="650" positionY="200"/>
+<Connection from="have-degree" to="2/para" with="ARG4"/>
+<Word name="1/ver" positionX="550" positionY="300"/>
+<Connection from="2/para" to="1/ver" with="mod"/>
+<Word name="5/oda" positionX="750" positionY="200"/>
+<Connection from="have-degree" to="5/oda" with="ARG1"/>
+</Amr>

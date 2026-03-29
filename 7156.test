@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/gel" positionX="750" positionY="100"/>
+<Word name="2/sonra" positionX="650" positionY="200"/>
+<Connection from="6/gel" to="2/sonra" with="time"/>
+<Word name="1/daha" positionX="550" positionY="300"/>
+<Connection from="2/sonra" to="1/daha" with="degree"/>
+<Word name="5/temsilci" positionX="750" positionY="200"/>
+<Connection from="6/gel" to="5/temsilci" with="ARG0"/>
+<Word name="3/animatör" positionX="650" positionY="300"/>
+<Connection from="5/temsilci" to="3/animatör" with="mod"/>
+<Word name="4/bölge" positionX="750" positionY="300"/>
+<Connection from="5/temsilci" to="4/bölge" with="mod"/>
+</Amr>

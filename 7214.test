@@ -1,0 +1,31 @@
+<Amr>
+<Word name="13/mümkün" positionX="750" positionY="100"/>
+<Word name="12/bul" positionX="650" positionY="200"/>
+<Connection from="13/mümkün" to="12/bul"/>
+<Word name="siz" positionX="550" positionY="300"/>
+<Connection from="12/bul" to="siz" with="ARG0"/>
+<Word name="7/dış" positionX="650" positionY="300"/>
+<Connection from="12/bul" to="7/dış" with="location"/>
+<Word name="6/otel" positionX="550" positionY="400"/>
+<Connection from="7/dış" to="6/otel" with="mod"/>
+<Word name="4/ol" positionX="450" positionY="500"/>
+<Connection from="6/otel" to="4/ol"/>
+<Word name="2/aç" positionX="350" positionY="600"/>
+<Connection from="4/ol" to="2/aç"/>
+<Word name="o" positionX="250" positionY="700"/>
+<Connection from="2/aç" to="o" with="ARG0"/>
+<Word name="1/fiyat" positionX="350" positionY="700"/>
+<Connection from="2/aç" to="1/fiyat" with="mod"/>
+<Word name="3/ekonomik" positionX="450" positionY="600"/>
+<Connection from="4/ol" to="3/ekonomik"/>
+<Word name="5/bu" positionX="550" positionY="500"/>
+<Connection from="6/otel" to="5/bu"/>
+<Word name="8/da" positionX="650" positionY="400"/>
+<Connection from="7/dış" to="8/da"/>
+<Word name="11/yer" positionX="750" positionY="300"/>
+<Connection from="12/bul" to="11/yer"/>
+<Word name="10/kalite" positionX="650" positionY="400"/>
+<Connection from="11/yer" to="10/kalite" with="mod"/>
+<Word name="9/farklı" positionX="550" positionY="500"/>
+<Connection from="10/kalite" to="9/farklı" with="mod"/>
+</Amr>

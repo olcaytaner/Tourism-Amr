@@ -1,0 +1,19 @@
+<Amr>
+<Word name="5/et" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="5/et" to="biz" with="ARG0"/>
+<Word name="1/hep" positionX="750" positionY="200"/>
+<Connection from="5/et" to="1/hep" with="frequency"/>
+<Word name="person" positionX="850" positionY="200"/>
+<Connection from="5/et" to="person"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="2/ets" positionX="650" positionY="400"/>
+<Connection from="name" to="2/ets" with="op1"/>
+<Word name="-" positionX="850" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="3/ile" positionX="950" positionY="300"/>
+<Connection from="person" to="3/ile"/>
+<Word name="4/seyehat" positionX="950" positionY="200"/>
+<Connection from="5/et" to="4/seyehat"/>
+</Amr>

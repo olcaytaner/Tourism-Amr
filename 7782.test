@@ -1,0 +1,21 @@
+<Amr>
+<Word name="9/doğrultu:location" positionX="750" positionY="100"/>
+<Word name="8/aynı" positionX="650" positionY="200"/>
+<Connection from="9/doğrultu:location" to="8/aynı" with="mod"/>
+<Word name="6/düşünce" positionX="550" positionY="300"/>
+<Connection from="8/aynı" to="6/düşünce"/>
+<Word name="5/misafir" positionX="450" positionY="400"/>
+<Connection from="6/düşünce" to="5/misafir" with="mod"/>
+<Word name="3/getir" positionX="350" positionY="500"/>
+<Connection from="5/misafir" to="3/getir"/>
+<Word name="ben" positionX="250" positionY="600"/>
+<Connection from="3/getir" to="ben" with="poss"/>
+<Word name="2/ol" positionX="350" positionY="600"/>
+<Connection from="3/getir" to="2/ol"/>
+<Word name="1/ön" positionX="250" positionY="700"/>
+<Connection from="2/ol" to="1/ön"/>
+<Word name="4/bütün" positionX="450" positionY="500"/>
+<Connection from="5/misafir" to="4/bütün" with="mod"/>
+<Word name="7/ben" positionX="650" positionY="300"/>
+<Connection from="8/aynı" to="7/ben" with="instrument"/>
+</Amr>

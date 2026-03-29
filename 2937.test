@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/yerine 3/getir" positionX="750" positionY="100"/>
+<Word name="1/görev" positionX="650" positionY="200"/>
+<Connection from="2/yerine 3/getir" to="1/görev" with="ARG1"/>
+<Word name="onlar" positionX="750" positionY="200"/>
+<Connection from="2/yerine 3/getir" to="onlar" with="ARG0"/>
+</Amr>

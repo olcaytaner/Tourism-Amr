@@ -1,0 +1,17 @@
+<Amr>
+<Word name="8/safha:location" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="8/safha:location" to="and"/>
+<Word name="3/deniz" positionX="550" positionY="300"/>
+<Connection from="and" to="3/deniz" with="op1"/>
+<Word name="5/kaydırak" positionX="650" positionY="300"/>
+<Connection from="and" to="5/kaydırak" with="location"/>
+<Word name="4/ayrıca" positionX="550" positionY="400"/>
+<Connection from="5/kaydırak" to="4/ayrıca" with="manner"/>
+<Word name="1/havuz" positionX="750" positionY="300"/>
+<Connection from="and" to="1/havuz" with="op3"/>
+<Word name="6/güvenlik" positionX="750" positionY="200"/>
+<Connection from="8/safha:location" to="6/güvenlik"/>
+<Word name="7/hat" positionX="850" positionY="200"/>
+<Connection from="8/safha:location" to="7/hat"/>
+</Amr>

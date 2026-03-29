@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/ver" positionX="750" positionY="100"/>
+<Word name="score-quantity" positionX="650" positionY="200"/>
+<Connection from="3/ver" to="score-quantity" with="ARG1"/>
+<Word name="2/5" positionX="550" positionY="300"/>
+<Connection from="score-quantity" to="2/5" with="quant"/>
+<Word name="1/yıldızlı" positionX="450" positionY="400"/>
+<Connection from="2/5" to="1/yıldızlı" with="mod"/>
+</Amr>

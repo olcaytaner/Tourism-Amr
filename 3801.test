@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/kullan" positionX="750" positionY="100"/>
+<Word name="2/önce" positionX="650" positionY="200"/>
+<Connection from="4/kullan" to="2/önce" with="time"/>
+<Word name="1/daha" positionX="550" positionY="300"/>
+<Connection from="2/önce" to="1/daha" with="degree"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="4/kullan" to="ben" with="ARG0"/>
+</Amr>

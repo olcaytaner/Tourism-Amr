@@ -1,0 +1,16 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/ara" positionX="650" positionY="200"/>
+<Connection from="and" to="3/ara" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="3/ara" to="o" with="ARG0"/>
+<Word name="rate-entity" positionX="650" positionY="300"/>
+<Connection from="3/ara" to="rate-entity" with="frequency"/>
+<Word name="1" positionX="550" positionY="400"/>
+<Connection from="rate-entity" to="1" with="quant"/>
+<Word name="2/gün" positionX="650" positionY="400"/>
+<Connection from="rate-entity" to="2/gün" with="unit"/>
+<Word name="4/sağ 5/ol" positionX="750" positionY="200"/>
+<Connection from="and" to="4/sağ 5/ol" with="op2"/>
+<Connection from="4/sağ 5/ol" to="o" with="ARG0"/>
+</Amr>

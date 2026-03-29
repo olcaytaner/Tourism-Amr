@@ -1,0 +1,5 @@
+<Amr>
+<Word name="rate-entity" positionX="750" positionY="100"/>
+<Word name="1/bir" positionX="650" positionY="200"/>
+<Connection from="rate-entity" to="1/bir" with="quant"/>
+</Amr>

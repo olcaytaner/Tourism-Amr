@@ -1,0 +1,13 @@
+<Amr>
+<Word name="3/gel" positionX="750" positionY="100"/>
+<Word name="imperative" positionX="650" positionY="200"/>
+<Connection from="3/gel" to="imperative" with="mode"/>
+<Word name="4/kampanya" positionX="750" positionY="200"/>
+<Connection from="3/gel" to="4/kampanya" with="ARG0"/>
+<Word name="2/telefon" positionX="850" positionY="200"/>
+<Connection from="3/gel" to="2/telefon" with="ARG1"/>
+<Word name="1/cep" positionX="750" positionY="300"/>
+<Connection from="2/telefon" to="1/cep" with="mod"/>
+<Word name="ben" positionX="850" positionY="300"/>
+<Connection from="2/telefon" to="ben" with="poss"/>
+</Amr>

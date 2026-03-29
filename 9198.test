@@ -1,0 +1,13 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="4/kullan" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="4/kullan"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="4/kullan" to="-" with="polarity"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="4/kullan" to="ben" with="ARG0"/>
+<Word name="2/şart" positionX="750" positionY="300"/>
+<Connection from="4/kullan" to="2/şart" with="cause"/>
+<Word name="1/hava" positionX="650" positionY="400"/>
+<Connection from="2/şart" to="1/hava" with="mod"/>
+</Amr>

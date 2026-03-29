@@ -1,0 +1,9 @@
+<Amr>
+<Word name="have-degree o:ARG1" positionX="750" positionY="100"/>
+<Word name="1/fiyat" 4/iyi:ARG2" positionX="650" positionY="200"/>
+<Connection from="have-degree o" to="1/fiyat:ARG4 4/iyi:ARG2"/>
+<Word name="3/iyi" 3/gayet:mod" positionX="750" positionY="200"/>
+<Connection from="have-degree o" to="3/iyi:ARG2 3/gayet:mod"/>
+<Word name="5/tesis" 1/fiyat:ARG4" positionX="850" positionY="200"/>
+<Connection from="have-degree o" to="5/tesis:ARG1 1/fiyat:ARG4"/>
+</Amr>

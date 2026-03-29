@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/mükemmel" positionX="750" positionY="100"/>
+<Word name="1/tatil" positionX="650" positionY="200"/>
+<Connection from="2/mükemmel" to="1/tatil"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="1/tatil" to="biz" with="poss"/>
+</Amr>

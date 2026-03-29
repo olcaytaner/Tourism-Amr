@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/iyi" positionX="750" positionY="100"/>
+<Word name="1/lezzet" positionX="650" positionY="200"/>
+<Connection from="4/iyi" to="1/lezzet"/>
+<Word name="3/derece" positionX="750" positionY="200"/>
+<Connection from="4/iyi" to="3/derece" with="mod"/>
+<Word name="2/orta" positionX="650" positionY="300"/>
+<Connection from="3/derece" to="2/orta" with="mod"/>
+</Amr>

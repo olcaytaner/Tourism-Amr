@@ -1,0 +1,13 @@
+<Amr>
+<Word name="2/say" positionX="750" positionY="100"/>
+<Word name="sen" positionX="650" positionY="200"/>
+<Connection from="2/say" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="200"/>
+<Connection from="2/say" to="imperative" with="mode"/>
+<Word name="1/family" positionX="850" positionY="200"/>
+<Connection from="2/say" to="1/family"/>
+<Word name="4/the" positionX="950" positionY="200"/>
+<Connection from="2/say" to="4/the" with="mod"/>
+<Word name="3/at" positionX="850" positionY="300"/>
+<Connection from="4/the" to="3/at" with="mod"/>
+</Amr>

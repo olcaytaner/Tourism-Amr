@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/teşekkür 2/et" positionX="750" positionY="100"/>
+<Word name="3/herkes" positionX="650" positionY="200"/>
+<Connection from="1/teşekkür 2/et" to="3/herkes" with="ARG1"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="1/teşekkür 2/et" to="ben" with="ARG0"/>
+</Amr>

@@ -1,0 +1,17 @@
+<Amr>
+<Word name="8/memnun 9/et" positionX="750" positionY="100"/>
+<Word name="2/dış" positionX="650" positionY="200"/>
+<Connection from="8/memnun 9/et" to="2/dış" with="location"/>
+<Word name="1/o" positionX="550" positionY="300"/>
+<Connection from="2/dış" to="1/o" with="mod"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="8/memnun 9/et" to="and"/>
+<Word name="7/kalite" positionX="650" positionY="300"/>
+<Connection from="and" to="7/kalite" with="op1"/>
+<Word name="6/hizmet" positionX="550" positionY="400"/>
+<Connection from="7/kalite" to="6/hizmet" with="mod"/>
+<Word name="5/personel" positionX="450" positionY="500"/>
+<Connection from="6/hizmet" to="5/personel" with="mod"/>
+<Word name="3/konsept" positionX="750" positionY="300"/>
+<Connection from="and" to="3/konsept" with="op2"/>
+</Amr>

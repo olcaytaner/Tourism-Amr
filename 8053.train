@@ -1,0 +1,18 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="5/yaz" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="5/yaz"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="5/yaz" to="ben" with="ARG0"/>
+<Word name="1/ya" positionX="650" positionY="300"/>
+<Connection from="5/yaz" to="1/ya"/>
+<Word name="3/kalk" positionX="750" positionY="300"/>
+<Connection from="5/yaz" to="3/kalk"/>
+<Connection from="3/kalk" to="ben" with="ARG0"/>
+<Word name="2/yaz" positionX="750" positionY="400"/>
+<Connection from="3/kalk" to="2/yaz"/>
+<Word name="o" positionX="650" positionY="500"/>
+<Connection from="2/yaz" to="o" with="ARG0"/>
+<Word name="4/saatlerce" positionX="850" positionY="300"/>
+<Connection from="5/yaz" to="4/saatlerce" with="manner"/>
+</Amr>

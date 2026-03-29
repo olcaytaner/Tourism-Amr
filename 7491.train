@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/iyi" positionX="750" positionY="100"/>
+<Word name="1/o" positionX="650" positionY="200"/>
+<Connection from="4/iyi" to="1/o" with="domain"/>
+<Word name="3/çok" positionX="750" positionY="200"/>
+<Connection from="4/iyi" to="3/çok" with="degree"/>
+</Amr>

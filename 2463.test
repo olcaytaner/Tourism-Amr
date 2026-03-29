@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/uçak" positionX="750" positionY="100"/>
+<Word name="1/küçük" positionX="650" positionY="200"/>
+<Connection from="2/uçak" to="1/küçük" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="2/uçak" to="o" with="domain"/>
+</Amr>

@@ -1,0 +1,36 @@
+<Amr>
+<Word name="12/diret" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="12/diret" to="o" with="ARG0"/>
+<Word name="1/fakat" positionX="750" positionY="200"/>
+<Connection from="12/diret" to="1/fakat"/>
+<Word name="4/dön" positionX="850" positionY="200"/>
+<Connection from="12/diret" to="4/dön"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="4/dön" to="biz" with="ARG0"/>
+<Word name="2/otel" positionX="850" positionY="300"/>
+<Connection from="4/dön" to="2/otel"/>
+<Word name="3/geri" positionX="950" positionY="300"/>
+<Connection from="4/dön" to="3/geri"/>
+<Word name="9/uzat" positionX="950" positionY="200"/>
+<Connection from="12/diret" to="9/uzat"/>
+<Word name="7/telefon" positionX="850" positionY="300"/>
+<Connection from="9/uzat" to="7/telefon"/>
+<Word name="person" positionX="750" positionY="400"/>
+<Connection from="7/telefon" to="person"/>
+<Word name="name" positionX="650" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="6/RUSUN" positionX="550" positionY="600"/>
+<Connection from="name" to="6/RUSUN" with="op1"/>
+<Word name="-" positionX="750" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="8/ben" positionX="950" positionY="300"/>
+<Connection from="9/uzat" to="8/ben"/>
+<Word name="11/al" positionX="1050" positionY="200"/>
+<Connection from="12/diret" to="11/al"/>
+<Connection from="11/al" to="o" with="ARG0"/>
+<Connection from="11/al" to="o" with="poss"/>
+<Word name="10/oda" positionX="1150" positionY="300"/>
+<Connection from="11/al" to="10/oda"/>
+<Connection from="10/oda" to="biz" with="poss"/>
+</Amr>

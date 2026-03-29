@@ -1,0 +1,5 @@
+<Amr>
+<Word name="6/teşekkür 7/et 1/özellikle" positionX="750" positionY="100"/>
+<Word name="2/murat 3/gökmen" positionX="650" positionY="200"/>
+<Connection from="6/teşekkür 7/et 1/özellikle" to="2/murat 3/gökmen" with="ARG1"/>
+</Amr>

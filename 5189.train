@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/hal:location" positionX="750" positionY="100"/>
+<Word name="1/misafir" positionX="650" positionY="200"/>
+<Connection from="3/hal:location" to="1/misafir" with="instrument"/>
+<Word name="2/ilet" positionX="750" positionY="200"/>
+<Connection from="3/hal:location" to="2/ilet"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/ilet" to="ben" with="ARG0"/>
+</Amr>

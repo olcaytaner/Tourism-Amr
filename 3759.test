@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/uygun" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="4/uygun" to="and" with="domain"/>
+<Word name="3/denge" positionX="550" positionY="300"/>
+<Connection from="and" to="3/denge" with="op1"/>
+<Word name="1/fiyat" positionX="450" positionY="400"/>
+<Connection from="3/denge" to="1/fiyat" with="poss"/>
+<Word name="3/denge" positionX="650" positionY="300"/>
+<Connection from="and" to="3/denge" with="op2"/>
+<Word name="2/kalite" positionX="550" positionY="400"/>
+<Connection from="3/denge" to="2/kalite" with="poss"/>
+</Amr>

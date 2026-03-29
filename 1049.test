@@ -1,0 +1,35 @@
+<Amr>
+<Word name="16/memnun 17/kal 1/baş" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="16/memnun 17/kal 1/baş" to="and" with="ARG1"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="and" to="person" with="op1"/>
+<Word name="2/bar" positionX="450" positionY="400"/>
+<Connection from="person" to="2/bar" with="source"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/BENNUR" positionX="450" positionY="500"/>
+<Connection from="name" to="3/BENNUR" with="op1"/>
+<Word name="4/abla" positionX="550" positionY="500"/>
+<Connection from="name" to="4/abla" with="op2"/>
+<Word name="person" positionX="650" positionY="300"/>
+<Connection from="and" to="person" with="op2"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="6/aydoğan" positionX="450" positionY="500"/>
+<Connection from="name" to="6/aydoğan" with="op1"/>
+<Word name="7/bey" positionX="550" positionY="500"/>
+<Connection from="name" to="7/bey" with="op2"/>
+<Word name="person" positionX="750" positionY="300"/>
+<Connection from="and" to="person" with="op3"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="10/dj" positionX="550" positionY="500"/>
+<Connection from="name" to="10/dj" with="op1"/>
+<Word name="11/burak" positionX="650" positionY="500"/>
+<Connection from="name" to="11/burak" with="op2"/>
+<Word name="15/kadro" positionX="850" positionY="300"/>
+<Connection from="and" to="15/kadro" with="op4"/>
+<Word name="14/bütün" positionX="750" positionY="400"/>
+<Connection from="15/kadro" to="14/bütün" with="mod"/>
+<Word name="siz" positionX="750" positionY="200"/>
+<Connection from="16/memnun 17/kal 1/baş" to="siz" with="ARG0"/>
+</Amr>

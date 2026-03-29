@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="8/üret" positionX="650" positionY="200"/>
+<Connection from="and" to="8/üret" with="op1"/>
+<Word name="company" positionX="550" positionY="300"/>
+<Connection from="8/üret" to="company" with="ARG0"/>
+<Word name="name" positionX="450" positionY="400"/>
+<Connection from="company" to="name" with="name"/>
+<Word name="2/hilton" positionX="350" positionY="500"/>
+<Connection from="name" to="2/hilton" with="op1"/>
+<Word name="-" positionX="450" positionY="500"/>
+<Connection from="name" to="-" with="wiki"/>
+<Word name="4/çözüm" positionX="650" positionY="300"/>
+<Connection from="8/üret" to="4/çözüm" with="ARG1"/>
+<Word name="3/geç" positionX="550" positionY="400"/>
+<Connection from="4/çözüm" to="3/geç" with="mod"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="8/üret" to="-" with="polarity"/>
+<Word name="8/üret" positionX="750" positionY="200"/>
+<Connection from="and" to="8/üret" with="op2"/>
+<Word name="7/çözüm" positionX="650" positionY="300"/>
+<Connection from="8/üret" to="7/çözüm" with="ARG1"/>
+<Word name="6/kalıcı" positionX="550" positionY="400"/>
+<Connection from="7/çözüm" to="6/kalıcı" with="mod"/>
+<Word name="2/hilton" positionX="750" positionY="300"/>
+<Connection from="8/üret" to="2/hilton" with="ARG0"/>
+</Amr>

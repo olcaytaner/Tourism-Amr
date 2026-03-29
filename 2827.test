@@ -1,0 +1,13 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/fayda" positionX="650" positionY="200"/>
+<Connection from="and" to="2/fayda" with="op1"/>
+<Word name="1/hepsi" positionX="550" positionY="300"/>
+<Connection from="2/fayda" to="1/hepsi" with="ARG1"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/fayda" to="ben" with="ARG0"/>
+<Word name="3/güzel" positionX="750" positionY="200"/>
+<Connection from="and" to="3/güzel" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/güzel" to="o" with="domain"/>
+</Amr>

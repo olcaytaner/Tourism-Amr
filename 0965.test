@@ -1,0 +1,9 @@
+<Amr>
+<Word name="6/seç" positionX="750" positionY="100"/>
+<Word name="1/biz" positionX="650" positionY="200"/>
+<Connection from="6/seç" to="1/biz" with="ARG0"/>
+<Word name="ordinal-entity" positionX="750" positionY="200"/>
+<Connection from="6/seç" to="ordinal-entity" with="ord"/>
+<Word name="4/3" positionX="650" positionY="300"/>
+<Connection from="ordinal-entity" to="4/3" with="value"/>
+</Amr>

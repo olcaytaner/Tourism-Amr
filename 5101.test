@@ -1,0 +1,16 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/eş" positionX="650" positionY="200"/>
+<Connection from="and" to="2/eş" with="op1"/>
+<Word name="1/ben" positionX="550" positionY="300"/>
+<Connection from="2/eş" to="1/ben" with="domain"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/eş" to="o" with="poss"/>
+<Word name="5/müsait" positionX="750" positionY="200"/>
+<Connection from="and" to="5/müsait" with="op2"/>
+<Connection from="5/müsait" to="1/ben" with="domain"/>
+<Word name="şimdi" positionX="750" positionY="300"/>
+<Connection from="5/müsait" to="şimdi" with="time"/>
+<Word name="-" positionX="850" positionY="300"/>
+<Connection from="5/müsait" to="-" with="polarity"/>
+</Amr>

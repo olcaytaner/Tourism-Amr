@@ -1,0 +1,40 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/memnun 3/kal" positionX="650" positionY="200"/>
+<Connection from="and" to="2/memnun 3/kal" with="op1"/>
+<Word name="1/hiç" positionX="550" positionY="300"/>
+<Connection from="2/memnun 3/kal" to="1/hiç" with="degree"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/memnun 3/kal" to="ben" with="ARG0"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="2/memnun 3/kal" to="-" with="polarity"/>
+<Word name="5/tavsiye 6/et" positionX="750" positionY="200"/>
+<Connection from="and" to="5/tavsiye 6/et" with="op2"/>
+<Word name="4/kimse" positionX="650" positionY="300"/>
+<Connection from="5/tavsiye 6/et" to="4/kimse" with="ARG2"/>
+<Connection from="5/tavsiye 6/et" to="ben" with="ARG0"/>
+<Connection from="5/tavsiye 6/et" to="-" with="polarity"/>
+<Word name="karşılaştır" positionX="850" positionY="200"/>
+<Connection from="and" to="karşılaştır" with="op3"/>
+<Word name="12/otel" positionX="750" positionY="300"/>
+<Connection from="karşılaştır" to="12/otel" with="op1"/>
+<Word name="10/güzel" positionX="650" positionY="400"/>
+<Connection from="12/otel" to="10/güzel" with="mod"/>
+<Word name="9/çok" positionX="550" positionY="500"/>
+<Connection from="10/güzel" to="9/çok" with="degree"/>
+<Word name="7/konum" positionX="650" positionY="500"/>
+<Connection from="10/güzel" to="7/konum" with="domain"/>
+<Word name="o" positionX="550" positionY="600"/>
+<Connection from="7/konum" to="o" with="poss"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="12/otel" to="o" with="domain"/>
+<Word name="18/var" positionX="850" positionY="300"/>
+<Connection from="karşılaştır" to="18/var" with="op2"/>
+<Word name="17/sıkıntı" positionX="750" positionY="400"/>
+<Connection from="18/var" to="17/sıkıntı" with="ARG1"/>
+<Word name="16/ciddi" positionX="650" positionY="500"/>
+<Connection from="17/sıkıntı" to="16/ciddi" with="mod"/>
+<Word name="14/hizmet" positionX="850" positionY="400"/>
+<Connection from="18/var" to="14/hizmet" with="location"/>
+<Connection from="14/hizmet" to="o" with="poss"/>
+</Amr>

@@ -1,0 +1,5 @@
+<Amr>
+<Word name="5/cennet" positionX="750" positionY="100"/>
+<Word name="1/hotel" positionX="650" positionY="200"/>
+<Connection from="5/cennet" to="1/hotel" with="domain"/>
+</Amr>

@@ -1,0 +1,31 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/ara" positionX="650" positionY="200"/>
+<Connection from="and" to="6/ara" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="6/ara" to="o" with="ARG0"/>
+<Word name="2/görevli" positionX="650" positionY="300"/>
+<Connection from="6/ara" to="2/görevli"/>
+<Word name="person" positionX="550" positionY="400"/>
+<Connection from="2/görevli" to="person"/>
+<Word name="name" positionX="450" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/etstur" positionX="350" positionY="600"/>
+<Connection from="name" to="1/etstur" with="op1"/>
+<Word name="-" positionX="550" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="4/telefon" positionX="750" positionY="300"/>
+<Connection from="6/ara" to="4/telefon"/>
+<Word name="3/sadece" positionX="650" positionY="400"/>
+<Connection from="4/telefon" to="3/sadece" with="manner"/>
+<Word name="5/ile" positionX="750" positionY="400"/>
+<Connection from="4/telefon" to="5/ile"/>
+<Word name="10/puan 11/ver" positionX="750" positionY="200"/>
+<Connection from="and" to="10/puan 11/ver" with="op2"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="10/puan 11/ver" to="ben" with="ARG0"/>
+<Word name="7/bu" positionX="750" positionY="300"/>
+<Connection from="10/puan 11/ver" to="7/bu"/>
+<Word name="8/istinaden" positionX="650" positionY="400"/>
+<Connection from="7/bu" to="8/istinaden"/>
+</Amr>

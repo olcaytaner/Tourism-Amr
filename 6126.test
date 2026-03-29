@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/uzak" positionX="750" positionY="100"/>
+<Word name="1/şehir 2/merkez" positionX="650" positionY="200"/>
+<Connection from="4/uzak" to="1/şehir 2/merkez" with="mod"/>
+<Word name="3/çok" positionX="750" positionY="200"/>
+<Connection from="4/uzak" to="3/çok" with="degree"/>
+</Amr>

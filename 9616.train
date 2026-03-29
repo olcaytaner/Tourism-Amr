@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/dar" positionX="750" positionY="100"/>
+<Word name="2/ara" positionX="650" positionY="200"/>
+<Connection from="3/dar" to="2/ara" with="domain"/>
+<Word name="1/koltuk" positionX="550" positionY="300"/>
+<Connection from="2/ara" to="1/koltuk" with="poss"/>
+</Amr>

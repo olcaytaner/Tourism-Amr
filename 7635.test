@@ -1,0 +1,19 @@
+<Amr>
+<Word name="8/tavsiye 9/et" positionX="750" positionY="100"/>
+<Word name="sen" positionX="650" positionY="200"/>
+<Connection from="8/tavsiye 9/et" to="sen" with="ARG0"/>
+<Word name="5/aile" positionX="750" positionY="200"/>
+<Connection from="8/tavsiye 9/et" to="5/aile"/>
+<Word name="4/çocuklu" positionX="650" positionY="300"/>
+<Connection from="5/aile" to="4/çocuklu" with="mod"/>
+<Word name="2/yaş" positionX="550" positionY="400"/>
+<Connection from="4/çocuklu" to="2/yaş" with="mod"/>
+<Word name="1/12" positionX="450" positionY="500"/>
+<Connection from="2/yaş" to="1/12"/>
+<Word name="3/kadar" positionX="550" positionY="500"/>
+<Connection from="2/yaş" to="3/kadar"/>
+<Word name="7/ev" positionX="850" positionY="200"/>
+<Connection from="8/tavsiye 9/et" to="7/ev" with="ARG1"/>
+<Word name="6/göl" positionX="750" positionY="300"/>
+<Connection from="7/ev" to="6/göl" with="mod"/>
+</Amr>

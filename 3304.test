@@ -1,0 +1,20 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/ol" positionX="650" positionY="200"/>
+<Connection from="and" to="3/ol" with="op1"/>
+<Word name="1/siz " positionX="550" positionY="300"/>
+<Connection from="3/ol" to="1/siz " with="ARG0"/>
+<Word name="2/siz" positionX="650" positionY="300"/>
+<Connection from="3/ol" to="2/siz" with="ARG1"/>
+<Word name="mode" positionX="750" positionY="300"/>
+<Connection from="3/ol" to="mode" with="imperative"/>
+<Word name="5/git" positionX="750" positionY="200"/>
+<Connection from="and" to="5/git" with="op2"/>
+<Word name="4/asla" positionX="650" positionY="300"/>
+<Connection from="5/git" to="4/asla" with="manner"/>
+<Connection from="5/git" to="mode" with="imperative"/>
+<Word name="siz" positionX="850" positionY="300"/>
+<Connection from="5/git" to="siz" with="ARG0"/>
+<Word name="-" positionX="950" positionY="300"/>
+<Connection from="5/git" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/iyi" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="3/iyi" to="and" with="domain"/>
+<Word name="1/fiyat" positionX="550" positionY="300"/>
+<Connection from="and" to="1/fiyat" with="op1"/>
+<Word name="2/performans" positionX="650" positionY="300"/>
+<Connection from="and" to="2/performans" with="op2"/>
+</Amr>

@@ -1,0 +1,21 @@
+<Amr>
+<Word name="5/tercih 6/et" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/tercih 6/et" to="ben" with="ARG0"/>
+<Word name="1/bundan" positionX="750" positionY="200"/>
+<Connection from="5/tercih 6/et" to="1/bundan" with="manner"/>
+<Word name="2/sonra" positionX="650" positionY="300"/>
+<Connection from="1/bundan" to="2/sonra"/>
+<Word name="person" positionX="850" positionY="200"/>
+<Connection from="5/tercih 6/et" to="person" with="ARG1"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/ets" positionX="650" positionY="400"/>
+<Connection from="name" to="3/ets" with="op1"/>
+<Word name="-" positionX="850" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="4/tur" positionX="950" positionY="300"/>
+<Connection from="person" to="4/tur"/>
+<Word name="o" positionX="850" positionY="400"/>
+<Connection from="4/tur" to="o" with="poss"/>
+</Amr>

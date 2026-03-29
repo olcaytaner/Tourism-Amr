@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/var" positionX="750" positionY="100"/>
+<Word name="2/sinek" positionX="650" positionY="200"/>
+<Connection from="3/var" to="2/sinek" with="domain"/>
+<Word name="1/çok" positionX="550" positionY="300"/>
+<Connection from="2/sinek" to="1/çok" with="quant"/>
+</Amr>

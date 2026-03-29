@@ -1,0 +1,23 @@
+<Amr>
+<Word name="9/otel" positionX="750" positionY="100"/>
+<Word name="3/yakın" positionX="650" positionY="200"/>
+<Connection from="9/otel" to="3/yakın" with="mod"/>
+<Word name="city" positionX="550" positionY="300"/>
+<Connection from="3/yakın" to="city"/>
+<Word name="name" positionX="450" positionY="400"/>
+<Connection from="city" to="name" with="name"/>
+<Word name="1/istanbul" positionX="350" positionY="500"/>
+<Connection from="name" to="1/istanbul" with="op1"/>
+<Word name="istanbul" positionX="550" positionY="400"/>
+<Connection from="city" to="istanbul" with="wiki"/>
+<Word name="2/çok" positionX="650" positionY="300"/>
+<Connection from="3/yakın" to="2/çok" with="degree"/>
+<Word name="5/iç" positionX="750" positionY="200"/>
+<Connection from="9/otel" to="5/iç" with="mod"/>
+<Word name="4/doğa" positionX="650" positionY="300"/>
+<Connection from="5/iç" to="4/doğa" with="mod"/>
+<Word name="7/bahçe" positionX="850" positionY="200"/>
+<Connection from="9/otel" to="7/bahçe" with="mod"/>
+<Word name="6/muhteşem" positionX="750" positionY="300"/>
+<Connection from="7/bahçe" to="6/muhteşem" with="mod"/>
+</Amr>

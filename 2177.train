@@ -1,0 +1,27 @@
+<Amr>
+<Word name="9/geç" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="9/geç" to="o" with="ARG0"/>
+<Word name="1/kısacası" positionX="750" positionY="200"/>
+<Connection from="9/geç" to="1/kısacası" with="manner"/>
+<Word name="4/fazla" positionX="850" positionY="200"/>
+<Connection from="9/geç" to="4/fazla" with="degree"/>
+<Word name="person" positionX="750" positionY="300"/>
+<Connection from="4/fazla" to="person"/>
+<Word name="name" positionX="650" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/günden" positionX="550" positionY="500"/>
+<Connection from="name" to="3/günden" with="op1"/>
+<Word name="-" positionX="750" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="2/3" positionX="850" positionY="400"/>
+<Connection from="person" to="2/3"/>
+<Word name="6/sıkıcı" positionX="950" positionY="200"/>
+<Connection from="9/geç" to="6/sıkıcı" with="manner"/>
+<Word name="5/çok" positionX="850" positionY="300"/>
+<Connection from="6/sıkıcı" to="5/çok" with="degree"/>
+<Word name="8/kötü" positionX="1050" positionY="200"/>
+<Connection from="9/geç" to="8/kötü" with="manner"/>
+<Word name="7/çok" positionX="950" positionY="300"/>
+<Connection from="8/kötü" to="7/çok" with="degree"/>
+</Amr>

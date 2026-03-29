@@ -1,0 +1,11 @@
+<Amr>
+<Word name="2/hatırla" positionX="750" positionY="100"/>
+<Word name="1/isim" positionX="650" positionY="200"/>
+<Connection from="2/hatırla" to="1/isim" with="ARG1"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="1/isim" to="onlar" with="poss"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="2/hatırla" to="ben" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="2/hatırla" to="-" with="polarity"/>
+</Amr>

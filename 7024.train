@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/sevin" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/sevin" to="ben" with="ARG0"/>
+<Word name="4/gel" positionX="750" positionY="200"/>
+<Connection from="5/sevin" to="4/gel" with="cond"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/gel" to="o" with="ARG0"/>
+<Word name="1/rezervasyon" positionX="750" positionY="300"/>
+<Connection from="4/gel" to="1/rezervasyon"/>
+<Word name="3/yol" positionX="850" positionY="300"/>
+<Connection from="4/gel" to="3/yol" with="instrument"/>
+<Word name="2/mail" positionX="750" positionY="400"/>
+<Connection from="3/yol" to="2/mail" with="mod"/>
+</Amr>

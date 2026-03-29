@@ -1,0 +1,34 @@
+<Amr>
+<Word name="öner" positionX="750" positionY="100"/>
+<Word name="10/yap" positionX="650" positionY="200"/>
+<Connection from="öner" to="10/yap"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="10/yap" to="o" with="ARG0"/>
+<Word name="1/ben" positionX="650" positionY="300"/>
+<Connection from="10/yap" to="1/ben" with="mod"/>
+<Word name="2/göre" positionX="550" positionY="400"/>
+<Connection from="1/ben" to="2/göre"/>
+<Word name="and" positionX="750" positionY="300"/>
+<Connection from="10/yap" to="and"/>
+<Word name="7/yakış" positionX="650" positionY="400"/>
+<Connection from="and" to="7/yakış" with="ARG1"/>
+<Connection from="7/yakış" to="o" with="ARG0"/>
+<Connection from="7/yakış" to="o" with="poss"/>
+<Word name="6/ad" positionX="750" positionY="500"/>
+<Connection from="7/yakış" to="6/ad" with="ARG1"/>
+<Connection from="6/ad" to="o" with="poss"/>
+<Word name="4/kalite" positionX="750" positionY="400"/>
+<Connection from="and" to="4/kalite" with="ARG1"/>
+<Word name="person" positionX="650" positionY="500"/>
+<Connection from="4/kalite" to="person"/>
+<Word name="name" positionX="550" positionY="600"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/hilton" positionX="450" positionY="700"/>
+<Connection from="name" to="3/hilton" with="op1"/>
+<Word name="-" positionX="650" positionY="600"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="9/ol" positionX="850" positionY="300"/>
+<Connection from="10/yap" to="9/ol"/>
+<Word name="8/tam" positionX="750" positionY="400"/>
+<Connection from="9/ol" to="8/tam" with="degree"/>
+</Amr>

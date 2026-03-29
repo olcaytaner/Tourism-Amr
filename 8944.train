@@ -1,0 +1,17 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="6/git" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="6/git" with="ARG1"/>
+<Word name="5/tesis" positionX="550" positionY="300"/>
+<Connection from="6/git" to="5/tesis" with="ARG1"/>
+<Word name="have-degree" positionX="450" positionY="400"/>
+<Connection from="5/tesis" to="have-degree" with="ARG1-of"/>
+<Word name="4/iyi" positionX="350" positionY="500"/>
+<Connection from="have-degree" to="4/iyi" with="ARG2"/>
+<Word name="3/daha" positionX="450" positionY="500"/>
+<Connection from="have-degree" to="3/daha" with="ARG3"/>
+<Word name="2/ücret" positionX="550" positionY="500"/>
+<Connection from="have-degree" to="2/ücret" with="ARG4"/>
+<Word name="1/öde" positionX="450" positionY="600"/>
+<Connection from="2/ücret" to="1/öde" with="ARG1-of"/>
+</Amr>

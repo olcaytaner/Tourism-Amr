@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/çık" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/çık" to="o" with="ARG0"/>
+<Word name="2/yemek" positionX="750" positionY="200"/>
+<Connection from="3/çık" to="2/yemek" with="ARG1"/>
+<Word name="1/günlük" positionX="650" positionY="300"/>
+<Connection from="2/yemek" to="1/günlük" with="mod"/>
+</Amr>

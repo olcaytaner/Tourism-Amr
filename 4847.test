@@ -1,0 +1,42 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="7/güzel" positionX="650" positionY="200"/>
+<Connection from="and" to="7/güzel" with="op1"/>
+<Word name="6/çok" positionX="550" positionY="300"/>
+<Connection from="7/güzel" to="6/çok" with="degree"/>
+<Word name="5/şey" positionX="650" positionY="300"/>
+<Connection from="7/güzel" to="5/şey" with="domain"/>
+<Word name="4/her" positionX="550" positionY="400"/>
+<Connection from="5/şey" to="4/her" with="mod"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="and" to="and" with="op2"/>
+<Word name="10/ilgili" positionX="650" positionY="300"/>
+<Connection from="and" to="10/ilgili" with="op1"/>
+<Word name="8/personel" positionX="550" positionY="400"/>
+<Connection from="10/ilgili" to="8/personel" with="domain"/>
+<Word name="9/çok" positionX="650" positionY="400"/>
+<Connection from="10/ilgili" to="9/çok" with="degree"/>
+<Word name="12/güleryüzlü" positionX="750" positionY="300"/>
+<Connection from="and" to="12/güleryüzlü" with="op2"/>
+<Connection from="12/güleryüzlü" to="8/personel" with="domain"/>
+<Word name="and" positionX="850" positionY="200"/>
+<Connection from="and" to="and" with="op3"/>
+<Word name="16/kullanışlı" positionX="750" positionY="300"/>
+<Connection from="and" to="16/kullanışlı" with="op1"/>
+<Word name="15/çok" positionX="650" positionY="400"/>
+<Connection from="16/kullanışlı" to="15/çok" with="degree"/>
+<Word name="14/pist" positionX="750" positionY="400"/>
+<Connection from="16/kullanışlı" to="14/pist" with="domain"/>
+<Word name="13/kayak" positionX="650" positionY="500"/>
+<Connection from="14/pist" to="13/kayak" with="mod"/>
+<Word name="18/fazla" positionX="850" positionY="300"/>
+<Connection from="and" to="18/fazla" with="op2"/>
+<Word name="22/tercih 23/et" positionX="950" positionY="200"/>
+<Connection from="and" to="22/tercih 23/et" with="op4"/>
+<Word name="19/biz" positionX="850" positionY="300"/>
+<Connection from="22/tercih 23/et" to="19/biz" with="ARG0"/>
+<Word name="21/şey" positionX="950" positionY="300"/>
+<Connection from="22/tercih 23/et" to="21/şey" with="ARG1"/>
+<Word name="20/her" positionX="850" positionY="400"/>
+<Connection from="21/şey" to="20/her" with="mod"/>
+</Amr>

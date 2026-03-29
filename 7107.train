@@ -1,0 +1,24 @@
+<Amr>
+<Word name="8/gönder" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="8/gönder" to="o" with="ARG0"/>
+<Word name="1/zaten" positionX="750" positionY="200"/>
+<Connection from="8/gönder" to="1/zaten" with="manner"/>
+<Word name="3/in" positionX="850" positionY="200"/>
+<Connection from="8/gönder" to="3/in"/>
+<Word name="2/resepsiyon" positionX="750" positionY="300"/>
+<Connection from="3/in" to="2/resepsiyon" with="mod"/>
+<Word name="5/anlat" positionX="950" positionY="200"/>
+<Connection from="8/gönder" to="5/anlat"/>
+<Word name="ben" positionX="850" positionY="300"/>
+<Connection from="5/anlat" to="ben" with="ARG0"/>
+<Word name="4/dürüm" positionX="950" positionY="300"/>
+<Connection from="5/anlat" to="4/dürüm"/>
+<Connection from="4/dürüm" to="o" with="poss"/>
+<Word name="6/yenile" positionX="1050" positionY="200"/>
+<Connection from="8/gönder" to="6/yenile" with="ARG1"/>
+<Connection from="6/yenile" to="o" with="ARG0"/>
+<Connection from="6/yenile" to="o" with="poss"/>
+<Word name="7/oda" positionX="1150" positionY="200"/>
+<Connection from="8/gönder" to="7/oda" with="mod"/>
+</Amr>

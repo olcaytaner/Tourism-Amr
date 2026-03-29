@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/ara" positionX="750" positionY="100"/>
+<Word name="2/rezervasyon" positionX="650" positionY="200"/>
+<Connection from="5/ara" to="2/rezervasyon" with="cause"/>
+<Word name="date-entity" positionX="550" positionY="300"/>
+<Connection from="2/rezervasyon" to="date-entity" with="mod"/>
+<Word name="1/2016" positionX="450" positionY="400"/>
+<Connection from="date-entity" to="1/2016" with="year"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="5/ara" to="-" with="polarity"/>
+</Amr>

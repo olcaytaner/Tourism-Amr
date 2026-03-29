@@ -1,0 +1,11 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="4/yap" positionX="650" positionY="200"/>
+<Connection from="yap" to="4/yap" with="ARG1"/>
+<Word name="3/ora" positionX="550" positionY="300"/>
+<Connection from="4/yap" to="3/ora" with="source"/>
+<Word name="1/her 2/zaman" positionX="650" positionY="300"/>
+<Connection from="4/yap" to="1/her 2/zaman" with="time"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="4/yap" to="ben" with="ARG0"/>
+</Amr>

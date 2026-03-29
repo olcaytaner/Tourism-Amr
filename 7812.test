@@ -1,0 +1,19 @@
+<Amr>
+<Word name="6/gibi 7/gel" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/gibi 7/gel" to="o" with="ARG0"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="6/gibi 7/gel" to="mümkün"/>
+<Word name="5/al" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="5/al"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="5/al" to="-" with="polarity"/>
+<Word name="ben" positionX="650" positionY="400"/>
+<Connection from="5/al" to="ben" with="ARG0"/>
+<Word name="1/bu 2/sefer" positionX="750" positionY="400"/>
+<Connection from="5/al" to="1/bu 2/sefer"/>
+<Word name="4/ilgi" positionX="850" positionY="400"/>
+<Connection from="5/al" to="4/ilgi"/>
+<Word name="3/çok" positionX="750" positionY="500"/>
+<Connection from="4/ilgi" to="3/çok" with="degree"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/zorunda 5/kal" positionX="750" positionY="100"/>
+<Word name="siz" positionX="650" positionY="200"/>
+<Connection from="4/zorunda 5/kal" to="siz" with="ARG0"/>
+<Word name="2/otel" positionX="750" positionY="200"/>
+<Connection from="4/zorunda 5/kal" to="2/otel" with="extent"/>
+<Word name="1/tüm" positionX="650" positionY="300"/>
+<Connection from="2/otel" to="1/tüm" with="degree"/>
+<Word name="3/dolaş" positionX="850" positionY="200"/>
+<Connection from="4/zorunda 5/kal" to="3/dolaş" with="ARG1"/>
+</Amr>

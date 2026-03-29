@@ -1,0 +1,14 @@
+<Amr>
+<Word name="6/yap" positionX="750" positionY="100"/>
+<Word name="1/misafir" positionX="650" positionY="200"/>
+<Connection from="6/yap" to="1/misafir" with="ARG0"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="1/misafir" to="biz" with="poss"/>
+<Word name="4/görüş" positionX="750" positionY="200"/>
+<Connection from="6/yap" to="4/görüş" with="prep-after"/>
+<Word name="2/aile" positionX="650" positionY="300"/>
+<Connection from="4/görüş" to="2/aile" with="ARG1"/>
+<Connection from="4/görüş" to="1/misafir" with="ARG0"/>
+<Word name="5/dönüş" positionX="850" positionY="200"/>
+<Connection from="6/yap" to="5/dönüş" with="ARG1"/>
+</Amr>

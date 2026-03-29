@@ -1,0 +1,10 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="4/az" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="4/az" with="ARG1"/>
+<Word name="1/çeşit" positionX="550" positionY="300"/>
+<Connection from="4/az" to="1/çeşit" with="domain"/>
+<Word name="6/kaliteli" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="6/kaliteli" with="ARG2"/>
+<Connection from="6/kaliteli" to="1/çeşit" with="domain"/>
+</Amr>

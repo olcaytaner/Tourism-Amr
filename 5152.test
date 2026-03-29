@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/oda" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="4/oda" to="and" with="mod"/>
+<Word name="1/normal" positionX="550" positionY="300"/>
+<Connection from="and" to="1/normal" with="op1"/>
+<Word name="2/standart" positionX="650" positionY="300"/>
+<Connection from="and" to="2/standart" with="op2"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="4/oda" to="o" with="domain"/>
+</Amr>

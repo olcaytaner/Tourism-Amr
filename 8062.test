@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/ilgili" positionX="750" positionY="100"/>
+<Word name="2/hepsi" positionX="650" positionY="200"/>
+<Connection from="4/ilgili" to="2/hepsi"/>
+<Word name="1/çalışan" positionX="550" positionY="300"/>
+<Connection from="2/hepsi" to="1/çalışan" with="mod"/>
+<Word name="3/çok" positionX="750" positionY="200"/>
+<Connection from="4/ilgili" to="3/çok" with="degree"/>
+</Amr>

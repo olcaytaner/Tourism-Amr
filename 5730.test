@@ -1,0 +1,15 @@
+<Amr>
+<Word name="öner" positionX="750" positionY="100"/>
+<Word name="6/ol" positionX="650" positionY="200"/>
+<Connection from="öner" to="6/ol"/>
+<Word name="1/ücret" positionX="550" positionY="300"/>
+<Connection from="6/ol" to="1/ücret" with="mod"/>
+<Word name="2/göre" positionX="450" positionY="400"/>
+<Connection from="1/ücret" to="2/göre"/>
+<Word name="3/kalite" positionX="650" positionY="300"/>
+<Connection from="6/ol" to="3/kalite" with="ARG0"/>
+<Word name="5/yüksek" positionX="750" positionY="300"/>
+<Connection from="6/ol" to="5/yüksek" with="manner"/>
+<Word name="4/daha" positionX="650" positionY="400"/>
+<Connection from="5/yüksek" to="4/daha" with="manner"/>
+</Amr>

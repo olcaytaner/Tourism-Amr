@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/memnun" positionX="750" positionY="100"/>
+<Word name="3/restoran" positionX="650" positionY="200"/>
+<Connection from="6/memnun" to="3/restoran"/>
+<Word name="1/ala 2/carte" positionX="550" positionY="300"/>
+<Connection from="3/restoran" to="1/ala 2/carte"/>
+<Word name="4/gerçekten" positionX="750" positionY="200"/>
+<Connection from="6/memnun" to="4/gerçekten" with="manner"/>
+<Word name="5/çok" positionX="850" positionY="200"/>
+<Connection from="6/memnun" to="5/çok" with="degree"/>
+</Amr>

@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/kolay" positionX="750" positionY="100"/>
+<Word name="1/ulaşım" positionX="650" positionY="200"/>
+<Connection from="2/kolay" to="1/ulaşım"/>
+</Amr>

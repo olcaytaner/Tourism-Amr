@@ -1,0 +1,15 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="3/yat" positionX="650" positionY="200"/>
+<Connection from="yap" to="3/yat"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="3/yat" to="biz" with="ARG0"/>
+<Word name="1/bebek" positionX="650" positionY="300"/>
+<Connection from="3/yat" to="1/bebek"/>
+<Word name="ben" positionX="550" positionY="400"/>
+<Connection from="1/bebek" to="ben" with="poss"/>
+<Word name="2/yan" positionX="750" positionY="300"/>
+<Connection from="3/yat" to="2/yan" with="location"/>
+<Word name="4/mecbur" positionX="850" positionY="300"/>
+<Connection from="3/yat" to="4/mecbur" with="manner"/>
+</Amr>

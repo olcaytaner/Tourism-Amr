@@ -1,0 +1,27 @@
+<Amr>
+<Word name="8/tavsiye 9/et" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="8/tavsiye 9/et" to="ben" with="ARG0"/>
+<Word name="3/düşün" positionX="750" positionY="200"/>
+<Connection from="8/tavsiye 9/et" to="3/düşün" with="cond"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="3/düşün" to="siz" with="ARG0"/>
+<Word name="1/eğer" positionX="750" positionY="300"/>
+<Connection from="3/düşün" to="1/eğer"/>
+<Word name="2/gel" positionX="850" positionY="300"/>
+<Connection from="3/düşün" to="2/gel"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="2/gel" to="o" with="ARG0"/>
+<Word name="7/bırak" positionX="850" positionY="200"/>
+<Connection from="8/tavsiye 9/et" to="7/bırak"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="7/bırak" to="-" with="polarity"/>
+<Connection from="7/bırak" to="siz" with="ARG0"/>
+<Word name="5/eşya" positionX="950" positionY="300"/>
+<Connection from="7/bırak" to="5/eşya"/>
+<Connection from="5/eşya" to="siz" with="poss"/>
+<Word name="4/özel" positionX="950" positionY="400"/>
+<Connection from="5/eşya" to="4/özel" with="mod"/>
+<Word name="6/oda" positionX="1050" positionY="300"/>
+<Connection from="7/bırak" to="6/oda" with="location"/>
+</Amr>

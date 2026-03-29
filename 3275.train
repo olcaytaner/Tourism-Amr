@@ -1,0 +1,11 @@
+<Amr>
+<Word name="2/bil" positionX="750" positionY="100"/>
+<Word name="1/ücret" positionX="650" positionY="200"/>
+<Connection from="2/bil" to="1/ücret" with="ARG1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/ücret" to="o" with="poss"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="2/bil" to="-" with="polarity"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="2/bil" to="ben" with="ARG0"/>
+</Amr>

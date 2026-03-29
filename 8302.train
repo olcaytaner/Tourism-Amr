@@ -1,0 +1,9 @@
+<Amr>
+<Word name="city" positionX="750" positionY="100"/>
+<Word name="Paris" positionX="650" positionY="200"/>
+<Connection from="city" to="Paris" with="wiki"/>
+<Word name="name" positionX="750" positionY="200"/>
+<Connection from="city" to="name" with="name"/>
+<Word name="1/paris" positionX="650" positionY="300"/>
+<Connection from="name" to="1/paris" with="op1"/>
+</Amr>

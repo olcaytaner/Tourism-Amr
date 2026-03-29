@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/iste" positionX="750" positionY="100"/>
+<Word name="3/puan 4/ver" positionX="650" positionY="200"/>
+<Connection from="5/iste" to="3/puan 4/ver" with="ARG1"/>
+<Word name="score-quantity" positionX="550" positionY="300"/>
+<Connection from="3/puan 4/ver" to="score-quantity" with="ARG1"/>
+<Word name="2/üç" positionX="450" positionY="400"/>
+<Connection from="score-quantity" to="2/üç" with="quant"/>
+<Word name="1/ortalama" positionX="350" positionY="500"/>
+<Connection from="2/üç" to="1/ortalama" with="mod"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="5/iste" to="ben" with="ARG0"/>
+</Amr>

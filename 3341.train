@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/güleryüzlü" positionX="650" positionY="200"/>
+<Connection from="and" to="4/güleryüzlü" with="op1"/>
+<Word name="3/hepsi" positionX="550" positionY="300"/>
+<Connection from="4/güleryüzlü" to="3/hepsi" with="domain"/>
+<Word name="onlar" positionX="450" positionY="400"/>
+<Connection from="3/hepsi" to="onlar" with="domain"/>
+<Word name="1/hemen 2/hemen" positionX="550" positionY="400"/>
+<Connection from="3/hepsi" to="1/hemen 2/hemen"/>
+<Word name="7/çalış" positionX="750" positionY="200"/>
+<Connection from="and" to="7/çalış" with="op2"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="7/çalış" to="onlar" with="ARG0"/>
+<Word name="5/yardımcı 6/ol" positionX="750" positionY="300"/>
+<Connection from="7/çalış" to="5/yardımcı 6/ol" with="purpose"/>
+<Word name="siz" positionX="650" positionY="400"/>
+<Connection from="5/yardımcı 6/ol" to="siz" with="ARG1"/>
+</Amr>

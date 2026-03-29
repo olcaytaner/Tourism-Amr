@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/düşün" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="3/düşün" to="onlar" with="ARG0"/>
+<Word name="2/an" positionX="750" positionY="200"/>
+<Connection from="3/düşün" to="2/an" with="time"/>
+<Word name="1/şu" positionX="650" positionY="300"/>
+<Connection from="2/an" to="1/şu" with="mod"/>
+</Amr>

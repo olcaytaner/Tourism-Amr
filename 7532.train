@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/dolu" positionX="750" positionY="100"/>
+<Word name="1/yer" positionX="650" positionY="200"/>
+<Connection from="7/dolu" to="1/yer"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="7/dolu" to="and"/>
+<Word name="5/pet 6/şişe" positionX="650" positionY="300"/>
+<Connection from="and" to="5/pet 6/şişe" with="mod"/>
+<Word name="3/koç" positionX="750" positionY="300"/>
+<Connection from="and" to="3/koç" with="mod"/>
+<Word name="2/mısır" positionX="650" positionY="400"/>
+<Connection from="3/koç" to="2/mısır" with="mod"/>
+</Amr>

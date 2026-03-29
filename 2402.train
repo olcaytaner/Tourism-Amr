@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/harika" positionX="750" positionY="100"/>
+<Word name="2/uyum" positionX="650" positionY="200"/>
+<Connection from="3/harika" to="2/uyum" with="domain"/>
+<Word name="1/renk" positionX="550" positionY="300"/>
+<Connection from="2/uyum" to="1/renk" with="poss"/>
+</Amr>

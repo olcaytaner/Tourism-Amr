@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/hizmet 6/ver" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="5/hizmet 6/ver" to="onlar" with="ARG0"/>
+<Word name="1/müdür" positionX="750" positionY="200"/>
+<Connection from="5/hizmet 6/ver" to="1/müdür" with="instrument"/>
+<Word name="2/personel" positionX="850" positionY="200"/>
+<Connection from="5/hizmet 6/ver" to="2/personel" with="instrument"/>
+</Amr>

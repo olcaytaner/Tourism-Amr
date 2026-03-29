@@ -1,0 +1,28 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/memnun" positionX="650" positionY="200"/>
+<Connection from="and" to="3/memnun" with="op1"/>
+<Word name="1/otel" positionX="550" positionY="300"/>
+<Connection from="3/memnun" to="1/otel"/>
+<Word name="siz" positionX="450" positionY="400"/>
+<Connection from="1/otel" to="siz" with="poss"/>
+<Word name="2/çok" positionX="650" positionY="300"/>
+<Connection from="3/memnun" to="2/çok" with="degree"/>
+<Word name="9/tesis" positionX="750" positionY="200"/>
+<Connection from="and" to="9/tesis" with="op2"/>
+<Connection from="9/tesis" to="and"/>
+<Word name="7/temiz" positionX="550" positionY="400"/>
+<Connection from="and" to="7/temiz" with="mod"/>
+<Word name="5/güzel" positionX="650" positionY="400"/>
+<Connection from="and" to="5/güzel" with="mod"/>
+<Word name="4/çok" positionX="550" positionY="500"/>
+<Connection from="5/güzel" to="4/çok" with="degree"/>
+<Word name="12/düşün" positionX="850" positionY="200"/>
+<Connection from="and" to="12/düşün" with="op3"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="12/düşün" to="biz" with="ARG0"/>
+<Word name="10/seneye" positionX="850" positionY="300"/>
+<Connection from="12/düşün" to="10/seneye" with="manner"/>
+<Word name="11/tekrar" positionX="950" positionY="300"/>
+<Connection from="12/düşün" to="11/tekrar"/>
+</Amr>

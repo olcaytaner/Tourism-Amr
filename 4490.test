@@ -1,0 +1,34 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/yönlen" positionX="650" positionY="200"/>
+<Connection from="and" to="4/yönlen" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/yönlen" to="o" with="ARG0"/>
+<Word name="1/patisserie" positionX="650" positionY="300"/>
+<Connection from="4/yönlen" to="1/patisserie"/>
+<Word name="3/restaurant" positionX="750" positionY="300"/>
+<Connection from="4/yönlen" to="3/restaurant"/>
+<Word name="2/snack" positionX="650" positionY="400"/>
+<Connection from="3/restaurant" to="2/snack"/>
+<Word name="6/ara" positionX="750" positionY="200"/>
+<Connection from="and" to="6/ara" with="op2"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="6/ara" to="ben" with="ARG0"/>
+<Word name="12/bul" positionX="850" positionY="200"/>
+<Connection from="and" to="12/bul" with="op3"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="12/bul" to="-" with="polarity"/>
+<Connection from="12/bul" to="o" with="ARG0"/>
+<Word name="yap" positionX="950" positionY="300"/>
+<Connection from="12/bul" to="yap"/>
+<Word name="9/genel" positionX="1050" positionY="300"/>
+<Connection from="12/bul" to="9/genel" with="mod"/>
+<Word name="8/otel" positionX="950" positionY="400"/>
+<Connection from="9/genel" to="8/otel" with="mod"/>
+<Word name="7/bu" positionX="850" positionY="500"/>
+<Connection from="8/otel" to="7/bu"/>
+<Word name="11/kola" positionX="1150" positionY="300"/>
+<Connection from="12/bul" to="11/kola" with="ARG1"/>
+<Word name="10/diyet" positionX="1050" positionY="400"/>
+<Connection from="11/kola" to="10/diyet" with="mod"/>
+</Amr>

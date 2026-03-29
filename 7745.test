@@ -1,0 +1,45 @@
+<Amr>
+<Word name="18/gösterge" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="18/gösterge" to="o" with="poss"/>
+<Word name="11/ilgilen" positionX="750" positionY="200"/>
+<Connection from="18/gösterge" to="11/ilgilen"/>
+<Connection from="11/ilgilen" to="o" with="ARG0"/>
+<Connection from="11/ilgilen" to="o" with="poss"/>
+<Word name="5/beyefendi" positionX="850" positionY="300"/>
+<Connection from="11/ilgilen" to="5/beyefendi"/>
+<Word name="4/düşün" positionX="750" positionY="400"/>
+<Connection from="5/beyefendi" to="4/düşün"/>
+<Word name="biz" positionX="650" positionY="500"/>
+<Connection from="4/düşün" to="biz" with="poss"/>
+<Word name="3/ol" positionX="750" positionY="500"/>
+<Connection from="4/düşün" to="3/ol"/>
+<Connection from="3/ol" to="o" with="ARG0"/>
+<Connection from="3/ol" to="o" with="poss"/>
+<Word name="2/sahip" positionX="850" positionY="600"/>
+<Connection from="3/ol" to="2/sahip"/>
+<Word name="1/otel" positionX="750" positionY="700"/>
+<Connection from="2/sahip" to="1/otel" with="mod"/>
+<Word name="6/kahvaltı" positionX="950" positionY="300"/>
+<Connection from="11/ilgilen" to="6/kahvaltı" with="location"/>
+<Word name="7/tek 8/tek" positionX="1050" positionY="300"/>
+<Connection from="11/ilgilen" to="7/tek 8/tek"/>
+<Word name="10/misafir" positionX="1150" positionY="300"/>
+<Connection from="11/ilgilen" to="10/misafir" with="instrument"/>
+<Word name="9/tüm" positionX="1050" positionY="400"/>
+<Connection from="10/misafir" to="9/tüm"/>
+<Word name="12/de" positionX="1250" positionY="300"/>
+<Connection from="11/ilgilen" to="12/de"/>
+<Word name="17/al" positionX="850" positionY="200"/>
+<Connection from="18/gösterge" to="17/al"/>
+<Connection from="17/al" to="o" with="ARG0"/>
+<Connection from="17/al" to="o" with="poss"/>
+<Word name="13/otel" positionX="950" positionY="300"/>
+<Connection from="17/al" to="13/otel"/>
+<Word name="14/gerçekten" positionX="1050" positionY="300"/>
+<Connection from="17/al" to="14/gerçekten"/>
+<Word name="16/puan" positionX="1150" positionY="300"/>
+<Connection from="17/al" to="16/puan"/>
+<Word name="15/tam" positionX="1050" positionY="400"/>
+<Connection from="16/puan" to="15/tam" with="degree"/>
+</Amr>

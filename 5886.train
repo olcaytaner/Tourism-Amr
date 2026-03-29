@@ -1,0 +1,33 @@
+<Amr>
+<Word name="10/tatil 11/yap" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="10/tatil 11/yap" to="biz" with="ARG0"/>
+<Word name="person" positionX="750" positionY="200"/>
+<Connection from="10/tatil 11/yap" to="person"/>
+<Word name="name" positionX="650" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/limak" positionX="550" positionY="400"/>
+<Connection from="name" to="1/limak" with="op1"/>
+<Word name="2/atlantis" positionX="650" positionY="400"/>
+<Connection from="name" to="2/atlantis" with="op2"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="9/tarih" positionX="850" positionY="200"/>
+<Connection from="10/tatil 11/yap" to="9/tarih" with="location"/>
+<Word name="8/2016" positionX="750" positionY="300"/>
+<Connection from="9/tarih" to="8/2016"/>
+<Word name="ordinal-entity" positionX="650" positionY="400"/>
+<Connection from="8/2016" to="ordinal-entity" with="ord"/>
+<Word name="5" positionX="550" positionY="500"/>
+<Connection from="ordinal-entity" to="5" with="value"/>
+<Connection from="ordinal-entity" to="ordinal-entity" with="ord"/>
+<Word name="22" positionX="550" positionY="600"/>
+<Connection from="ordinal-entity" to="22" with="value"/>
+<Word name="5/2016" positionX="650" positionY="600"/>
+<Connection from="ordinal-entity" to="5/2016"/>
+<Connection from="5/2016" to="ordinal-entity" with="ord"/>
+<Connection from="ordinal-entity" to="5" with="value"/>
+<Connection from="ordinal-entity" to="ordinal-entity" with="ord"/>
+<Word name="18" positionX="450" positionY="900"/>
+<Connection from="ordinal-entity" to="18" with="value"/>
+</Amr>

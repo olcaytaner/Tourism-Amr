@@ -1,0 +1,27 @@
+<Amr>
+<Word name="14/bil 1/oda" positionX="750" positionY="100"/>
+<Word name="2/temizle" positionX="650" positionY="200"/>
+<Connection from="14/bil 1/oda" to="2/temizle"/>
+<Word name="3/görevli" positionX="750" positionY="200"/>
+<Connection from="14/bil 1/oda" to="3/görevli"/>
+<Word name="4/ara" positionX="850" positionY="200"/>
+<Connection from="14/bil 1/oda" to="4/ara"/>
+<Word name="5/iş" positionX="950" positionY="200"/>
+<Connection from="14/bil 1/oda" to="5/iş"/>
+<Word name="6/hiç" positionX="1050" positionY="200"/>
+<Connection from="14/bil 1/oda" to="6/hiç" with="ARG0"/>
+<Word name="7/bir" positionX="1150" positionY="200"/>
+<Connection from="14/bil 1/oda" to="7/bir" with="ARG0"/>
+<Word name="8/sorumlu" positionX="1250" positionY="200"/>
+<Connection from="14/bil 1/oda" to="8/sorumlu" with="ARG0"/>
+<Word name="9/kim" positionX="1350" positionY="200"/>
+<Connection from="14/bil 1/oda" to="9/kim"/>
+<Word name="10/o" positionX="1450" positionY="200"/>
+<Connection from="14/bil 1/oda" to="10/o"/>
+<Word name="11/kat" positionX="1550" positionY="200"/>
+<Connection from="14/bil 1/oda" to="11/kat"/>
+<Word name="12/sorumlu" positionX="1650" positionY="200"/>
+<Connection from="14/bil 1/oda" to="12/sorumlu"/>
+<Word name="13/ol" positionX="1750" positionY="200"/>
+<Connection from="14/bil 1/oda" to="13/ol"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="score-quantity" positionX="650" positionY="200"/>
+<Connection from="and" to="score-quantity" with="op1"/>
+<Word name="1/on" positionX="550" positionY="300"/>
+<Connection from="score-quantity" to="1/on" with="quant"/>
+<Word name="2/numara" positionX="650" positionY="300"/>
+<Connection from="score-quantity" to="2/numara" with="unit"/>
+<Word name="score-quantity" positionX="750" positionY="200"/>
+<Connection from="and" to="score-quantity" with="op2"/>
+<Word name="3/beş" positionX="650" positionY="300"/>
+<Connection from="score-quantity" to="3/beş" with="quant"/>
+<Word name="4/yıldız" positionX="750" positionY="300"/>
+<Connection from="score-quantity" to="4/yıldız" with="unit"/>
+</Amr>

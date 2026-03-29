@@ -1,0 +1,17 @@
+<Amr>
+<Word name="benze" positionX="750" positionY="100"/>
+<Word name="1/genel" positionX="650" positionY="200"/>
+<Connection from="benze" to="1/genel" with="manner"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="benze" to="and" with="ARG1"/>
+<Word name="3/servis" positionX="650" positionY="300"/>
+<Connection from="and" to="3/servis"/>
+<Word name="5/hizmet" positionX="750" positionY="300"/>
+<Connection from="and" to="5/hizmet"/>
+<Word name="7/iste" positionX="850" positionY="200"/>
+<Connection from="benze" to="7/iste" with="ARG0"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="7/iste" to="biz" with="ARG0"/>
+<Word name="6/tam" positionX="850" positionY="300"/>
+<Connection from="7/iste" to="6/tam" with="degree"/>
+</Amr>

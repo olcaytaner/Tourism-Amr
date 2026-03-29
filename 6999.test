@@ -1,0 +1,9 @@
+<Amr>
+<Word name="düşün" positionX="750" positionY="100"/>
+<Word name="4/muhteşem" positionX="650" positionY="200"/>
+<Connection from="düşün" to="4/muhteşem" with="ARG1"/>
+<Word name="1/otel" positionX="550" positionY="300"/>
+<Connection from="4/muhteşem" to="1/otel" with="domain"/>
+<Word name="2/tek 3/kelime" positionX="750" positionY="200"/>
+<Connection from="düşün" to="2/tek 3/kelime" with="manner"/>
+</Amr>

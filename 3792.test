@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/kararsız" positionX="750" positionY="100"/>
+<Word name="1/fiyat" positionX="650" positionY="200"/>
+<Connection from="3/kararsız" to="1/fiyat" with="cause"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/kararsız" to="ben" with="domain"/>
+</Amr>

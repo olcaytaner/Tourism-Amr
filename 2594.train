@@ -1,0 +1,54 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/git" positionX="650" positionY="200"/>
+<Connection from="and" to="5/git" with="op1"/>
+<Word name="2/kim" positionX="550" positionY="300"/>
+<Connection from="5/git" to="2/kim" with="ARG0"/>
+<Word name="4/otel" positionX="650" positionY="300"/>
+<Connection from="5/git" to="4/otel" with="ARG1"/>
+<Word name="3/bu" positionX="550" positionY="400"/>
+<Connection from="4/otel" to="3/bu"/>
+<Connection from="5/git" to="and"/>
+<Word name="11/ödüllendir" positionX="650" positionY="400"/>
+<Connection from="and" to="11/ödüllendir" with="op1"/>
+<Word name="o" positionX="550" positionY="500"/>
+<Connection from="11/ödüllendir" to="o" with="ARG0"/>
+<Word name="10/personel" positionX="650" positionY="500"/>
+<Connection from="11/ödüllendir" to="10/personel" with="ARG1"/>
+<Word name="9/hangi" positionX="550" positionY="600"/>
+<Connection from="10/personel" to="9/hangi" with="mod"/>
+<Connection from="11/ödüllendir" to="and"/>
+<Word name="18/hizmet" positionX="650" positionY="600"/>
+<Connection from="and" to="18/hizmet" with="op1"/>
+<Word name="17/al" positionX="550" positionY="700"/>
+<Connection from="18/hizmet" to="17/al"/>
+<Word name="siz" positionX="450" positionY="800"/>
+<Connection from="17/al" to="siz" with="poss"/>
+<Word name="16/keyif" positionX="550" positionY="800"/>
+<Connection from="17/al" to="16/keyif"/>
+<Word name="15/en" positionX="450" positionY="900"/>
+<Connection from="16/keyif" to="15/en" with="manner"/>
+<Word name="14/yön" positionX="750" positionY="600"/>
+<Connection from="and" to="14/yön" with="op2"/>
+<Word name="13/açık" positionX="650" positionY="700"/>
+<Connection from="14/yön" to="13/açık" with="mod"/>
+<Word name="12/gelişim" positionX="550" positionY="800"/>
+<Connection from="13/açık" to="12/gelişim" with="mod"/>
+<Word name="8/de" positionX="750" positionY="400"/>
+<Connection from="and" to="8/de" with="op2"/>
+<Connection from="8/de" to="siz" with="ARG0"/>
+<Word name="7/dön" positionX="750" positionY="500"/>
+<Connection from="8/de" to="7/dön"/>
+<Word name="-" positionX="650" positionY="600"/>
+<Connection from="7/dön" to="-" with="polarity"/>
+<Word name="sen" positionX="750" positionY="600"/>
+<Connection from="7/dön" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="850" positionY="600"/>
+<Connection from="7/dön" to="imperative" with="mode"/>
+<Word name="6/dene" positionX="950" positionY="600"/>
+<Connection from="7/dön" to="6/dene"/>
+<Connection from="8/de" to="and"/>
+<Word name="1/konum" positionX="750" positionY="200"/>
+<Connection from="and" to="1/konum" with="op2"/>
+<Connection from="1/konum" to="and"/>
+</Amr>

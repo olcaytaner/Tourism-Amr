@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/iç 5/iç" positionX="750" positionY="100"/>
+<Word name="2/koy" positionX="650" positionY="200"/>
+<Connection from="4/iç 5/iç" to="2/koy"/>
+<Word name="1/bul" positionX="550" positionY="300"/>
+<Connection from="2/koy" to="1/bul"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="1/bul" to="o" with="poss"/>
+<Word name="3/doğa" positionX="750" positionY="200"/>
+<Connection from="4/iç 5/iç" to="3/doğa" with="instrument"/>
+</Amr>

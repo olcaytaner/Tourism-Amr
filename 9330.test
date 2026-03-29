@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/kalabalık" positionX="650" positionY="200"/>
+<Connection from="and" to="6/kalabalık" with="op1"/>
+<Word name="4/küçük" positionX="750" positionY="200"/>
+<Connection from="and" to="4/küçük" with="op2"/>
+<Word name="2/havuz" positionX="650" positionY="300"/>
+<Connection from="4/küçük" to="2/havuz"/>
+<Word name="ordinal-entity" positionX="550" positionY="400"/>
+<Connection from="2/havuz" to="ordinal-entity" with="ord"/>
+<Word name="4" positionX="450" positionY="500"/>
+<Connection from="ordinal-entity" to="4" with="value"/>
+<Word name="3/çok" positionX="750" positionY="300"/>
+<Connection from="4/küçük" to="3/çok" with="degree"/>
+</Amr>

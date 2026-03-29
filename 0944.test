@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/ol" positionX="750" positionY="100"/>
+<Word name="5/tercih" positionX="650" positionY="200"/>
+<Connection from="6/ol" to="5/tercih" with="ARG1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="5/tercih" to="biz" with="poss"/>
+<Word name="4/ilk" positionX="650" positionY="300"/>
+<Connection from="5/tercih" to="4/ilk" with="mod"/>
+<Word name="1/sene" positionX="750" positionY="200"/>
+<Connection from="6/ol" to="1/sene" with="time"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="6/ol" to="o" with="ARG0"/>
+</Amr>

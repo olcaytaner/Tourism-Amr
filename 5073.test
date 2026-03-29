@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/kullan" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="3/kullan" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/kullan" to="ben" with="ARG0"/>
+<Word name="1/hamam" positionX="850" positionY="200"/>
+<Connection from="3/kullan" to="1/hamam" with="ARG1"/>
+<Word name="2/sauna" positionX="750" positionY="300"/>
+<Connection from="1/hamam" to="2/sauna"/>
+</Amr>

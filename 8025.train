@@ -1,0 +1,28 @@
+<Amr>
+<Word name="11/sağla" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="11/sağla" to="ben" with="ARG0"/>
+<Word name="3/tarihi" positionX="750" positionY="200"/>
+<Connection from="11/sağla" to="3/tarihi" with="location"/>
+<Word name="date-entity" positionX="650" positionY="300"/>
+<Connection from="3/tarihi" to="date-entity" with="date"/>
+<Word name="1/1" positionX="550" positionY="400"/>
+<Connection from="date-entity" to="1/1" with="day"/>
+<Word name="2/ağustos" positionX="650" positionY="400"/>
+<Connection from="date-entity" to="2/ağustos" with="month"/>
+<Word name="4/otel" positionX="850" positionY="200"/>
+<Connection from="11/sağla" to="4/otel" with="ARG2"/>
+<Word name="and" positionX="950" positionY="200"/>
+<Connection from="11/sağla" to="and"/>
+<Word name="9/oğul" positionX="850" positionY="300"/>
+<Connection from="and" to="9/oğul" with="instrument"/>
+<Word name="8/yaş" positionX="750" positionY="400"/>
+<Connection from="9/oğul" to="8/yaş" with="mod"/>
+<Word name="7/1" positionX="650" positionY="500"/>
+<Connection from="8/yaş" to="7/1"/>
+<Word name="5/eş" positionX="950" positionY="300"/>
+<Connection from="and" to="5/eş" with="op2"/>
+<Connection from="5/eş" to="ben" with="poss"/>
+<Word name="10/giriş" positionX="1050" positionY="200"/>
+<Connection from="11/sağla" to="10/giriş" with="ARG1"/>
+</Amr>

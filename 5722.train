@@ -1,0 +1,5 @@
+<Amr>
+<Word name="3/oda" positionX="750" positionY="100"/>
+<Word name="1/sıradan" positionX="650" positionY="200"/>
+<Connection from="3/oda" to="1/sıradan" with="mod"/>
+</Amr>

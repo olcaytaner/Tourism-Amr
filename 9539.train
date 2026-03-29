@@ -1,0 +1,11 @@
+<Amr>
+<Word name="ol" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="ol" to="and" with="mod"/>
+<Word name="1/küçük" positionX="550" positionY="300"/>
+<Connection from="and" to="1/küçük" with="op1"/>
+<Word name="3/derin" positionX="650" positionY="300"/>
+<Connection from="and" to="3/derin" with="op2"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="ol" to="-" with="polarity"/>
+</Amr>

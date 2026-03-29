@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/restorant" positionX="750" positionY="100"/>
+<Word name="1/al 2/carte" positionX="650" positionY="200"/>
+<Connection from="3/restorant" to="1/al 2/carte" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/restorant" to="o" with="poss"/>
+</Amr>

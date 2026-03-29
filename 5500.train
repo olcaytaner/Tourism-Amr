@@ -1,0 +1,19 @@
+<Amr>
+<Word name="5/git" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="5/git" to="biz" with="ARG0"/>
+<Word name="company" positionX="750" positionY="200"/>
+<Connection from="5/git" to="company" with="medium"/>
+<Word name="Etstur" positionX="650" positionY="300"/>
+<Connection from="company" to="Etstur" with="wiki"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="company" to="name" with="name"/>
+<Word name="3/ets" positionX="650" positionY="400"/>
+<Connection from="name" to="3/ets" with="op1"/>
+<Word name="rate-entity" positionX="850" positionY="200"/>
+<Connection from="5/git" to="rate-entity" with="frequency"/>
+<Word name="2/sene" positionX="750" positionY="300"/>
+<Connection from="rate-entity" to="2/sene" with="unit"/>
+<Word name="1" positionX="850" positionY="300"/>
+<Connection from="rate-entity" to="1" with="quant"/>
+</Amr>

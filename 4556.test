@@ -1,0 +1,15 @@
+<Amr>
+<Word name="7/mutlu 8/et" positionX="750" positionY="100"/>
+<Word name="4/ortam" positionX="650" positionY="200"/>
+<Connection from="7/mutlu 8/et" to="4/ortam" with="ARG0"/>
+<Word name="and" positionX="550" positionY="300"/>
+<Connection from="4/ortam" to="and"/>
+<Word name="3/rahat" positionX="450" positionY="400"/>
+<Connection from="and" to="3/rahat" with="mod"/>
+<Word name="1/huzurlu" positionX="550" positionY="400"/>
+<Connection from="and" to="1/huzurlu" with="mod"/>
+<Word name="5/biz" positionX="750" positionY="200"/>
+<Connection from="7/mutlu 8/et" to="5/biz" with="ARG1"/>
+<Word name="6/çok" positionX="850" positionY="200"/>
+<Connection from="7/mutlu 8/et" to="6/çok" with="degree"/>
+</Amr>

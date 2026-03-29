@@ -1,0 +1,12 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="3/küçük" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="3/küçük" with="ARG1"/>
+<Word name="1/havuz" positionX="550" positionY="300"/>
+<Connection from="3/küçük" to="1/havuz" with="domain"/>
+<Word name="2/çok" positionX="650" positionY="300"/>
+<Connection from="3/küçük" to="2/çok" with="degree"/>
+<Word name="5/temiz" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="5/temiz" with="ARG2"/>
+<Connection from="5/temiz" to="1/havuz" with="domain"/>
+</Amr>

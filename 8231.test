@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/tavsiye 2/et" positionX="750" positionY="100"/>
+<Word name="3/park" positionX="650" positionY="200"/>
+<Connection from="1/tavsiye 2/et" to="3/park" with="ARG1"/>
+<Word name="4/." positionX="750" positionY="200"/>
+<Connection from="1/tavsiye 2/et" to="4/." with="ARG1"/>
+</Amr>

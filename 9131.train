@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/kalite" positionX="750" positionY="100"/>
+<Word name="1/fiyat" positionX="650" positionY="200"/>
+<Connection from="2/kalite" to="1/fiyat"/>
+<Word name="3/açı" positionX="750" positionY="200"/>
+<Connection from="2/kalite" to="3/açı"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/açı" to="o" with="poss"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/üzeri" positionX="750" positionY="100"/>
+<Word name="1/beklenti" positionX="650" positionY="200"/>
+<Connection from="2/üzeri" to="1/beklenti" with="poss"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="1/beklenti" to="biz" with="poss"/>
+</Amr>

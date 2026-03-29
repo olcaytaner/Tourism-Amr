@@ -1,0 +1,10 @@
+<Amr>
+<Word name="3/belirt" positionX="750" positionY="100"/>
+<Word name="2/uğra" positionX="650" positionY="200"/>
+<Connection from="3/belirt" to="2/uğra" with="ARG1"/>
+<Word name="1/acente" positionX="550" positionY="300"/>
+<Connection from="2/uğra" to="1/acente" with="ARG1"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="2/uğra" to="onlar" with="ARG0"/>
+<Connection from="3/belirt" to="onlar" with="ARG0"/>
+</Amr>

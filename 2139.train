@@ -1,0 +1,5 @@
+<Amr>
+<Word name="3/ideal" positionX="750" positionY="100"/>
+<Word name="1/aile" positionX="650" positionY="200"/>
+<Connection from="3/ideal" to="1/aile" with="beneficiary"/>
+</Amr>

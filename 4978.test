@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/hijyenik" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="4/hijyenik" to="and" with="domain"/>
+<Word name="1/bardak" positionX="550" positionY="300"/>
+<Connection from="and" to="1/bardak" with="op1"/>
+<Word name="3/tabak" positionX="650" positionY="300"/>
+<Connection from="and" to="3/tabak" with="op2"/>
+</Amr>

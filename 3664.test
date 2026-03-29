@@ -1,0 +1,16 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/yok" positionX="650" positionY="200"/>
+<Connection from="and" to="4/yok" with="op1"/>
+<Word name="3/bilgi" positionX="550" positionY="300"/>
+<Connection from="4/yok" to="3/bilgi"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="3/bilgi" to="ben" with="poss"/>
+<Word name="2/hakkında" positionX="550" positionY="400"/>
+<Connection from="3/bilgi" to="2/hakkında" with="mod"/>
+<Word name="1/kart" positionX="450" positionY="500"/>
+<Connection from="2/hakkında" to="1/kart" with="mod"/>
+<Word name="5/teşekkür 6/et" positionX="750" positionY="200"/>
+<Connection from="and" to="5/teşekkür 6/et" with="op2"/>
+<Connection from="5/teşekkür 6/et" to="ben" with="ARG0"/>
+</Amr>

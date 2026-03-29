@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/güzel" positionX="750" positionY="100"/>
+<Word name="2/fiyat" positionX="650" positionY="200"/>
+<Connection from="4/güzel" to="2/fiyat" with="mod"/>
+<Word name="1/aynı" positionX="550" positionY="300"/>
+<Connection from="2/fiyat" to="1/aynı" with="mod"/>
+<Word name="3/daha" positionX="750" positionY="200"/>
+<Connection from="4/güzel" to="3/daha" with="manner"/>
+</Amr>

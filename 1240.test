@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/memnun" positionX="750" positionY="100"/>
+<Word name="1/tesis" positionX="650" positionY="200"/>
+<Connection from="4/memnun" to="1/tesis" with="cause"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="4/memnun" to="o" with="domain"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/uyan" positionX="750" positionY="100"/>
+<Word name="4/hava" positionX="650" positionY="200"/>
+<Connection from="6/uyan" to="4/hava" with="cause"/>
+<Word name="3/orman" positionX="550" positionY="300"/>
+<Connection from="4/hava" to="3/orman" with="poss"/>
+<Word name="2/harika" positionX="450" positionY="400"/>
+<Connection from="3/orman" to="2/harika" with="mod"/>
+<Word name="1/sabah" positionX="750" positionY="200"/>
+<Connection from="6/uyan" to="1/sabah" with="time"/>
+<Word name="siz" positionX="850" positionY="200"/>
+<Connection from="6/uyan" to="siz" with="ARG0"/>
+</Amr>

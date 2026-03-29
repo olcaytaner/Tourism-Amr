@@ -1,0 +1,19 @@
+<Amr>
+<Word name="8/geçir" positionX="750" positionY="100"/>
+<Word name="3/tatil" positionX="650" positionY="200"/>
+<Connection from="8/geçir" to="3/tatil" with="ARG1"/>
+<Word name="1/kurban 2/bayram" positionX="550" positionY="300"/>
+<Connection from="3/tatil" to="1/kurban 2/bayram" with="mod"/>
+<Word name="otel" positionX="750" positionY="200"/>
+<Connection from="8/geçir" to="otel" with="location"/>
+<Word name="Turan_Prince_World:wiki" positionX="650" positionY="300"/>
+<Connection from="otel" to="Turan_Prince_World:wiki"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="otel" to="name" with="name"/>
+<Word name="4/turan" positionX="650" positionY="400"/>
+<Connection from="name" to="4/turan" with="op1"/>
+<Word name="5/price" positionX="750" positionY="400"/>
+<Connection from="name" to="5/price" with="op2"/>
+<Word name="6/world" positionX="850" positionY="400"/>
+<Connection from="name" to="6/world" with="op3"/>
+</Amr>

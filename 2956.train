@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/derece" positionX="750" positionY="100"/>
+<Word name="1/oda" positionX="650" positionY="200"/>
+<Connection from="3/derece" to="1/oda"/>
+<Word name="2/son" positionX="750" positionY="200"/>
+<Connection from="3/derece" to="2/son" with="mod"/>
+</Amr>

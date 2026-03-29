@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/güler 3/yüz" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="2/güler 3/yüz" to="onlar" with="domain"/>
+<Word name="1/hiç" positionX="750" positionY="200"/>
+<Connection from="2/güler 3/yüz" to="1/hiç" with="degree"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="2/güler 3/yüz" to="-" with="polarity"/>
+</Amr>

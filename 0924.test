@@ -1,0 +1,40 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="7/kurum" positionX="650" positionY="200"/>
+<Connection from="and" to="7/kurum" with="op1"/>
+<Word name="5/tut" positionX="550" positionY="300"/>
+<Connection from="7/kurum" to="5/tut" with="ARG0-of"/>
+<Word name="3/ön 4/plan" positionX="450" positionY="400"/>
+<Connection from="5/tut" to="3/ön 4/plan" with="location"/>
+<Word name="2/memnuniyet" positionX="550" positionY="400"/>
+<Connection from="5/tut" to="2/memnuniyet" with="ARG1"/>
+<Word name="1/müşteri" positionX="450" positionY="500"/>
+<Connection from="2/memnuniyet" to="1/müşteri" with="poss"/>
+<Word name="12/mükemmel" positionX="750" positionY="200"/>
+<Connection from="and" to="12/mükemmel" with="op2"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="12/mükemmel" to="and" with="domain"/>
+<Word name="9/ilgi" positionX="550" positionY="400"/>
+<Connection from="and" to="9/ilgi" with="op1"/>
+<Word name="8/personel" positionX="450" positionY="500"/>
+<Connection from="9/ilgi" to="8/personel" with="poss"/>
+<Word name="11/alaka" positionX="650" positionY="400"/>
+<Connection from="and" to="11/alaka" with="op2"/>
+<Connection from="11/alaka" to="8/personel" with="poss"/>
+<Word name="20/ol" positionX="850" positionY="200"/>
+<Connection from="and" to="20/ol" with="op3"/>
+<Word name="19/tercih" positionX="750" positionY="300"/>
+<Connection from="20/ol" to="19/tercih" with="ARG1"/>
+<Word name="ordinal-entity" positionX="650" positionY="400"/>
+<Connection from="19/tercih" to="ordinal-entity" with="ord"/>
+<Word name="and" positionX="550" positionY="500"/>
+<Connection from="ordinal-entity" to="and" with="value"/>
+<Word name="13/2" positionX="450" positionY="600"/>
+<Connection from="and" to="13/2" with="op1"/>
+<Word name="16/3" positionX="550" positionY="600"/>
+<Connection from="and" to="16/3" with="op2"/>
+<Word name="biz" positionX="750" positionY="400"/>
+<Connection from="19/tercih" to="biz" with="poss"/>
+<Word name="o" positionX="850" positionY="300"/>
+<Connection from="20/ol" to="o" with="ARG0"/>
+</Amr>

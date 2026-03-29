@@ -1,0 +1,10 @@
+<Amr>
+<Word name="4/sonlandır" positionX="750" positionY="100"/>
+<Word name="3/arama" positionX="650" positionY="200"/>
+<Connection from="4/sonlandır" to="3/arama" with="ARG1"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="4/sonlandır" to="o" with="ARG0"/>
+<Word name="1/teşekkür 2/et" positionX="850" positionY="200"/>
+<Connection from="4/sonlandır" to="1/teşekkür 2/et" with="prep-by"/>
+<Connection from="1/teşekkür 2/et" to="o" with="ARG0"/>
+</Amr>

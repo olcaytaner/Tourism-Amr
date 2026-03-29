@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/ara" positionX="650" positionY="200"/>
+<Connection from="and" to="3/ara" with="op1"/>
+<Word name="rate-entity" positionX="550" positionY="300"/>
+<Connection from="3/ara" to="rate-entity" with="frequency"/>
+<Word name="date-entity" positionX="450" positionY="400"/>
+<Connection from="rate-entity" to="date-entity" with="ARG4"/>
+<Word name="2/gün" positionX="350" positionY="500"/>
+<Connection from="date-entity" to="2/gün" with="dayperiod"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="3/ara" to="onlar" with="ARG0"/>
+<Word name="5/ilgilen" positionX="750" positionY="200"/>
+<Connection from="and" to="5/ilgilen" with="op2"/>
+<Connection from="5/ilgilen" to="rate-entity" with="frequency"/>
+<Connection from="rate-entity" to="date-entity" with="ARG4"/>
+<Connection from="date-entity" to="2/gün" with="dayperiod"/>
+<Connection from="5/ilgilen" to="onlar" with="ARG0"/>
+</Amr>

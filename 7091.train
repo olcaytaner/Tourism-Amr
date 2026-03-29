@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/orta" positionX="750" positionY="100"/>
+<Word name="2/ücret" positionX="650" positionY="200"/>
+<Connection from="5/orta" to="2/ücret"/>
+<Word name="1/öde" positionX="550" positionY="300"/>
+<Connection from="2/ücret" to="1/öde"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/öde" to="ben" with="poss"/>
+<Word name="3/göre" positionX="650" positionY="300"/>
+<Connection from="2/ücret" to="3/göre"/>
+<Word name="4/hizmet" positionX="750" positionY="200"/>
+<Connection from="5/orta" to="4/hizmet"/>
+</Amr>

@@ -1,0 +1,27 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="9/kullan" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="9/kullan"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="9/kullan" to="o" with="ARG0"/>
+<Word name="4/ol" positionX="650" positionY="300"/>
+<Connection from="9/kullan" to="4/ol"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="4/ol" to="-" with="polarity"/>
+<Connection from="4/ol" to="o" with="ARG0"/>
+<Connection from="4/ol" to="o" with="poss"/>
+<Word name="3/kişi" positionX="850" positionY="400"/>
+<Connection from="4/ol" to="3/kişi"/>
+<Word name="2/ilgilen" positionX="750" positionY="500"/>
+<Connection from="3/kişi" to="2/ilgilen"/>
+<Word name="1/plaj" positionX="650" positionY="600"/>
+<Connection from="2/ilgilen" to="1/plaj" with="instrument"/>
+<Word name="6/şezlong" positionX="750" positionY="300"/>
+<Connection from="9/kullan" to="6/şezlong"/>
+<Word name="5/bazı" positionX="650" positionY="400"/>
+<Connection from="6/şezlong" to="5/bazı"/>
+<Word name="7/halk" positionX="850" positionY="300"/>
+<Connection from="9/kullan" to="7/halk"/>
+<Word name="8/da" positionX="750" positionY="400"/>
+<Connection from="7/halk" to="8/da" with="manner"/>
+</Amr>

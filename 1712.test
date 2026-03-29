@@ -1,0 +1,24 @@
+<Amr>
+<Word name="14/ifade 15/et" positionX="750" positionY="100"/>
+<Word name="6/yetiş" positionX="650" positionY="200"/>
+<Connection from="14/ifade 15/et" to="6/yetiş" with="cause"/>
+<Word name="3/arkadaş" positionX="550" positionY="300"/>
+<Connection from="6/yetiş" to="3/arkadaş" with="ARG0"/>
+<Word name="2/temizlikçi" positionX="450" positionY="400"/>
+<Connection from="3/arkadaş" to="2/temizlikçi" with="mod"/>
+<Word name="1/gel" positionX="550" positionY="400"/>
+<Connection from="3/arkadaş" to="1/gel" with="ARG1-of"/>
+<Word name="4/üst 5/kat" positionX="650" positionY="300"/>
+<Connection from="6/yetiş" to="4/üst 5/kat" with="ARG1"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="6/yetiş" to="-" with="polarity"/>
+<Word name="13/yap" positionX="750" positionY="200"/>
+<Connection from="14/ifade 15/et" to="13/yap" with="ARG1"/>
+<Word name="12/temizlik" positionX="650" positionY="300"/>
+<Connection from="13/yap" to="12/temizlik" with="ARG1"/>
+<Word name="10/her 11/gün" positionX="750" positionY="300"/>
+<Connection from="13/yap" to="10/her 11/gün" with="time"/>
+<Connection from="13/yap" to="-" with="polarity"/>
+<Word name="onlar" positionX="950" positionY="300"/>
+<Connection from="13/yap" to="onlar" with="ARG0"/>
+</Amr>

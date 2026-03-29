@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/az" positionX="750" positionY="100"/>
+<Word name="2/sayı" positionX="650" positionY="200"/>
+<Connection from="3/az" to="2/sayı" with="domain"/>
+<Word name="1/çalışan" positionX="550" positionY="300"/>
+<Connection from="2/sayı" to="1/çalışan" with="poss"/>
+</Amr>

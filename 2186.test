@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/problem 2/ol" positionX="650" positionY="200"/>
+<Connection from="and" to="1/problem 2/ol" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/problem 2/ol" to="o" with="ARG0"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="1/problem 2/ol" to="-" with="polarity"/>
+<Word name="5/güzel" positionX="750" positionY="200"/>
+<Connection from="and" to="5/güzel" with="op2"/>
+<Word name="6/her 7/şey" positionX="650" positionY="300"/>
+<Connection from="5/güzel" to="6/her 7/şey" with="domain"/>
+<Word name="4/çok" positionX="750" positionY="300"/>
+<Connection from="5/güzel" to="4/çok" with="degree"/>
+<Word name="3/gerçekten" positionX="850" positionY="300"/>
+<Connection from="5/güzel" to="3/gerçekten" with="manner"/>
+</Amr>

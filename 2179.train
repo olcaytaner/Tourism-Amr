@@ -1,0 +1,36 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="12/otel" positionX="650" positionY="200"/>
+<Connection from="and" to="12/otel" with="op1"/>
+<Word name="4/gel" positionX="550" positionY="300"/>
+<Connection from="12/otel" to="4/gel"/>
+<Word name="-" positionX="450" positionY="400"/>
+<Connection from="4/gel" to="-" with="polarity"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="4/gel" to="o" with="ARG0"/>
+<Word name="1/kesinlikle" positionX="650" positionY="400"/>
+<Connection from="4/gel" to="1/kesinlikle" with="manner"/>
+<Word name="2/aile" positionX="750" positionY="400"/>
+<Connection from="4/gel" to="2/aile" with="mod"/>
+<Word name="3/ile" positionX="650" positionY="500"/>
+<Connection from="2/aile" to="3/ile"/>
+<Word name="8/sıkıcı" positionX="650" positionY="300"/>
+<Connection from="12/otel" to="8/sıkıcı" with="manner"/>
+<Word name="6/gün" positionX="550" positionY="400"/>
+<Connection from="8/sıkıcı" to="6/gün"/>
+<Word name="5/3" positionX="450" positionY="500"/>
+<Connection from="6/gün" to="5/3"/>
+<Word name="7/sonra" positionX="550" positionY="500"/>
+<Connection from="6/gün" to="7/sonra"/>
+<Connection from="7/sonra" to="o" with="poss"/>
+<Word name="10/yaka" positionX="750" positionY="300"/>
+<Connection from="12/otel" to="10/yaka"/>
+<Word name="sen" positionX="650" positionY="400"/>
+<Connection from="10/yaka" to="sen" with="poss"/>
+<Word name="9/para" positionX="750" positionY="400"/>
+<Connection from="10/yaka" to="9/para"/>
+<Word name="14/tatil" positionX="750" positionY="200"/>
+<Connection from="and" to="14/tatil" with="op2"/>
+<Word name="13/iyi" positionX="650" positionY="300"/>
+<Connection from="14/tatil" to="13/iyi"/>
+</Amr>

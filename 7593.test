@@ -1,0 +1,23 @@
+<Amr>
+<Word name="11/yetersiz" positionX="750" positionY="100"/>
+<Word name="2/kapasite" positionX="650" positionY="200"/>
+<Connection from="11/yetersiz" to="2/kapasite"/>
+<Word name="1/otel" positionX="550" positionY="300"/>
+<Connection from="2/kapasite" to="1/otel" with="mod"/>
+<Word name="3/göre" positionX="650" positionY="300"/>
+<Connection from="2/kapasite" to="3/göre"/>
+<Word name="10/alan" positionX="750" positionY="200"/>
+<Connection from="11/yetersiz" to="10/alan"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="10/alan" to="and"/>
+<Word name="5/pastane" positionX="550" positionY="400"/>
+<Connection from="and" to="5/pastane" with="mod"/>
+<Word name="8/bar" positionX="650" positionY="400"/>
+<Connection from="and" to="8/bar" with="mod"/>
+<Word name="7/snake" positionX="550" positionY="500"/>
+<Connection from="8/bar" to="7/snake"/>
+<Word name="4/kafe" positionX="750" positionY="400"/>
+<Connection from="and" to="4/kafe" with="mod"/>
+<Word name="9/otur" positionX="750" positionY="300"/>
+<Connection from="10/alan" to="9/otur" with="mod"/>
+</Amr>

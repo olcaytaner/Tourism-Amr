@@ -1,0 +1,21 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/mükemmel" positionX="650" positionY="200"/>
+<Connection from="and" to="3/mükemmel" with="op1"/>
+<Word name="2/şey" positionX="550" positionY="300"/>
+<Connection from="3/mükemmel" to="2/şey" with="domain"/>
+<Word name="1/her" positionX="450" positionY="400"/>
+<Connection from="2/şey" to="1/her" with="mod"/>
+<Word name="6/mükemmel" positionX="750" positionY="200"/>
+<Connection from="and" to="6/mükemmel" with="op2"/>
+<Word name="5/şey" positionX="650" positionY="300"/>
+<Connection from="6/mükemmel" to="5/şey" with="domain"/>
+<Word name="4/her" positionX="550" positionY="400"/>
+<Connection from="5/şey" to="4/her" with="mod"/>
+<Word name="9/mükemmel" positionX="850" positionY="200"/>
+<Connection from="and" to="9/mükemmel" with="op3"/>
+<Word name="8/şey" positionX="750" positionY="300"/>
+<Connection from="9/mükemmel" to="8/şey" with="domain"/>
+<Word name="7/her" positionX="650" positionY="400"/>
+<Connection from="8/şey" to="7/her" with="mod"/>
+</Amr>

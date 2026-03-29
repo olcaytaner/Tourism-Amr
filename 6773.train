@@ -1,0 +1,48 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+<Word name="16/göz 17/art 18/et" positionX="750" positionY="200"/>
+<Connection from="mümkün" to="16/göz 17/art 18/et" with="ARG1"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="16/göz 17/art 18/et" to="and" with="ARG1"/>
+<Word name="sun" positionX="550" positionY="400"/>
+<Connection from="and" to="sun" with="op1"/>
+<Word name="1/aşçı" positionX="450" positionY="500"/>
+<Connection from="sun" to="1/aşçı" with="ARG0"/>
+<Word name="2/özenli" positionX="550" positionY="500"/>
+<Connection from="sun" to="2/özenli" with="manner"/>
+<Word name="5/kültür" positionX="650" positionY="500"/>
+<Connection from="sun" to="5/kültür" with="ARG1"/>
+<Word name="4/mutfak" positionX="550" positionY="600"/>
+<Connection from="5/kültür" to="4/mutfak" with="mod"/>
+<Word name="3/farklı" positionX="650" positionY="600"/>
+<Connection from="5/kültür" to="3/farklı" with="mod"/>
+<Word name="9/çaba" positionX="650" positionY="400"/>
+<Connection from="and" to="9/çaba" with="op2"/>
+<Word name="7/garson" positionX="550" positionY="500"/>
+<Connection from="9/çaba" to="7/garson" with="poss"/>
+<Word name="8/fedakar" positionX="650" positionY="500"/>
+<Connection from="9/çaba" to="8/fedakar" with="mod"/>
+<Word name="and" positionX="750" positionY="400"/>
+<Connection from="and" to="and" with="op3"/>
+<Word name="13/güleryüzlü" positionX="650" positionY="500"/>
+<Connection from="and" to="13/güleryüzlü" with="op1"/>
+<Word name="person" positionX="550" positionY="600"/>
+<Connection from="13/güleryüzlü" to="person" with="poss"/>
+<Word name="-" positionX="450" positionY="700"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="name" positionX="550" positionY="700"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="11/ömer" positionX="450" positionY="800"/>
+<Connection from="name" to="11/ömer" with="op1"/>
+<Word name="12/bey" positionX="550" positionY="800"/>
+<Connection from="name" to="12/bey" with="op2"/>
+<Word name="15/üretkenlik" positionX="750" positionY="500"/>
+<Connection from="and" to="15/üretkenlik" with="op2"/>
+<Connection from="15/üretkenlik" to="person" with="poss"/>
+<Connection from="person" to="-" with="wiki"/>
+<Connection from="person" to="name" with="name"/>
+<Connection from="name" to="11/ömer" with="op1"/>
+<Connection from="name" to="12/bey" with="op2"/>
+</Amr>

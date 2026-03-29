@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="yap" positionX="650" positionY="200"/>
+<Connection from="and" to="yap" with="op1"/>
+<Word name="4/yap" positionX="550" positionY="300"/>
+<Connection from="yap" to="4/yap" with="ARG1"/>
+<Word name="1/ben" positionX="450" positionY="400"/>
+<Connection from="4/yap" to="1/ben" with="ARG0"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="yap" to="-" with="polarity"/>
+<Word name="yap" positionX="750" positionY="200"/>
+<Connection from="and" to="yap" with="op2"/>
+<Connection from="yap" to="4/yap" with="ARG1"/>
+<Word name="3/eş" positionX="550" positionY="400"/>
+<Connection from="4/yap" to="3/eş" with="ARG0"/>
+<Word name="ben" positionX="450" positionY="500"/>
+<Connection from="3/eş" to="ben" with="poss"/>
+<Word name="7/iste" positionX="850" positionY="200"/>
+<Connection from="and" to="7/iste" with="op3"/>
+<Word name="6/yap" positionX="750" positionY="300"/>
+<Connection from="7/iste" to="6/yap" with="ARG1"/>
+<Word name="5/puanla" positionX="650" positionY="400"/>
+<Connection from="6/yap" to="5/puanla" with="ARG1"/>
+<Word name="ben" positionX="850" positionY="300"/>
+<Connection from="7/iste" to="ben" with="ARG0"/>
+<Connection from="7/iste" to="-" with="polarity"/>
+</Amr>

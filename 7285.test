@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/süper" positionX="750" positionY="100"/>
+<Word name="2/show" positionX="650" positionY="200"/>
+<Connection from="3/süper" to="2/show"/>
+<Word name="1/korsan" positionX="550" positionY="300"/>
+<Connection from="2/show" to="1/korsan" with="mod"/>
+</Amr>

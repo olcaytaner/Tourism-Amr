@@ -1,0 +1,46 @@
+<Amr>
+<Word name="20/teşekkür 21/et" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="20/teşekkür 21/et" to="and" with="ARG1"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="and" to="person" with="op1"/>
+<Word name="4/müdür" positionX="450" positionY="400"/>
+<Connection from="person" to="4/müdür" with="mod"/>
+<Word name="and" positionX="350" positionY="500"/>
+<Connection from="4/müdür" to="and" with="mod"/>
+<Word name="2/yiyecek" positionX="250" positionY="600"/>
+<Connection from="and" to="2/yiyecek" with="op1"/>
+<Word name="3/içecek" positionX="350" positionY="600"/>
+<Connection from="and" to="3/içecek" with="op2"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="5/sayın" positionX="450" positionY="500"/>
+<Connection from="name" to="5/sayın" with="op1"/>
+<Word name="6/metin" positionX="550" positionY="500"/>
+<Connection from="name" to="6/metin" with="op2"/>
+<Word name="7/bey" positionX="650" positionY="500"/>
+<Connection from="name" to="7/bey" with="op3"/>
+<Word name="9/personel" positionX="650" positionY="300"/>
+<Connection from="and" to="9/personel" with="op2"/>
+<Word name="8/bar" positionX="550" positionY="400"/>
+<Connection from="9/personel" to="8/bar" with="poss"/>
+<Word name="person" positionX="750" positionY="300"/>
+<Connection from="and" to="person" with="op3"/>
+<Word name="12/müdür" positionX="650" positionY="400"/>
+<Connection from="person" to="12/müdür" with="mod"/>
+<Word name="11/otel" positionX="550" positionY="500"/>
+<Connection from="12/müdür" to="11/otel" with="poss"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="13/tolga" positionX="650" positionY="500"/>
+<Connection from="name" to="13/tolga" with="op1"/>
+<Word name="14/bey" positionX="750" positionY="500"/>
+<Connection from="name" to="14/bey" with="op2"/>
+<Word name="16/hizmet" positionX="750" positionY="200"/>
+<Connection from="20/teşekkür 21/et" to="16/hizmet" with="cause"/>
+<Word name="15/ince" positionX="650" positionY="300"/>
+<Connection from="16/hizmet" to="15/ince" with="mod"/>
+<Word name="19/çok" positionX="850" positionY="200"/>
+<Connection from="20/teşekkür 21/et" to="19/çok" with="degree"/>
+<Word name="biz" positionX="950" positionY="200"/>
+<Connection from="20/teşekkür 21/et" to="biz" with="ARG0"/>
+</Amr>

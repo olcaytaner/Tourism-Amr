@@ -1,0 +1,23 @@
+<Amr>
+<Word name="9/tatil" positionX="750" positionY="100"/>
+<Word name="2/defa" positionX="650" positionY="200"/>
+<Connection from="9/tatil" to="2/defa" with="mod"/>
+<Word name="1/ilk" positionX="550" positionY="300"/>
+<Connection from="2/defa" to="1/ilk" with="mod"/>
+<Word name="7/düşün" positionX="750" positionY="200"/>
+<Connection from="9/tatil" to="7/düşün"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="7/düşün" to="ben" with="poss"/>
+<Word name="5/kurtul" positionX="750" positionY="300"/>
+<Connection from="7/düşün" to="5/kurtul"/>
+<Word name="biz" positionX="650" positionY="400"/>
+<Connection from="5/kurtul" to="biz" with="ARG0"/>
+<Word name="3/bit" positionX="750" positionY="400"/>
+<Connection from="5/kurtul" to="3/bit"/>
+<Word name="o" positionX="650" positionY="500"/>
+<Connection from="3/bit" to="o" with="ARG0"/>
+<Word name="4/de" positionX="750" positionY="500"/>
+<Connection from="3/bit" to="4/de" with="manner"/>
+<Word name="6/diye" positionX="850" positionY="400"/>
+<Connection from="5/kurtul" to="6/diye"/>
+</Amr>

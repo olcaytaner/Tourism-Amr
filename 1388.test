@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/ver" positionX="750" positionY="100"/>
+<Word name="1/misafir" positionX="650" positionY="200"/>
+<Connection from="4/ver" to="1/misafir" with="ARG2"/>
+<Word name="3/bilgi" positionX="750" positionY="200"/>
+<Connection from="4/ver" to="3/bilgi" with="ARG1"/>
+<Word name="2/gerekli" positionX="650" positionY="300"/>
+<Connection from="3/bilgi" to="2/gerekli" with="mod"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/kap" positionX="750" positionY="100"/>
+<Word name="2/mikrop" positionX="650" positionY="200"/>
+<Connection from="3/kap" to="2/mikrop" with="ARG1"/>
+<Word name="1/havuz" positionX="750" positionY="200"/>
+<Connection from="3/kap" to="1/havuz" with="location"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="3/kap" to="ben" with="ARG0"/>
+</Amr>

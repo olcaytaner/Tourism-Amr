@@ -1,0 +1,18 @@
+<Amr>
+<Word name="13/şans" positionX="750" positionY="100"/>
+<Word name="7/iste" positionX="650" positionY="200"/>
+<Connection from="13/şans" to="7/iste" with="cond"/>
+<Word name="siz" positionX="550" positionY="300"/>
+<Connection from="7/iste" to="siz" with="ARG0"/>
+<Word name="5/yemek 6/yemek" positionX="650" positionY="300"/>
+<Connection from="7/iste" to="5/yemek 6/yemek"/>
+<Word name="8/bu" positionX="750" positionY="200"/>
+<Connection from="13/şans" to="8/bu"/>
+<Word name="9/sız" positionX="850" positionY="200"/>
+<Connection from="13/şans" to="9/sız" with="cause"/>
+<Connection from="9/sız" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="850" positionY="300"/>
+<Connection from="9/sız" to="imperative" with="mode"/>
+<Word name="11/büyük" positionX="950" positionY="200"/>
+<Connection from="13/şans" to="11/büyük" with="mod"/>
+</Amr>

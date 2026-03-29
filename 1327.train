@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/memnun" positionX="750" positionY="100"/>
+<Word name="2/oda" positionX="650" positionY="200"/>
+<Connection from="4/memnun" to="2/oda" with="cause"/>
+<Word name="3/çok" positionX="750" positionY="200"/>
+<Connection from="4/memnun" to="3/çok" with="degree"/>
+<Word name="biz" positionX="850" positionY="200"/>
+<Connection from="4/memnun" to="biz" with="domain"/>
+</Amr>

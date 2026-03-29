@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/faydalan" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="2/faydalan" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="2/faydalan" to="ben" with="ARG0"/>
+<Word name="1/çok" positionX="850" positionY="200"/>
+<Connection from="2/faydalan" to="1/çok" with="degree"/>
+</Amr>

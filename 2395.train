@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/ol" positionX="750" positionY="100"/>
+<Word name="2/iş" positionX="650" positionY="200"/>
+<Connection from="3/ol" to="2/iş" with="ARG0"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="2/iş" to="biz" with="poss"/>
+<Word name="1/çok" positionX="650" positionY="300"/>
+<Connection from="2/iş" to="1/çok" with="degree"/>
+</Amr>

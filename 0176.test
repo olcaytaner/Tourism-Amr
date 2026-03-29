@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/tavsiye" positionX="750" positionY="100"/>
+<Word name="2/aile" positionX="650" positionY="200"/>
+<Connection from="3/tavsiye" to="2/aile"/>
+<Word name="1/çocuklu" positionX="550" positionY="300"/>
+<Connection from="2/aile" to="1/çocuklu" with="mod"/>
+</Amr>

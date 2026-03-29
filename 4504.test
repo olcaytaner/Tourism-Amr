@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/belli" positionX="750" positionY="100"/>
+<Word name="4/plan" positionX="650" positionY="200"/>
+<Connection from="5/belli" to="4/plan" with="domain"/>
+<Word name="3/tatil" positionX="550" positionY="300"/>
+<Connection from="4/plan" to="3/tatil" with="mod"/>
+<Word name="2/yıl" positionX="750" positionY="200"/>
+<Connection from="5/belli" to="2/yıl" with="time"/>
+<Word name="1/bu" positionX="650" positionY="300"/>
+<Connection from="2/yıl" to="1/bu" with="mod"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="5/belli" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,37 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="and" to="and" with="op1"/>
+<Word name="4/kalk" positionX="550" positionY="300"/>
+<Connection from="and" to="4/kalk" with="op1"/>
+<Word name="2/kötü" positionX="450" positionY="400"/>
+<Connection from="4/kalk" to="2/kötü" with="manner"/>
+<Word name="1/aşırı" positionX="350" positionY="500"/>
+<Connection from="2/kötü" to="1/aşırı" with="degree"/>
+<Word name="3/kum" positionX="550" positionY="400"/>
+<Connection from="4/kalk" to="3/kum" with="ARG1"/>
+<Word name="7/küçücük" positionX="650" positionY="300"/>
+<Connection from="and" to="7/küçücük" with="op2"/>
+<Word name="6/sahil" positionX="550" positionY="400"/>
+<Connection from="7/küçücük" to="6/sahil" with="domain"/>
+<Word name="11/git" o:poss" positionX="750" positionY="200"/>
+<Connection from="and" to="11/git:op2 o:poss"/>
+<Word name="8/deniz" positionX="650" positionY="300"/>
+<Connection from="11/git:op2 o" to="8/deniz" with="purpose"/>
+<Word name="imperative" positionX="750" positionY="300"/>
+<Connection from="11/git:op2 o" to="imperative" with="mode"/>
+<Word name="10/asla" positionX="850" positionY="300"/>
+<Connection from="11/git:op2 o" to="10/asla" with="manner"/>
+<Word name="14/hikaye" positionX="850" positionY="200"/>
+<Connection from="and" to="14/hikaye" with="op3"/>
+<Word name="location" positionX="750" positionY="300"/>
+<Connection from="14/hikaye" to="location" with="domain"/>
+<Word name="name" positionX="650" positionY="400"/>
+<Connection from="location" to="name" with="name"/>
+<Word name="12/alt" positionX="550" positionY="500"/>
+<Connection from="name" to="12/alt" with="op1"/>
+<Word name="13/kum" positionX="650" positionY="500"/>
+<Connection from="name" to="13/kum" with="op2"/>
+<Word name="-" positionX="750" positionY="400"/>
+<Connection from="location" to="-" with="wiki"/>
+</Amr>

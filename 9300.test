@@ -1,0 +1,31 @@
+<Amr>
+<Word name="13/ver" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="13/ver" to="o" with="ARG0"/>
+<Word name="5/kas" positionX="750" positionY="200"/>
+<Connection from="13/ver" to="5/kas"/>
+<Word name="4/yaz" positionX="650" positionY="300"/>
+<Connection from="5/kas" to="4/yaz"/>
+<Word name="1/voucher" positionX="550" positionY="400"/>
+<Connection from="4/yaz" to="1/voucher"/>
+<Word name="2/da" positionX="450" positionY="500"/>
+<Connection from="1/voucher" to="2/da"/>
+<Word name="3/ücretli" positionX="650" positionY="400"/>
+<Connection from="4/yaz" to="3/ücretli"/>
+<Word name="7/sauna" positionX="850" positionY="200"/>
+<Connection from="13/ver" to="7/sauna"/>
+<Word name="6/hamam" positionX="750" positionY="300"/>
+<Connection from="7/sauna" to="6/hamam"/>
+<Word name="8/da" positionX="850" positionY="300"/>
+<Connection from="7/sauna" to="8/da" with="manner"/>
+<Word name="10/git" positionX="950" positionY="200"/>
+<Connection from="13/ver" to="10/git"/>
+<Word name="biz" positionX="850" positionY="300"/>
+<Connection from="10/git" to="biz" with="poss"/>
+<Word name="9/otel" positionX="950" positionY="300"/>
+<Connection from="10/git" to="9/otel"/>
+<Word name="11/de" positionX="1050" positionY="300"/>
+<Connection from="10/git" to="11/de"/>
+<Word name="12/ücretsiz" positionX="1050" positionY="200"/>
+<Connection from="13/ver" to="12/ücretsiz" with="manner"/>
+</Amr>

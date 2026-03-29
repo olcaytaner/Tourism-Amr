@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/fazla" positionX="750" positionY="100"/>
+<Word name="2/çok" positionX="650" positionY="200"/>
+<Connection from="3/fazla" to="2/çok" with="degree"/>
+<Word name="1/çeşit" positionX="750" positionY="200"/>
+<Connection from="3/fazla" to="1/çeşit" with="domain"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="3/fazla" to="-" with="polarity"/>
+</Amr>

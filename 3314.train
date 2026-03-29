@@ -1,0 +1,36 @@
+<Amr>
+<Word name="3/başla" positionX="750" positionY="100"/>
+<Word name="1/fakat" positionX="650" positionY="200"/>
+<Connection from="3/başla" to="1/fakat" with="instrunment"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/başla" to="ben" with="ARG0"/>
+<Word name="and" positionX="850" positionY="200"/>
+<Connection from="3/başla" to="and" with="cause"/>
+<Word name="8/ol" positionX="750" positionY="300"/>
+<Connection from="and" to="8/ol" with="op1"/>
+<Word name="7/dolu" positionX="650" positionY="400"/>
+<Connection from="8/ol" to="7/dolu" with="ARG1"/>
+<Word name="5/otel" positionX="750" positionY="400"/>
+<Connection from="8/ol" to="5/otel" with="ARG0"/>
+<Word name="date-entity" positionX="850" positionY="400"/>
+<Connection from="8/ol" to="date-entity" with="time"/>
+<Word name="6/yazın" positionX="750" positionY="500"/>
+<Connection from="date-entity" to="6/yazın" with="season"/>
+<Word name="mümkün" positionX="850" positionY="300"/>
+<Connection from="and" to="mümkün" with="op2"/>
+<Word name="14/bul" positionX="750" positionY="400"/>
+<Connection from="mümkün" to="14/bul"/>
+<Word name="12/koltuk" positionX="650" positionY="500"/>
+<Connection from="14/bul" to="12/koltuk" with="ARG1"/>
+<Word name="mümkün" positionX="550" positionY="600"/>
+<Connection from="12/koltuk" to="mümkün" with="location-of"/>
+<Word name="11/otur" positionX="450" positionY="700"/>
+<Connection from="mümkün" to="11/otur" with="ARG1"/>
+<Word name="10/lobi" positionX="550" positionY="700"/>
+<Connection from="mümkün" to="10/lobi" with="location"/>
+<Word name="siz" positionX="650" positionY="700"/>
+<Connection from="mümkün" to="siz" with="ARG0"/>
+<Connection from="14/bul" to="siz" with="ARG0"/>
+<Word name="-" positionX="850" positionY="400"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+</Amr>

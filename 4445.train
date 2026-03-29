@@ -1,0 +1,13 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/ILGİLİ" morphological" positionX="650" positionY="200"/>
+<Connection from="and" to="2/ILGİLİ:op1 morphological"/>
+<Word name="1/personel" positionX="550" positionY="300"/>
+<Connection from="2/ILGİLİ" to="1/personel" with="domain"/>
+<Word name="4/güzel" positionX="750" positionY="200"/>
+<Connection from="and" to="4/güzel" with="op2"/>
+<Word name="3/KONUMU" morphological" positionX="650" positionY="300"/>
+<Connection from="4/güzel" to="3/KONUMU:domain morphological"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="3/KONUMU" to="o" with="poss"/>
+</Amr>

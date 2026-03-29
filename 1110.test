@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/söyle" positionX="750" positionY="100"/>
+<Word name="6/ol" positionX="650" positionY="200"/>
+<Connection from="7/söyle" to="6/ol" with="ARG1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="6/ol" to="-" with="polarity"/>
+<Word name="5/plan" positionX="650" positionY="300"/>
+<Connection from="6/ol" to="5/plan" with="ARG1"/>
+<Word name="4/tatil" positionX="550" positionY="400"/>
+<Connection from="5/plan" to="4/tatil" with="mod"/>
+<Word name="3/sene" positionX="750" positionY="300"/>
+<Connection from="6/ol" to="3/sene" with="time"/>
+<Word name="2/bu" positionX="650" positionY="400"/>
+<Connection from="3/sene" to="2/bu" with="mod"/>
+<Word name="1/misafir" positionX="750" positionY="200"/>
+<Connection from="7/söyle" to="1/misafir" with="ARG0"/>
+</Amr>

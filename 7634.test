@@ -1,0 +1,29 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="8/gel" positionX="650" positionY="200"/>
+<Connection from="and" to="8/gel" with="op1"/>
+<Word name="3/ancak" positionX="550" positionY="300"/>
+<Connection from="8/gel" to="3/ancak"/>
+<Word name="7/zaman" positionX="650" positionY="300"/>
+<Connection from="8/gel" to="7/zaman" with="ARG0"/>
+<Word name="5/mobilya" positionX="550" positionY="400"/>
+<Connection from="7/zaman" to="5/mobilya" with="mod"/>
+<Word name="4/özellikle" positionX="450" positionY="500"/>
+<Connection from="5/mobilya" to="4/özellikle" with="mod"/>
+<Word name="6/yenile" positionX="650" positionY="400"/>
+<Connection from="7/zaman" to="6/yenile" with="mod"/>
+<Word name="9/artık" positionX="750" positionY="300"/>
+<Connection from="8/gel" to="9/artık" with="manner"/>
+<Word name="2/koru" positionX="750" positionY="200"/>
+<Connection from="and" to="2/koru" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/koru" to="o" with="ARG0"/>
+<Word name="person" positionX="750" positionY="300"/>
+<Connection from="2/koru" to="person" with="ARG1"/>
+<Word name="name" positionX="650" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/STANDARTINI" positionX="550" positionY="500"/>
+<Connection from="name" to="1/STANDARTINI" with="op1"/>
+<Word name="-" positionX="750" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+</Amr>

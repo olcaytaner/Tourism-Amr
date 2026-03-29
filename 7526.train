@@ -1,0 +1,34 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="14/tatil 15/yap" positionX="650" positionY="200"/>
+<Connection from="and" to="14/tatil 15/yap" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="14/tatil 15/yap" to="o" with="ARG0"/>
+<Word name="10/ya" positionX="650" positionY="300"/>
+<Connection from="14/tatil 15/yap" to="10/ya"/>
+<Word name="11/da" positionX="750" positionY="300"/>
+<Connection from="14/tatil 15/yap" to="11/da"/>
+<Word name="13/defa" positionX="850" positionY="300"/>
+<Connection from="14/tatil 15/yap" to="13/defa" with="mod"/>
+<Word name="12/ilk" positionX="750" positionY="400"/>
+<Connection from="13/defa" to="12/ilk" with="mod"/>
+<Word name="9/biri" positionX="750" positionY="200"/>
+<Connection from="and" to="9/biri" with="op2"/>
+<Connection from="9/biri" to="o" with="poss"/>
+<Word name="3/kişi" positionX="750" positionY="300"/>
+<Connection from="9/biri" to="3/kişi"/>
+<Word name="2/yap" positionX="650" positionY="400"/>
+<Connection from="3/kişi" to="2/yap"/>
+<Word name="1/yorum" positionX="550" positionY="500"/>
+<Connection from="2/yap" to="1/yorum"/>
+<Word name="4/ya" positionX="850" positionY="300"/>
+<Connection from="9/biri" to="4/ya"/>
+<Word name="8/ol" positionX="950" positionY="300"/>
+<Connection from="9/biri" to="8/ol"/>
+<Word name="7/ilişki" positionX="850" positionY="400"/>
+<Connection from="8/ol" to="7/ilişki" with="mod"/>
+<Word name="5/işletme" positionX="750" positionY="500"/>
+<Connection from="7/ilişki" to="5/işletme" with="mod"/>
+<Word name="6/ile" positionX="650" positionY="600"/>
+<Connection from="5/işletme" to="6/ile"/>
+</Amr>

@@ -1,0 +1,5 @@
+<Amr>
+<Word name="4/hizmet" positionX="750" positionY="100"/>
+<Word name="1/güler 2/yüz" positionX="650" positionY="200"/>
+<Connection from="4/hizmet" to="1/güler 2/yüz" with="mod"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="10/var" positionX="750" positionY="100"/>
+<Word name="7/fark 8/var" positionX="650" positionY="200"/>
+<Connection from="10/var" to="7/fark 8/var"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="7/fark 8/var" to="o" with="ARG0"/>
+<Word name="9/fayda" positionX="750" positionY="200"/>
+<Connection from="10/var" to="9/fayda"/>
+</Amr>

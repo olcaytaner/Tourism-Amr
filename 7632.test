@@ -1,0 +1,39 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="14/dinlen" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="14/dinlen"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="14/dinlen" to="-" with="polarity"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="14/dinlen" to="siz" with="ARG0"/>
+<Word name="3/gel" positionX="750" positionY="300"/>
+<Connection from="14/dinlen" to="3/gel" with="cond"/>
+<Connection from="3/gel" to="siz" with="ARG0"/>
+<Word name="1/dinlen" positionX="750" positionY="400"/>
+<Connection from="3/gel" to="1/dinlen" with="cause"/>
+<Word name="o" positionX="650" positionY="500"/>
+<Connection from="1/dinlen" to="o" with="ARG0"/>
+<Word name="4/kesinlikle" positionX="850" positionY="300"/>
+<Connection from="14/dinlen" to="4/kesinlikle" with="manner"/>
+<Word name="7/ol" positionX="950" positionY="300"/>
+<Connection from="14/dinlen" to="7/ol" with="cause"/>
+<Connection from="7/ol" to="o" with="poss"/>
+<Word name="5/alan" positionX="950" positionY="400"/>
+<Connection from="7/ol" to="5/alan"/>
+<Word name="6/dar" positionX="1050" positionY="400"/>
+<Connection from="7/ol" to="6/dar" with="manner"/>
+<Word name="and" positionX="1050" positionY="300"/>
+<Connection from="14/dinlen" to="and"/>
+<Word name="13/ağla" positionX="950" positionY="400"/>
+<Connection from="and" to="13/ağla" with="op1"/>
+<Connection from="13/ağla" to="o" with="ARG0"/>
+<Connection from="13/ağla" to="o" with="poss"/>
+<Word name="11/koştur" positionX="1050" positionY="400"/>
+<Connection from="and" to="11/koştur" with="op2"/>
+<Connection from="11/koştur" to="o" with="ARG0"/>
+<Connection from="11/koştur" to="o" with="poss"/>
+<Word name="9/çocuk" positionX="1150" positionY="500"/>
+<Connection from="11/koştur" to="9/çocuk"/>
+<Word name="10/ortada" positionX="1250" positionY="500"/>
+<Connection from="11/koştur" to="10/ortada"/>
+</Amr>

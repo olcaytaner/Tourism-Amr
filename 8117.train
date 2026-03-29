@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/neden:cause" positionX="750" positionY="100"/>
+<Word name="1/aynı" positionX="650" positionY="200"/>
+<Connection from="2/neden:cause" to="1/aynı" with="mod"/>
+</Amr>

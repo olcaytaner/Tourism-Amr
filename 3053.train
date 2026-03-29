@@ -1,0 +1,31 @@
+<Amr>
+<Word name="12/bildir" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="12/bildir" to="and" with="ARG1"/>
+<Word name="6/ol" positionX="550" positionY="300"/>
+<Connection from="and" to="6/ol" with="op1"/>
+<Word name="-" positionX="450" positionY="400"/>
+<Connection from="6/ol" to="-" with="polarity"/>
+<Word name="2/an" positionX="550" positionY="400"/>
+<Connection from="6/ol" to="2/an" with="time"/>
+<Word name="1/şu" positionX="450" positionY="500"/>
+<Connection from="2/an" to="1/şu" with="mod"/>
+<Word name="5/plan" positionX="650" positionY="400"/>
+<Connection from="6/ol" to="5/plan" with="ARG1"/>
+<Word name="4/tatil" positionX="550" positionY="500"/>
+<Connection from="5/plan" to="4/tatil" with="purpose"/>
+<Word name="o" positionX="650" positionY="500"/>
+<Connection from="5/plan" to="o" with="poss"/>
+<Word name="11/sağla" positionX="650" positionY="300"/>
+<Connection from="and" to="11/sağla" with="op1"/>
+<Word name="9/geri 10/dönüş" positionX="550" positionY="400"/>
+<Connection from="11/sağla" to="9/geri 10/dönüş" with="ARG1"/>
+<Word name="8/düşün" positionX="650" positionY="400"/>
+<Connection from="11/sağla" to="8/düşün" with="time"/>
+<Word name="7/tatil" positionX="550" positionY="500"/>
+<Connection from="8/düşün" to="7/tatil" with="ARG1"/>
+<Word name="o" positionX="650" positionY="500"/>
+<Connection from="8/düşün" to="o" with="ARG0"/>
+<Connection from="11/sağla" to="o" with="ARG0"/>
+<Connection from="12/bildir" to="o" with="ARG0"/>
+</Amr>

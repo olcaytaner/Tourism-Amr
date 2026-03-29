@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/köfte" positionX="750" positionY="100"/>
+<Word name="2/et" positionX="650" positionY="200"/>
+<Connection from="6/köfte" to="2/et"/>
+<Word name="1/kırmızı" positionX="550" positionY="300"/>
+<Connection from="2/et" to="1/kırmızı" with="mod"/>
+<Word name="5/kez" positionX="750" positionY="200"/>
+<Connection from="6/köfte" to="5/kez" with="mod"/>
+<Word name="4/bir" positionX="650" positionY="300"/>
+<Connection from="5/kez" to="4/bir"/>
+<Word name="3/hafta" positionX="550" positionY="400"/>
+<Connection from="4/bir" to="3/hafta" with="mod"/>
+</Amr>

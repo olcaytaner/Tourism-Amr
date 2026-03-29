@@ -1,0 +1,19 @@
+<Amr>
+<Word name="7/hisset" positionX="750" positionY="100"/>
+<Word name="2/gir" positionX="650" positionY="200"/>
+<Connection from="7/hisset" to="2/gir" with="time"/>
+<Word name="1/oda" positionX="550" positionY="300"/>
+<Connection from="2/gir" to="1/oda" with="ARG1"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="2/gir" to="biz" with="ARG0"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="7/hisset" to="mümkün" with="ARG1"/>
+<Word name="6/yaşa" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="6/yaşa" with="ARG1"/>
+<Word name="5/sorun" positionX="550" positionY="400"/>
+<Connection from="6/yaşa" to="5/sorun" with="ARG1"/>
+<Word name="3/ne 4/kadar" positionX="450" positionY="500"/>
+<Connection from="5/sorun" to="3/ne 4/kadar" with="degree"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="7/hisset" to="ben" with="ARG0"/>
+</Amr>

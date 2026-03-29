@@ -1,0 +1,15 @@
+<Amr>
+<Word name="7/gel" positionX="750" positionY="100"/>
+<Word name="3/gör" positionX="650" positionY="200"/>
+<Connection from="7/gel" to="3/gör" with="cause"/>
+<Word name="2/iyi" positionX="550" positionY="300"/>
+<Connection from="3/gör" to="2/iyi" with="ARG1"/>
+<Word name="1/çok" positionX="450" positionY="400"/>
+<Connection from="2/iyi" to="1/çok" with="degree"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="3/gör" to="biz" with="ARG0"/>
+<Word name="6/kötü" positionX="750" positionY="200"/>
+<Connection from="7/gel" to="6/kötü" with="manner"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="7/gel" to="o" with="ARG0"/>
+</Amr>

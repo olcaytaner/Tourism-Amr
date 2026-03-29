@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="10/endişe" positionX="650" positionY="200"/>
+<Connection from="and" to="10/endişe" with="op1"/>
+<Word name="6/fakat" positionX="550" positionY="300"/>
+<Connection from="10/endişe" to="6/fakat"/>
+<Word name="8/konu" positionX="650" positionY="300"/>
+<Connection from="10/endişe" to="8/konu" with="ARG1"/>
+<Word name="7/yemek" positionX="550" positionY="400"/>
+<Connection from="8/konu" to="7/yemek" with="mod"/>
+<Word name="9/ben" positionX="750" positionY="300"/>
+<Connection from="10/endişe" to="9/ben" with="ARG0"/>
+<Word name="5/oku" positionX="750" positionY="200"/>
+<Connection from="and" to="5/oku" with="op2"/>
+<Word name="3/önce" positionX="650" positionY="300"/>
+<Connection from="5/oku" to="3/önce"/>
+<Word name="2/gel" positionX="550" positionY="400"/>
+<Connection from="3/önce" to="2/gel"/>
+<Word name="1/bura" positionX="450" positionY="500"/>
+<Connection from="2/gel" to="1/bura"/>
+<Word name="4/yorum" positionX="750" positionY="300"/>
+<Connection from="5/oku" to="4/yorum" with="ARG1"/>
+<Word name="onlar" positionX="650" positionY="400"/>
+<Connection from="4/yorum" to="onlar" with="poss"/>
+<Word name="yap" positionX="850" positionY="300"/>
+<Connection from="5/oku" to="yap"/>
+</Amr>

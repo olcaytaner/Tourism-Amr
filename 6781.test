@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/müsait" positionX="750" positionY="100"/>
+<Word name="1/hiç" positionX="650" positionY="200"/>
+<Connection from="2/müsait" to="1/hiç" with="degree"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="2/müsait" to="-" with="polarity"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="2/müsait" to="ben" with="domain"/>
+</Amr>

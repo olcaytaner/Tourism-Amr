@@ -1,0 +1,17 @@
+<Amr>
+<Word name="8/yudumla" positionX="750" positionY="100"/>
+<Word name="7/çay" positionX="650" positionY="200"/>
+<Connection from="8/yudumla" to="7/çay" with="poss"/>
+<Word name="siz" positionX="550" positionY="300"/>
+<Connection from="7/çay" to="siz" with="poss"/>
+<Word name="4/bar" positionX="750" positionY="200"/>
+<Connection from="8/yudumla" to="4/bar" with="location"/>
+<Word name="3/lobby" positionX="650" positionY="300"/>
+<Connection from="4/bar" to="3/lobby" with="mod"/>
+<Word name="2/konum" positionX="750" positionY="300"/>
+<Connection from="4/bar" to="2/konum" with="ARG1-of"/>
+<Word name="1/berbat" positionX="650" positionY="400"/>
+<Connection from="2/konum" to="1/berbat" with="manner"/>
+<Word name="siz" positionX="850" positionY="200"/>
+<Connection from="8/yudumla" to="siz" with="ARG0"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="8/çağır" positionX="750" positionY="100"/>
+<Word name="2/gün" positionX="650" positionY="200"/>
+<Connection from="8/çağır" to="2/gün" with="time"/>
+<Word name="1/7" positionX="550" positionY="300"/>
+<Connection from="2/gün" to="1/7" with="quant"/>
+<Word name="3/ben" positionX="750" positionY="200"/>
+<Connection from="8/çağır" to="3/ben" with="ARG0"/>
+</Amr>

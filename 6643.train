@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/ziyaret 7/et" positionX="750" positionY="100"/>
+<Word name="1/misafir" positionX="650" positionY="200"/>
+<Connection from="6/ziyaret 7/et" to="1/misafir" with="ARG0"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="1/misafir" to="biz" with="poss"/>
+<Word name="5/ofis" positionX="750" positionY="200"/>
+<Connection from="6/ziyaret 7/et" to="5/ofis" with="ARG1"/>
+<Connection from="5/ofis" to="biz" with="poss"/>
+<Word name="4/görüş" positionX="850" positionY="200"/>
+<Connection from="6/ziyaret 7/et" to="4/görüş" with="prep-after"/>
+<Word name="2/aile" positionX="750" positionY="300"/>
+<Connection from="4/görüş" to="2/aile" with="ARG1"/>
+<Word name="1/misafir" positionX="650" positionY="400"/>
+<Connection from="2/aile" to="1/misafir" with="poss"/>
+<Connection from="4/görüş" to="1/misafir" with="ARG0"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/uygun" positionX="750" positionY="100"/>
+<Word name="1/aile" positionX="650" positionY="200"/>
+<Connection from="4/uygun" to="1/aile" with="beneficiary"/>
+<Word name="3/çok" positionX="750" positionY="200"/>
+<Connection from="4/uygun" to="3/çok" with="degree"/>
+<Word name="6/otel" positionX="850" positionY="200"/>
+<Connection from="4/uygun" to="6/otel" with="domain"/>
+</Amr>

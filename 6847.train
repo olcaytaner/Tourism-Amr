@@ -1,0 +1,14 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/iyi" positionX="650" positionY="200"/>
+<Connection from="and" to="2/iyi" with="op1"/>
+<Word name="1/bazı" positionX="550" positionY="300"/>
+<Connection from="2/iyi" to="1/bazı" with="domain"/>
+<Word name="onlar" positionX="450" positionY="400"/>
+<Connection from="1/bazı" to="onlar" with="poss"/>
+<Word name="4/kötü" positionX="750" positionY="200"/>
+<Connection from="and" to="4/kötü" with="op2"/>
+<Word name="3/bazı" positionX="650" positionY="300"/>
+<Connection from="4/kötü" to="3/bazı" with="domain"/>
+<Connection from="3/bazı" to="onlar" with="poss"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/fatura" positionX="750" positionY="100"/>
+<Word name="1/şirket" positionX="650" positionY="200"/>
+<Connection from="3/fatura" to="1/şirket" with="beneficiary"/>
+<Word name="5/ben" positionX="750" positionY="200"/>
+<Connection from="3/fatura" to="5/ben" with="poss"/>
+</Amr>

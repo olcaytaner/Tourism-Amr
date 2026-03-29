@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/yurt 3/dış" positionX="750" positionY="100"/>
+<Word name="1/kendi" positionX="650" positionY="200"/>
+<Connection from="2/yurt 3/dış" to="1/kendi" with="location-of"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/kendi" to="o" with="poss"/>
+</Amr>

@@ -1,0 +1,37 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/görüş" positionX="650" positionY="200"/>
+<Connection from="and" to="4/görüş" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="4/görüş" to="ben" with="poss"/>
+<Word name="1/bu" positionX="650" positionY="300"/>
+<Connection from="4/görüş" to="1/bu"/>
+<Word name="2/sadece" positionX="750" positionY="300"/>
+<Connection from="4/görüş" to="2/sadece" with="mod"/>
+<Word name="3/kişisel" positionX="850" positionY="300"/>
+<Connection from="4/görüş" to="3/kişisel" with="mod"/>
+<Word name="-" positionX="950" positionY="300"/>
+<Connection from="4/görüş" to="-" with="polarity"/>
+<Word name="15/görüş" positionX="750" positionY="200"/>
+<Connection from="and" to="15/görüş" with="op2"/>
+<Word name="14/al" positionX="650" positionY="300"/>
+<Connection from="15/görüş" to="14/al"/>
+<Connection from="14/al" to="ben" with="poss"/>
+<Word name="13/misafir" positionX="650" positionY="400"/>
+<Connection from="14/al" to="13/misafir"/>
+<Connection from="13/misafir" to="ben" with="poss"/>
+<Word name="12/getir" positionX="650" positionY="500"/>
+<Connection from="13/misafir" to="12/getir"/>
+<Connection from="12/getir" to="ben" with="poss"/>
+<Connection from="12/getir" to="and"/>
+<Word name="9/an" positionX="550" positionY="700"/>
+<Connection from="and" to="9/an" with="op1"/>
+<Word name="8/şu" positionX="450" positionY="800"/>
+<Connection from="9/an" to="8/şu"/>
+<Word name="10/ki" positionX="550" positionY="800"/>
+<Connection from="9/an" to="10/ki"/>
+<Word name="6/önceden" positionX="650" positionY="700"/>
+<Connection from="and" to="6/önceden" with="op2"/>
+<Word name="11/beraber" positionX="750" positionY="600"/>
+<Connection from="12/getir" to="11/beraber" with="location"/>
+</Amr>

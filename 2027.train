@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/memnun" positionX="750" positionY="100"/>
+<Word name="1/hizmet" positionX="650" positionY="200"/>
+<Connection from="2/memnun" to="1/hizmet" with="cause"/>
+<Word name="o1/o" positionX="550" positionY="300"/>
+<Connection from="1/hizmet" to="o1/o" with="poss"/>
+<Word name="o2/o" positionX="750" positionY="200"/>
+<Connection from="2/memnun" to="o2/o" with="domain"/>
+</Amr>

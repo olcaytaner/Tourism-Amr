@@ -1,0 +1,16 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/gir" positionX="650" positionY="200"/>
+<Connection from="and" to="2/gir" with="op1"/>
+<Word name="siz" positionX="550" positionY="300"/>
+<Connection from="2/gir" to="siz" with="ARG0"/>
+<Word name="1/iskele" positionX="650" positionY="300"/>
+<Connection from="2/gir" to="1/iskele"/>
+<Word name="4/yüz" positionX="750" positionY="200"/>
+<Connection from="and" to="4/yüz" with="op2"/>
+<Connection from="4/yüz" to="siz" with="ARG0"/>
+<Word name="mümkün" positionX="750" positionY="300"/>
+<Connection from="4/yüz" to="mümkün"/>
+<Word name="3/belki" positionX="850" positionY="300"/>
+<Connection from="4/yüz" to="3/belki" with="manner"/>
+</Amr>

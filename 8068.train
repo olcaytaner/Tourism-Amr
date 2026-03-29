@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/olabilir" positionX="750" positionY="100"/>
+<Word name="2/daha" positionX="650" positionY="200"/>
+<Connection from="4/olabilir" to="2/daha" with="manner"/>
+<Word name="1/biraz" positionX="550" positionY="300"/>
+<Connection from="2/daha" to="1/biraz" with="manner"/>
+<Word name="3/çeşit" positionX="750" positionY="200"/>
+<Connection from="4/olabilir" to="3/çeşit"/>
+</Amr>

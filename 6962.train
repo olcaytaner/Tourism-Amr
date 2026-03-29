@@ -1,0 +1,5 @@
+<Amr>
+<Word name="5/gör" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="5/gör" to="and" with="prep-while"/>
+</Amr>

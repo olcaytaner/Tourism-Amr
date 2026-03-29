@@ -1,0 +1,9 @@
+<Amr>
+<Word name="1/ilgilen" positionX="750" positionY="100"/>
+<Word name="2/her" positionX="650" positionY="200"/>
+<Connection from="1/ilgilen" to="2/her" with="ARG0"/>
+<Word name="3/şey" positionX="750" positionY="200"/>
+<Connection from="1/ilgilen" to="3/şey" with="ARG0"/>
+<Word name="4/." positionX="850" positionY="200"/>
+<Connection from="1/ilgilen" to="4/." with="ARG0"/>
+</Amr>

@@ -1,0 +1,25 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="12/hoş" positionX="650" positionY="200"/>
+<Connection from="and" to="12/hoş" with="op1"/>
+<Word name="11/tema" positionX="550" positionY="300"/>
+<Connection from="12/hoş" to="11/tema" with="domain"/>
+<Word name="10/beyaz" positionX="450" positionY="400"/>
+<Connection from="11/tema" to="10/beyaz" with="mod"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="and" to="and" with="op2"/>
+<Word name="8/huzur 9/ver" positionX="650" positionY="300"/>
+<Connection from="and" to="8/huzur 9/ver" with="op1"/>
+<Word name="1/otel" positionX="550" positionY="400"/>
+<Connection from="8/huzur 9/ver" to="1/otel" with="ARG0"/>
+<Word name="6/esintili" positionX="750" positionY="300"/>
+<Connection from="and" to="6/esintili" with="op2"/>
+<Word name="1/otel" positionX="650" positionY="400"/>
+<Connection from="6/esintili" to="1/otel" with="domain"/>
+<Word name="4/ol" positionX="750" positionY="400"/>
+<Connection from="6/esintili" to="4/ol" with="cause"/>
+<Word name="2/koy" positionX="650" positionY="500"/>
+<Connection from="4/ol" to="2/koy" with="location"/>
+<Word name="1/otel" positionX="750" positionY="500"/>
+<Connection from="4/ol" to="1/otel" with="ARG1"/>
+</Amr>

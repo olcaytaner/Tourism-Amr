@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/düşük" positionX="750" positionY="100"/>
+<Word name="2/denge" positionX="650" positionY="200"/>
+<Connection from="3/düşük" to="2/denge" with="domain"/>
+<Word name="1/kalite" positionX="550" positionY="300"/>
+<Connection from="2/denge" to="1/kalite" with="mod"/>
+</Amr>

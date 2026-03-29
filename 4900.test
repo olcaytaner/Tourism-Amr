@@ -1,0 +1,5 @@
+<Amr>
+<Word name="3/yer" positionX="750" positionY="100"/>
+<Word name="1/harika" positionX="650" positionY="200"/>
+<Connection from="3/yer" to="1/harika" with="mod"/>
+</Amr>

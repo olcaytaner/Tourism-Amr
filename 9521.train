@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/deneyimli" positionX="750" positionY="100"/>
+<Word name="1/personel" positionX="650" positionY="200"/>
+<Connection from="3/deneyimli" to="1/personel" with="domain"/>
+<Word name="2/çok" positionX="750" positionY="200"/>
+<Connection from="3/deneyimli" to="2/çok" with="degree"/>
+</Amr>

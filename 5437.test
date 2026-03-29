@@ -1,0 +1,13 @@
+<Amr>
+<Word name="3/çalış" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="3/çalış" to="-" with="polarity"/>
+<Word name="siz" positionX="750" positionY="200"/>
+<Connection from="3/çalış" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="850" positionY="200"/>
+<Connection from="3/çalış" to="imperative" with="mode"/>
+<Word name="2/otel" positionX="950" positionY="200"/>
+<Connection from="3/çalış" to="2/otel" with="instrument"/>
+<Word name="1/böyle" positionX="850" positionY="300"/>
+<Connection from="2/otel" to="1/böyle" with="mod"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="2/yönlen" positionX="650" positionY="200"/>
+<Connection from="yap" to="2/yönlen" with="ARG1"/>
+<Word name="1/o" positionX="550" positionY="300"/>
+<Connection from="2/yönlen" to="1/o" with="ARG0"/>
+</Amr>

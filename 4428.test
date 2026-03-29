@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/falan" positionX="750" positionY="100"/>
+<Word name="1/üstelik" positionX="650" positionY="200"/>
+<Connection from="5/falan" to="1/üstelik"/>
+<Word name="2/sahil" positionX="750" positionY="200"/>
+<Connection from="5/falan" to="2/sahil"/>
+<Word name="4/metre" positionX="850" positionY="200"/>
+<Connection from="5/falan" to="4/metre" with="mod"/>
+<Word name="3/400" positionX="750" positionY="300"/>
+<Connection from="4/metre" to="3/400"/>
+<Word name="-" positionX="850" positionY="300"/>
+<Connection from="4/metre" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/iyi" positionX="750" positionY="100"/>
+<Word name="2/garson" positionX="650" positionY="200"/>
+<Connection from="6/iyi" to="2/garson" with="domain"/>
+<Word name="1/restorant" positionX="550" positionY="300"/>
+<Connection from="2/garson" to="1/restorant" with="location-of"/>
+<Word name="3/servis" positionX="750" positionY="200"/>
+<Connection from="6/iyi" to="3/servis" with="topic"/>
+<Word name="5/oldukça" positionX="850" positionY="200"/>
+<Connection from="6/iyi" to="5/oldukça" with="degree"/>
+</Amr>

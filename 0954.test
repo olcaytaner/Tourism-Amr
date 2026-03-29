@@ -1,0 +1,37 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="14/teşekkür 15/et" positionX="650" positionY="200"/>
+<Connection from="and" to="14/teşekkür 15/et" with="op1"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="14/teşekkür 15/et" to="person" with="ARG1"/>
+<Word name="1/restoran" positionX="450" positionY="400"/>
+<Connection from="person" to="1/restoran" with="location-of"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="2/nazmiye" positionX="450" positionY="500"/>
+<Connection from="name" to="2/nazmiye" with="ARG1"/>
+<Word name="3/hanım" positionX="550" positionY="500"/>
+<Connection from="name" to="3/hanım" with="ARG1"/>
+<Word name="4/güler 5/yüz" positionX="650" positionY="300"/>
+<Connection from="14/teşekkür 15/et" to="4/güler 5/yüz" with="cause"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="4/güler 5/yüz" to="o" with="poss"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="14/teşekkür 15/et" to="ben" with="ARG0"/>
+<Word name="14/teşekkür 15/et" positionX="750" positionY="200"/>
+<Connection from="and" to="14/teşekkür 15/et" with="op2"/>
+<Connection from="14/teşekkür 15/et" to="person" with="ARG1"/>
+<Word name="8/mutfak" positionX="550" positionY="400"/>
+<Connection from="person" to="8/mutfak" with="location-of"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="9/orhan" positionX="550" positionY="500"/>
+<Connection from="name" to="9/orhan" with="ARG1"/>
+<Word name="10/usta" positionX="650" positionY="500"/>
+<Connection from="name" to="10/usta" with="ARG1"/>
+<Word name="12/yemek" positionX="750" positionY="300"/>
+<Connection from="14/teşekkür 15/et" to="12/yemek" with="cause"/>
+<Connection from="12/yemek" to="o" with="poss"/>
+<Word name="11/güzel" positionX="750" positionY="400"/>
+<Connection from="12/yemek" to="11/güzel" with="mod"/>
+<Connection from="14/teşekkür 15/et" to="ben" with="ARG0"/>
+</Amr>

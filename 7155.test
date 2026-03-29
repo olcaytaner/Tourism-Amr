@@ -1,0 +1,37 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="23/kov" positionX="650" positionY="200"/>
+<Connection from="and" to="23/kov" with="op1"/>
+<Word name="20/tehdit 21/et" positionX="550" positionY="300"/>
+<Connection from="23/kov" to="20/tehdit 21/et"/>
+<Word name="22/otel" positionX="650" positionY="300"/>
+<Connection from="23/kov" to="22/otel"/>
+<Word name="13/iste" positionX="750" positionY="200"/>
+<Connection from="and" to="13/iste" with="op2"/>
+<Word name="1/o" positionX="650" positionY="300"/>
+<Connection from="13/iste" to="1/o" with="ARG0"/>
+<Word name="2/da" positionX="550" positionY="400"/>
+<Connection from="1/o" to="2/da"/>
+<Word name="8/belirt" positionX="750" positionY="300"/>
+<Connection from="13/iste" to="8/belirt"/>
+<Word name="3/sıklık" positionX="650" positionY="400"/>
+<Connection from="8/belirt" to="3/sıklık" with="mod"/>
+<Word name="7/ol" positionX="750" positionY="400"/>
+<Connection from="8/belirt" to="7/ol"/>
+<Word name="o" positionX="650" positionY="500"/>
+<Connection from="7/ol" to="o" with="poss"/>
+<Word name="5/otel" positionX="750" positionY="500"/>
+<Connection from="7/ol" to="5/otel"/>
+<Word name="4/bu" positionX="650" positionY="600"/>
+<Connection from="5/otel" to="4/bu"/>
+<Word name="6/sıkıntı" positionX="850" positionY="500"/>
+<Connection from="7/ol" to="6/sıkıntı"/>
+<Word name="12/görüş" positionX="850" positionY="300"/>
+<Connection from="13/iste" to="12/görüş" with="ARG1"/>
+<Word name="10/sahip" positionX="750" positionY="400"/>
+<Connection from="12/görüş" to="10/sahip"/>
+<Word name="9/otel" positionX="650" positionY="500"/>
+<Connection from="10/sahip" to="9/otel" with="mod"/>
+<Word name="11/ile" positionX="750" positionY="500"/>
+<Connection from="10/sahip" to="11/ile"/>
+</Amr>

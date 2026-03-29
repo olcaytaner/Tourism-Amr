@@ -1,0 +1,41 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="10/ilgilen" positionX="650" positionY="200"/>
+<Connection from="and" to="10/ilgilen" with="op1"/>
+<Word name="1/özellikle" positionX="550" positionY="300"/>
+<Connection from="10/ilgilen" to="1/özellikle" with="manner"/>
+<Connection from="10/ilgilen" to="and"/>
+<Word name="person" positionX="550" positionY="400"/>
+<Connection from="and" to="person" with="ARG0"/>
+<Word name="name" positionX="450" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="6/cennet" positionX="350" positionY="600"/>
+<Connection from="name" to="6/cennet" with="op1"/>
+<Word name="-" positionX="550" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="5/animatör" positionX="650" positionY="500"/>
+<Connection from="person" to="5/animatör"/>
+<Connection from="person" to="person"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="8/seda" positionX="550" positionY="700"/>
+<Connection from="name" to="8/seda" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Connection from="and" to="person" with="ARG0"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="4/harun" positionX="450" positionY="600"/>
+<Connection from="name" to="4/harun" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="3/müdür" positionX="750" positionY="500"/>
+<Connection from="person" to="3/müdür" with="mod"/>
+<Word name="2/animasyon" positionX="650" positionY="600"/>
+<Connection from="3/müdür" to="2/animasyon" with="mod"/>
+<Connection from="person" to="and"/>
+<Word name="9/çok" positionX="750" positionY="300"/>
+<Connection from="10/ilgilen" to="9/çok" with="degree"/>
+<Word name="12/teşekkür 13/et" positionX="750" positionY="200"/>
+<Connection from="and" to="12/teşekkür 13/et" with="op2"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="12/teşekkür 13/et" to="ben" with="ARG0"/>
+<Word name="11/o" positionX="750" positionY="300"/>
+<Connection from="12/teşekkür 13/et" to="11/o" with="ARG1"/>
+</Amr>

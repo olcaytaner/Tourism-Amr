@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="yap" positionX="650" positionY="200"/>
+<Connection from="and" to="yap" with="op1"/>
+<Word name="1/eş" positionX="550" positionY="300"/>
+<Connection from="yap" to="1/eş" with="ARG0"/>
+<Word name="4/ben" positionX="450" positionY="400"/>
+<Connection from="1/eş" to="4/ben" with="poss"/>
+<Word name="2/yap" positionX="650" positionY="300"/>
+<Connection from="yap" to="2/yap" with="ARG1"/>
+<Word name="3/rezervasyon" positionX="550" positionY="400"/>
+<Connection from="2/yap" to="3/rezervasyon" with="ARG1"/>
+<Word name="5/puan 6/ver" positionX="750" positionY="200"/>
+<Connection from="and" to="5/puan 6/ver" with="op2"/>
+<Word name="4/ben" positionX="650" positionY="300"/>
+<Connection from="5/puan 6/ver" to="4/ben" with="ARG0"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="5/puan 6/ver" to="-" with="polarity"/>
+</Amr>

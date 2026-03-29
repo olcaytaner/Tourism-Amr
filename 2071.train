@@ -1,0 +1,7 @@
+<Amr>
+<Word name="person" positionX="750" positionY="100"/>
+<Word name="name-entity" positionX="650" positionY="200"/>
+<Connection from="person" to="name-entity"/>
+<Word name="1/serpil 2/üst" positionX="550" positionY="300"/>
+<Connection from="name-entity" to="1/serpil 2/üst"/>
+</Amr>

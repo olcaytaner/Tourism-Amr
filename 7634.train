@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/sahip" positionX="750" positionY="100"/>
+<Word name="2/bir" positionX="650" positionY="200"/>
+<Connection from="4/sahip" to="2/bir"/>
+<Word name="3/konum" positionX="750" positionY="200"/>
+<Connection from="4/sahip" to="3/konum"/>
+<Word name="1/merkezi" positionX="650" positionY="300"/>
+<Connection from="3/konum" to="1/merkezi"/>
+<Word name="5/." positionX="850" positionY="200"/>
+<Connection from="4/sahip" to="5/."/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="score-quantity" positionX="750" positionY="100"/>
+<Word name="4/numara" positionX="650" positionY="200"/>
+<Connection from="score-quantity" to="4/numara"/>
+<Word name="3/10" positionX="750" positionY="200"/>
+<Connection from="score-quantity" to="3/10" with="quant"/>
+<Word name="2/şey" positionX="850" positionY="200"/>
+<Connection from="score-quantity" to="2/şey" with="domain"/>
+<Word name="1/her" positionX="750" positionY="300"/>
+<Connection from="2/şey" to="1/her" with="mod"/>
+</Amr>

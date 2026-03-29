@@ -1,0 +1,23 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/loca" positionX="650" positionY="200"/>
+<Connection from="and" to="2/loca" with="op1"/>
+<Word name="1/biz" positionX="550" positionY="300"/>
+<Connection from="2/loca" to="1/biz" with="location-of"/>
+<Word name="9/alan" positionX="750" positionY="200"/>
+<Connection from="and" to="9/alan" with="op2"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="9/alan" to="and" with="mod"/>
+<Word name="4/sessiz" positionX="550" positionY="400"/>
+<Connection from="and" to="4/sessiz" with="op1"/>
+<Word name="3/çok" positionX="450" positionY="500"/>
+<Connection from="4/sessiz" to="3/çok" with="degree"/>
+<Word name="5/sakin" positionX="650" positionY="400"/>
+<Connection from="and" to="5/sakin" with="op2"/>
+<Connection from="5/sakin" to="3/çok" with="degree"/>
+<Word name="7/güzel" positionX="750" positionY="400"/>
+<Connection from="and" to="7/güzel" with="op3"/>
+<Connection from="7/güzel" to="3/çok" with="degree"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="9/alan" to="o" with="domain"/>
+</Amr>

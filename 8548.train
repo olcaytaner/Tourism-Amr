@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/tesis" positionX="750" positionY="100"/>
+<Word name="3/gerek" positionX="650" positionY="200"/>
+<Connection from="5/tesis" to="3/gerek" with="mod"/>
+<Word name="2/gör" positionX="550" positionY="300"/>
+<Connection from="3/gerek" to="2/gör" with="ARG1"/>
+<Word name="1/git" positionX="450" positionY="400"/>
+<Connection from="2/gör" to="1/git" with="manner"/>
+<Word name="siz" positionX="550" positionY="400"/>
+<Connection from="2/gör" to="siz" with="ARG0"/>
+</Amr>

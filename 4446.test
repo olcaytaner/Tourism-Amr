@@ -1,0 +1,25 @@
+<Amr>
+<Word name="11/kal" positionX="750" positionY="100"/>
+<Word name="6/aile" positionX="650" positionY="200"/>
+<Connection from="11/kal" to="6/aile" with="ARG0"/>
+<Word name="10/vakit" positionX="750" positionY="200"/>
+<Connection from="11/kal" to="10/vakit" with="ARG0"/>
+<Word name="9/ayır" positionX="650" positionY="300"/>
+<Connection from="10/vakit" to="9/ayır" with="ARG1-of"/>
+<Word name="8/kendi" positionX="550" positionY="400"/>
+<Connection from="9/ayır" to="8/kendi" with="ARG1"/>
+<Word name="onlar" positionX="450" positionY="500"/>
+<Connection from="8/kendi" to="onlar" with="poss"/>
+<Word name="5/eğlendir" positionX="850" positionY="200"/>
+<Connection from="11/kal" to="5/eğlendir" with="prep-while"/>
+<Word name="1/animatör" positionX="750" positionY="300"/>
+<Connection from="5/eğlendir" to="1/animatör" with="ARG0"/>
+<Word name="2/çocuk" positionX="850" positionY="300"/>
+<Connection from="5/eğlendir" to="2/çocuk" with="ARG1"/>
+<Word name="temporal-quantity" positionX="950" positionY="300"/>
+<Connection from="5/eğlendir" to="temporal-quantity" with="duration"/>
+<Word name="3/gün" positionX="850" positionY="400"/>
+<Connection from="temporal-quantity" to="3/gün" with="unit"/>
+<Word name="1" positionX="950" positionY="400"/>
+<Connection from="temporal-quantity" to="1" with="quant"/>
+</Amr>

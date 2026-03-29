@@ -1,0 +1,18 @@
+<Amr>
+<Word name="9/de" positionX="750" positionY="100"/>
+<Word name="4/sonra" positionX="650" positionY="200"/>
+<Connection from="9/de" to="4/sonra" with="time"/>
+<Word name="3/sıkıntı" positionX="550" positionY="300"/>
+<Connection from="4/sonra" to="3/sıkıntı" with="mod"/>
+<Word name="1/yaşa" positionX="450" positionY="400"/>
+<Connection from="3/sıkıntı" to="1/yaşa" with="mod"/>
+<Word name="7/bak" positionX="750" positionY="200"/>
+<Connection from="9/de" to="7/bak" with="ARG1"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="7/bak" to="siz" with="ARG0"/>
+<Word name="6/kusur" positionX="750" positionY="300"/>
+<Connection from="7/bak" to="6/kusur" with="ARG1"/>
+<Word name="-" positionX="850" positionY="300"/>
+<Connection from="7/bak" to="-" with="polarity"/>
+<Connection from="9/de" to="-" with="polarity"/>
+</Amr>

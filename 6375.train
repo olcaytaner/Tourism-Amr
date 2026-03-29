@@ -1,0 +1,14 @@
+<Amr>
+<Word name="5/gel" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/gel" to="o" with="ARG0"/>
+<Word name="1/iç" positionX="750" positionY="200"/>
+<Connection from="5/gel" to="1/iç"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="1/iç" to="ben" with="poss"/>
+<Word name="3/puan 4/ver" positionX="850" positionY="200"/>
+<Connection from="5/gel" to="3/puan 4/ver"/>
+<Connection from="3/puan 4/ver" to="o" with="ARG0"/>
+<Word name="2/3" positionX="850" positionY="300"/>
+<Connection from="3/puan 4/ver" to="2/3"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/memnun 4/kal" positionX="750" positionY="100"/>
+<Word name="2/derece" positionX="650" positionY="200"/>
+<Connection from="3/memnun 4/kal" to="2/derece" with="degree"/>
+<Word name="1/son" positionX="550" positionY="300"/>
+<Connection from="2/derece" to="1/son"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="3/memnun 4/kal" to="biz" with="ARG1"/>
+</Amr>

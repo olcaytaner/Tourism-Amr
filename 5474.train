@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/yardımcı" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="3/yardımcı" to="onlar" with="domain"/>
+<Word name="sürekli" positionX="750" positionY="200"/>
+<Connection from="3/yardımcı" to="sürekli" with="manner"/>
+</Amr>

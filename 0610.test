@@ -1,0 +1,11 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="2/katıl" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="2/katıl" with="ARG1"/>
+<Word name="1/tur" positionX="550" positionY="300"/>
+<Connection from="2/katıl" to="1/tur" with="ARG1"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/katıl" to="ben" with="ARG0"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+</Amr>

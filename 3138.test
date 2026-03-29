@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/git" positionX="750" positionY="100"/>
+<Word name="temporal" positionX="650" positionY="200"/>
+<Connection from="2/git" to="temporal:quantity" with="duration"/>
+<Word name="1/yıl" positionX="550" positionY="300"/>
+<Connection from="temporal" to="1/yıl" with="unit"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="2/git" to="biz" with="ARG0"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/biri" positionX="750" positionY="100"/>
+<Word name="5/bilen" positionX="650" positionY="200"/>
+<Connection from="6/biri" to="5/bilen"/>
+<Word name="1/nasıl" positionX="750" positionY="200"/>
+<Connection from="6/biri" to="1/nasıl"/>
+<Word name="2/parti" positionX="850" positionY="200"/>
+<Connection from="6/biri" to="2/parti"/>
+<Word name="3/coştur" positionX="950" positionY="200"/>
+<Connection from="6/biri" to="3/coştur"/>
+<Word name="4/iyi" positionX="1050" positionY="200"/>
+<Connection from="6/biri" to="4/iyi"/>
+<Word name="7/." positionX="1150" positionY="200"/>
+<Connection from="6/biri" to="7/."/>
+</Amr>

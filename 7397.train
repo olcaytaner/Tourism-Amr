@@ -1,0 +1,5 @@
+<Amr>
+<Word name="3/değiş 1/durum" positionX="750" positionY="100"/>
+<Word name="2/göre" positionX="650" positionY="200"/>
+<Connection from="3/değiş 1/durum" to="2/göre"/>
+</Amr>

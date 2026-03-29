@@ -1,0 +1,5 @@
+<Amr>
+<Word name="5/tercih 6/et" positionX="750" positionY="100"/>
+<Word name="1/ben" positionX="650" positionY="200"/>
+<Connection from="5/tercih 6/et" to="1/ben" with="ARG0"/>
+</Amr>

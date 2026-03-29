@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/al" positionX="750" positionY="100"/>
+<Word name="1/bu" positionX="650" positionY="200"/>
+<Connection from="6/al" to="1/bu"/>
+<Word name="2/fiyat" positionX="750" positionY="200"/>
+<Connection from="6/al" to="2/fiyat"/>
+<Word name="3/daha" positionX="850" positionY="200"/>
+<Connection from="6/al" to="3/daha" with="ARG1"/>
+<Word name="4/iyi" positionX="950" positionY="200"/>
+<Connection from="6/al" to="4/iyi" with="ARG1"/>
+<Word name="5/hizmet" positionX="1050" positionY="200"/>
+<Connection from="6/al" to="5/hizmet" with="ARG1"/>
+</Amr>

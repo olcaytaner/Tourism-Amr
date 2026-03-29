@@ -1,0 +1,18 @@
+<Amr>
+<Word name="10/ol" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="10/ol" to="o" with="ARG0"/>
+<Word name="2/la 3/MER" positionX="750" positionY="200"/>
+<Connection from="10/ol" to="2/la 3/MER"/>
+<Word name="4/biz" positionX="850" positionY="200"/>
+<Connection from="10/ol" to="4/biz" with="cause"/>
+<Word name="9/tatil" positionX="950" positionY="200"/>
+<Connection from="10/ol" to="9/tatil"/>
+<Word name="mümkün" positionX="850" positionY="300"/>
+<Connection from="9/tatil" to="mümkün"/>
+<Word name="7/denil" positionX="750" positionY="400"/>
+<Connection from="mümkün" to="7/denil"/>
+<Connection from="7/denil" to="o" with="ARG0"/>
+<Word name="6/bu" positionX="750" positionY="500"/>
+<Connection from="7/denil" to="6/bu"/>
+</Amr>

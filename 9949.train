@@ -1,0 +1,12 @@
+<Amr>
+<Word name="4/yap" positionX="750" positionY="100"/>
+<Word name="1/herkes" positionX="650" positionY="200"/>
+<Connection from="4/yap" to="1/herkes" with="ARG0"/>
+<Word name="2/sev" positionX="750" positionY="200"/>
+<Connection from="4/yap" to="2/sev" with="prep-by"/>
+<Connection from="2/sev" to="1/herkes" with="ARG0"/>
+<Word name="3/iş" positionX="850" positionY="200"/>
+<Connection from="4/yap" to="3/iş" with="ARG1"/>
+<Word name="1/herkes" positionX="750" positionY="300"/>
+<Connection from="3/iş" to="1/herkes" with="poss"/>
+</Amr>

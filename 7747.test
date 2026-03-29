@@ -1,0 +1,26 @@
+<Amr>
+<Word name="4/adres" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="4/adres" to="biz" with="poss"/>
+<Word name="1/artık" positionX="750" positionY="200"/>
+<Connection from="4/adres" to="1/artık"/>
+<Word name="person" positionX="850" positionY="200"/>
+<Connection from="4/adres" to="person"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="2/KAPADOKYADAKI" positionX="650" positionY="400"/>
+<Connection from="name" to="2/KAPADOKYADAKI" with="op1"/>
+<Word name="-" positionX="850" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="3/tek" positionX="950" positionY="200"/>
+<Connection from="4/adres" to="3/tek" with="mod"/>
+<Word name="7/suit" positionX="1050" positionY="200"/>
+<Connection from="4/adres" to="7/suit"/>
+<Connection from="7/suit" to="person"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="6/cave" positionX="750" positionY="500"/>
+<Connection from="name" to="6/cave" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="5/teras" positionX="1050" positionY="400"/>
+<Connection from="person" to="5/teras" with="mod"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="5/ol" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="5/ol" with="ARG1"/>
+<Word name="1/havuz" positionX="550" positionY="300"/>
+<Connection from="5/ol" to="1/havuz" with="ARG0"/>
+<Word name="4/büyük" positionX="650" positionY="300"/>
+<Connection from="5/ol" to="4/büyük" with="ARG1"/>
+<Word name="2/biraz" positionX="550" positionY="400"/>
+<Connection from="4/büyük" to="2/biraz" with="mod"/>
+<Word name="3/daha" positionX="450" positionY="500"/>
+<Connection from="2/biraz" to="3/daha" with="degree"/>
+</Amr>

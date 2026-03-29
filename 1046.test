@@ -1,0 +1,26 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/geçir" positionX="650" positionY="200"/>
+<Connection from="and" to="4/geçir" with="op1"/>
+<Word name="2/yaz" positionX="550" positionY="300"/>
+<Connection from="4/geçir" to="2/yaz" with="ARG1"/>
+<Word name="1/her" positionX="450" positionY="400"/>
+<Connection from="2/yaz" to="1/her" with="mod"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="4/geçir" to="ben" with="ARG0"/>
+<Word name="3/burada" positionX="750" positionY="300"/>
+<Connection from="4/geçir" to="3/burada" with="location"/>
+<Word name="11/sev" positionX="750" positionY="200"/>
+<Connection from="and" to="11/sev" with="op2"/>
+<Word name="8/insan" positionX="650" positionY="300"/>
+<Connection from="11/sev" to="8/insan" with="ARG1"/>
+<Word name="10/çok" positionX="750" positionY="300"/>
+<Connection from="11/sev" to="10/çok" with="degree"/>
+<Word name="9/daha" positionX="650" positionY="400"/>
+<Connection from="10/çok" to="9/daha" with="degree"/>
+<Word name="7/yıl" positionX="850" positionY="300"/>
+<Connection from="11/sev" to="7/yıl" with="time"/>
+<Word name="6/her" positionX="750" positionY="400"/>
+<Connection from="7/yıl" to="6/her" with="mod"/>
+<Connection from="11/sev" to="ben" with="ARG0"/>
+</Amr>

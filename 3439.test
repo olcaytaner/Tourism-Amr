@@ -1,0 +1,13 @@
+<Amr>
+<Word name="öner" positionX="750" positionY="100"/>
+<Word name="5/git" positionX="650" positionY="200"/>
+<Connection from="öner" to="5/git"/>
+<Word name="2/aile" positionX="550" positionY="300"/>
+<Connection from="5/git" to="2/aile" with="ARG0"/>
+<Word name="1/çocuklu" positionX="450" positionY="400"/>
+<Connection from="2/aile" to="1/çocuklu" with="mod"/>
+<Word name="4/otel" positionX="650" positionY="300"/>
+<Connection from="5/git" to="4/otel" with="ARG1"/>
+<Word name="3/bu" positionX="550" positionY="400"/>
+<Connection from="4/otel" to="3/bu"/>
+</Amr>

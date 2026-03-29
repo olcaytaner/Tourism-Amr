@@ -1,0 +1,15 @@
+<Amr>
+<Word name="10/var" positionX="750" positionY="100"/>
+<Word name="9/tesis" positionX="650" positionY="200"/>
+<Connection from="10/var" to="9/tesis" with="ARG1"/>
+<Word name="have-degree" positionX="550" positionY="300"/>
+<Connection from="9/tesis" to="have-degree" with="ARG1-of"/>
+<Word name="8/iyi" positionX="450" positionY="400"/>
+<Connection from="have-degree" to="8/iyi" with="ARG2"/>
+<Word name="7/daha" positionX="550" positionY="400"/>
+<Connection from="have-degree" to="7/daha" with="ARG3"/>
+<Word name="6/fiyat" positionX="750" positionY="200"/>
+<Connection from="10/var" to="6/fiyat" with="ARG2"/>
+<Word name="5/aynı" positionX="650" positionY="300"/>
+<Connection from="6/fiyat" to="5/aynı" with="mod"/>
+</Amr>

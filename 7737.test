@@ -1,0 +1,13 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/numara" positionX="650" positionY="200"/>
+<Connection from="and" to="3/numara" with="op1"/>
+<Word name="1/tesis" positionX="550" positionY="300"/>
+<Connection from="3/numara" to="1/tesis"/>
+<Word name="2/on" positionX="650" positionY="300"/>
+<Connection from="3/numara" to="2/on"/>
+<Word name="5/yıldız" positionX="750" positionY="200"/>
+<Connection from="and" to="5/yıldız" with="op2"/>
+<Word name="4/beş" positionX="650" positionY="300"/>
+<Connection from="5/yıldız" to="4/beş"/>
+</Amr>

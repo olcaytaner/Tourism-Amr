@@ -1,0 +1,8 @@
+<Amr>
+<Word name="1/ye 2/iç" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="1/ye 2/iç" to="o" with="ARG0"/>
+<Word name="3/açı" positionX="750" positionY="200"/>
+<Connection from="1/ye 2/iç" to="3/açı"/>
+<Connection from="3/açı" to="o" with="poss"/>
+</Amr>

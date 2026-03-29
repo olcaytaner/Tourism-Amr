@@ -1,0 +1,10 @@
+<Amr>
+<Word name="3/gerek" positionX="750" positionY="100"/>
+<Word name="2/gör" positionX="650" positionY="200"/>
+<Connection from="3/gerek" to="2/gör"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="2/gör" to="o" with="ARG0"/>
+<Connection from="2/gör" to="o" with="poss"/>
+<Word name="1/git" positionX="750" positionY="300"/>
+<Connection from="2/gör" to="1/git" with="manner"/>
+</Amr>

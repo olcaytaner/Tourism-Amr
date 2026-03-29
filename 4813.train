@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/tesis" positionX="750" positionY="100"/>
+<Word name="4/uygun" positionX="650" positionY="200"/>
+<Connection from="6/tesis" to="4/uygun" with="mod"/>
+<Word name="2/aile" positionX="550" positionY="300"/>
+<Connection from="4/uygun" to="2/aile" with="mod"/>
+<Word name="1/çocuklu" positionX="450" positionY="400"/>
+<Connection from="2/aile" to="1/çocuklu" with="mod"/>
+<Word name="3/için" positionX="550" positionY="400"/>
+<Connection from="2/aile" to="3/için"/>
+</Amr>

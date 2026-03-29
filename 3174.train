@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/belirt" positionX="750" positionY="100"/>
+<Word name="6/gel" positionX="650" positionY="200"/>
+<Connection from="7/belirt" to="6/gel" with="ARG1"/>
+<Word name="5/acente" positionX="550" positionY="300"/>
+<Connection from="6/gel" to="5/acente" with="destination"/>
+<Word name="3/gerçekleş" positionX="650" positionY="300"/>
+<Connection from="6/gel" to="3/gerçekleş" with="purpose"/>
+<Word name="2/görüşme" positionX="550" positionY="400"/>
+<Connection from="3/gerçekleş" to="2/görüşme" with="ARG1"/>
+<Word name="1/misafir" positionX="750" positionY="200"/>
+<Connection from="7/belirt" to="1/misafir" with="ARG0"/>
+</Amr>

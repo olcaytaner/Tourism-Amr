@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/ol" positionX="750" positionY="100"/>
+<Word name="2/fazla" positionX="650" positionY="200"/>
+<Connection from="5/ol" to="2/fazla" with="degree"/>
+<Word name="1/çok" positionX="550" positionY="300"/>
+<Connection from="2/fazla" to="1/çok" with="degree"/>
+<Word name="4/şans" positionX="750" positionY="200"/>
+<Connection from="5/ol" to="4/şans" with="ARG1"/>
+<Word name="3/görüşme" positionX="650" positionY="300"/>
+<Connection from="4/şans" to="3/görüşme" with="mod"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="4/şans" to="biz" with="poss"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="5/ol" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,21 @@
+<Amr>
+<Word name="5/teşekkür" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="5/teşekkür" to="and"/>
+<Word name="4/ye" positionX="550" positionY="300"/>
+<Connection from="and" to="4/ye" with="op1"/>
+<Word name="sen" positionX="450" positionY="400"/>
+<Connection from="4/ye" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="550" positionY="400"/>
+<Connection from="4/ye" to="imperative" with="mode"/>
+<Word name="person" positionX="650" positionY="400"/>
+<Connection from="4/ye" to="person"/>
+<Word name="name" positionX="550" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/harun" positionX="450" positionY="600"/>
+<Connection from="name" to="3/harun" with="op1"/>
+<Word name="-" positionX="650" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="1/o" positionX="650" positionY="300"/>
+<Connection from="and" to="1/o" with="op2"/>
+</Amr>

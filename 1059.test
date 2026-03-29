@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/ideal" positionX="750" positionY="100"/>
+<Word name="2/çift" positionX="650" positionY="200"/>
+<Connection from="4/ideal" to="2/çift" with="beneficiary"/>
+<Word name="1/balay" positionX="550" positionY="300"/>
+<Connection from="2/çift" to="1/balay" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="4/ideal" to="o" with="domain"/>
+</Amr>

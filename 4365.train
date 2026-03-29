@@ -1,0 +1,11 @@
+<Amr>
+<Word name="2/ilgilen" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="2/ilgilen" to="o" with="ARG0"/>
+<Word name="3/biz" positionX="750" positionY="200"/>
+<Connection from="2/ilgilen" to="3/biz" with="ARG1"/>
+<Word name="1/fazla" positionX="850" positionY="200"/>
+<Connection from="2/ilgilen" to="1/fazla" with="degree"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="2/ilgilen" to="-" with="polarity"/>
+</Amr>

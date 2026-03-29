@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/hallet" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="2/hallet" to="onlar" with="ARG0"/>
+<Word name="1/hemen" positionX="750" positionY="200"/>
+<Connection from="2/hallet" to="1/hemen" with="manner"/>
+</Amr>

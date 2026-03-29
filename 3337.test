@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/teşekkür 7/et" positionX="650" positionY="200"/>
+<Connection from="and" to="6/teşekkür 7/et" with="op1"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="6/teşekkür 7/et" to="person" with="ARG1"/>
+<Word name="name" positionX="450" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/müdür" positionX="350" positionY="500"/>
+<Connection from="name" to="3/müdür" with="op2"/>
+<Word name="2/genel" positionX="250" positionY="600"/>
+<Connection from="3/müdür" to="2/genel" with="mod"/>
+<Word name="1/otel" positionX="350" positionY="600"/>
+<Connection from="3/müdür" to="1/otel" with="poss"/>
+<Word name="4/ücret" positionX="450" positionY="500"/>
+<Connection from="name" to="4/ücret" with="op3"/>
+<Word name="5/bey" positionX="550" positionY="500"/>
+<Connection from="name" to="5/bey" with="op4"/>
+<Word name="gerek" positionX="750" positionY="200"/>
+<Connection from="and" to="gerek" with="op2"/>
+<Word name="13/çare" positionX="650" positionY="300"/>
+<Connection from="gerek" to="13/çare" with="ARG1"/>
+<Word name="11/mesele" positionX="550" positionY="400"/>
+<Connection from="13/çare" to="11/mesele" with="cause"/>
+<Word name="10/havlu" positionX="450" positionY="500"/>
+<Connection from="11/mesele" to="10/havlu" with="mod"/>
+</Amr>

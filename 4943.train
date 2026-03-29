@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/var" positionX="750" positionY="100"/>
+<Word name="2/koku" positionX="650" positionY="200"/>
+<Connection from="3/var" to="2/koku" with="ARG1"/>
+<Word name="1/rutubet" positionX="550" positionY="300"/>
+<Connection from="2/koku" to="1/rutubet" with="poss"/>
+</Amr>

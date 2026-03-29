@@ -1,0 +1,11 @@
+<Amr>
+<Word name="9/otel" positionX="750" positionY="100"/>
+<Word name="7/git" positionX="650" positionY="200"/>
+<Connection from="9/otel" to="7/git"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="7/git" to="biz" with="poss"/>
+<Word name="4/tereddüt 5/et" positionX="650" positionY="300"/>
+<Connection from="7/git" to="4/tereddüt 5/et"/>
+<Word name="6/tatil" positionX="750" positionY="300"/>
+<Connection from="7/git" to="6/tatil"/>
+</Amr>

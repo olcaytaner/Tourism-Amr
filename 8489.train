@@ -1,0 +1,5 @@
+<Amr>
+<Word name="1/iyi 2/niyet" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="1/iyi 2/niyet" to="onlar" with="domain"/>
+</Amr>

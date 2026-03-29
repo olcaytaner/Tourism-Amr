@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/beğen" positionX="750" positionY="100"/>
+<Word name="1/fazla" positionX="650" positionY="200"/>
+<Connection from="2/beğen" to="1/fazla" with="degree"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="2/beğen" to="ben" with="ARG0"/>
+</Amr>

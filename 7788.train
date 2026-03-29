@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/neden:cause" positionX="750" positionY="100"/>
+<Word name="1/say" positionX="650" positionY="200"/>
+<Connection from="2/neden:cause" to="1/say"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="1/say" to="ben" with="poss"/>
+</Amr>

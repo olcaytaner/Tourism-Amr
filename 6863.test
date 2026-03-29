@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/deniz" positionX="750" positionY="100"/>
+<Word name="2/tesis" positionX="650" positionY="200"/>
+<Connection from="3/deniz" to="2/tesis" with="poss"/>
+<Word name="1/konakla" positionX="550" positionY="300"/>
+<Connection from="2/tesis" to="1/konakla" with="ARG1-of"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/konakla" to="ben" with="ARG0"/>
+</Amr>

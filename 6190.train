@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/çalış" positionX="750" positionY="100"/>
+<Word name="temporal-quantity" positionX="650" positionY="200"/>
+<Connection from="2/çalış" to="temporal-quantity" with="duration"/>
+<Word name="1/yıl" positionX="550" positionY="300"/>
+<Connection from="temporal-quantity" to="1/yıl" with="unit"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="2/çalış" to="ben" with="ARG0"/>
+</Amr>

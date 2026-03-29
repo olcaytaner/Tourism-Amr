@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/şule 2/bat" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="1/şule 2/bat" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="1/şule 2/bat" to="o" with="ARG0"/>
+</Amr>

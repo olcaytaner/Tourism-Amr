@@ -1,0 +1,9 @@
+<Amr>
+<Word name="öner" positionX="750" positionY="100"/>
+<Word name="3/güçlen" positionX="650" positionY="200"/>
+<Connection from="öner" to="3/güçlen" with="ARG1"/>
+<Word name="2/ekip" positionX="550" positionY="300"/>
+<Connection from="3/güçlen" to="2/ekip" with="ARG1"/>
+<Word name="1/animasyon" positionX="450" positionY="400"/>
+<Connection from="2/ekip" to="1/animasyon" with="mod"/>
+</Amr>

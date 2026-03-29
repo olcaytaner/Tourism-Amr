@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/tesis" positionX="750" positionY="100"/>
+<Word name="1/mükemmel" positionX="650" positionY="200"/>
+<Connection from="2/tesis" to="1/mükemmel" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="2/tesis" to="o" with="domain"/>
+</Amr>

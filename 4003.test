@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/altar" positionX="750" positionY="100"/>
+<Word name="2/amaç" positionX="650" positionY="200"/>
+<Connection from="3/altar" to="2/amaç" with="mod"/>
+<Word name="1/test" positionX="550" positionY="300"/>
+<Connection from="2/amaç" to="1/test" with="mod"/>
+</Amr>

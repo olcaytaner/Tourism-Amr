@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/memnun" positionX="750" positionY="100"/>
+<Word name="2/derece" positionX="650" positionY="200"/>
+<Connection from="3/memnun" to="2/derece" with="degree"/>
+<Word name="1/son" positionX="550" positionY="300"/>
+<Connection from="2/derece" to="1/son" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/memnun" to="o" with="domain"/>
+</Amr>

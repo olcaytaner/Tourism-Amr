@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/puan 5/ver" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/puan 5/ver" to="ben" with="ARG0"/>
+<Word name="1/hatta" positionX="750" positionY="200"/>
+<Connection from="4/puan 5/ver" to="1/hatta" with="manner"/>
+</Amr>

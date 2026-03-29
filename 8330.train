@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/ideal" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/ideal" to="o" with="ARG0"/>
+<Word name="3/aile" positionX="750" positionY="200"/>
+<Connection from="5/ideal" to="3/aile" with="beneficiary"/>
+<Word name="2/çocuklu" positionX="650" positionY="300"/>
+<Connection from="3/aile" to="2/çocuklu" with="mod"/>
+</Amr>

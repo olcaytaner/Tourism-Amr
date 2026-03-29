@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/ilgili 4/ol" positionX="750" positionY="100"/>
+<Word name="1/biraz" positionX="650" positionY="200"/>
+<Connection from="3/ilgili 4/ol" to="1/biraz"/>
+<Word name="2/daha" positionX="550" positionY="300"/>
+<Connection from="1/biraz" to="2/daha"/>
+</Amr>

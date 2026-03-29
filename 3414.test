@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/tercih 4/et" positionX="750" positionY="100"/>
+<Word name="temporal-quantity" positionX="650" positionY="200"/>
+<Connection from="3/tercih 4/et" to="temporal-quantity" with="duration"/>
+<Word name="1/3" positionX="550" positionY="300"/>
+<Connection from="temporal-quantity" to="1/3" with="quant"/>
+<Word name="2/yıl" positionX="650" positionY="300"/>
+<Connection from="temporal-quantity" to="2/yıl" with="unit"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/tercih 4/et" to="ben" with="ARG0"/>
+</Amr>

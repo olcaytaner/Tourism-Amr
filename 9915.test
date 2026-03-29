@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/yap" positionX="750" positionY="100"/>
+<Word name="2/önce" positionX="650" positionY="200"/>
+<Connection from="5/yap" to="2/önce" with="time"/>
+<Word name="1/daha" positionX="550" positionY="300"/>
+<Connection from="2/önce" to="1/daha" with="degree"/>
+<Word name="4/çalış" positionX="750" positionY="200"/>
+<Connection from="5/yap" to="4/çalış" with="ARG1"/>
+<Word name="3/anket" positionX="650" positionY="300"/>
+<Connection from="4/çalış" to="3/anket" with="mod"/>
+</Amr>

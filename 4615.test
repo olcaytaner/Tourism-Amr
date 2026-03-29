@@ -1,0 +1,11 @@
+<Amr>
+<Word name="2/puan 3/ver" positionX="750" positionY="100"/>
+<Word name="score-quantity" positionX="650" positionY="200"/>
+<Connection from="2/puan 3/ver" to="score-quantity" with="ARG1"/>
+<Word name="1/55" positionX="550" positionY="300"/>
+<Connection from="score-quantity" to="1/55" with="quant"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="2/puan 3/ver" to="ben" with="ARG0"/>
+<Word name="1/o" positionX="850" positionY="200"/>
+<Connection from="2/puan 3/ver" to="1/o" with="ARG2"/>
+</Amr>

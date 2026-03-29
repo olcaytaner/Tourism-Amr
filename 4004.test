@@ -1,0 +1,5 @@
+<Amr>
+<Word name="3/bahset" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="3/bahset" to="ben" with="ARG0"/>
+</Amr>

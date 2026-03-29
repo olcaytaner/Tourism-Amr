@@ -1,0 +1,28 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="12/vazgeç" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="12/vazgeç"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="12/vazgeç" to="-" with="polarity"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="12/vazgeç" to="ben" with="ARG0"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="12/vazgeç" to="o" with="ARG0"/>
+<Word name="9/yorum" positionX="850" positionY="300"/>
+<Connection from="12/vazgeç" to="9/yorum" with="cause"/>
+<Word name="8/olumsuz" positionX="750" positionY="400"/>
+<Connection from="9/yorum" to="8/olumsuz" with="mod"/>
+<Word name="11/git" positionX="950" positionY="300"/>
+<Connection from="12/vazgeç" to="11/git" with="ARG1"/>
+<Connection from="11/git" to="o" with="ARG0"/>
+<Word name="4/yer" positionX="950" positionY="400"/>
+<Connection from="11/git" to="4/yer"/>
+<Word name="3/iste" positionX="850" positionY="500"/>
+<Connection from="4/yer" to="3/iste"/>
+<Connection from="3/iste" to="ben" with="poss"/>
+<Word name="2/git" positionX="850" positionY="600"/>
+<Connection from="3/iste" to="2/git"/>
+<Connection from="2/git" to="o" with="ARG0"/>
+<Word name="1/yıl" positionX="850" positionY="700"/>
+<Connection from="2/git" to="1/yıl" with="manner"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/düşün" positionX="750" positionY="100"/>
+<Word name="3/rezervasyon" positionX="650" positionY="200"/>
+<Connection from="4/düşün" to="3/rezervasyon" with="ARG1"/>
+<Word name="2/sezon" positionX="750" positionY="200"/>
+<Connection from="4/düşün" to="2/sezon" with="time"/>
+<Word name="1/bu" positionX="650" positionY="300"/>
+<Connection from="2/sezon" to="1/bu" with="mod"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="4/düşün" to="o" with="ARG0"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="4/düşün" to="-" with="polarity"/>
+</Amr>

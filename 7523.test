@@ -1,0 +1,33 @@
+<Amr>
+<Word name="10/ilgilen" positionX="750" positionY="100"/>
+<Word name="2/ekip" positionX="650" positionY="200"/>
+<Connection from="10/ilgilen" to="2/ekip" with="ARG0"/>
+<Word name="1/animasyon" positionX="550" positionY="300"/>
+<Connection from="2/ekip" to="1/animasyon" with="mod"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="2/ekip" to="and"/>
+<Word name="person" positionX="550" positionY="400"/>
+<Connection from="and" to="person" with="op1"/>
+<Word name="name" positionX="450" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="7/berkay" positionX="350" positionY="600"/>
+<Connection from="name" to="7/berkay" with="op1"/>
+<Word name="-" positionX="550" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+<Connection from="and" to="person" with="op2"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="5/hanım" positionX="450" positionY="600"/>
+<Connection from="name" to="5/hanım" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Connection from="person" to="person"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="4/seda" positionX="550" positionY="700"/>
+<Connection from="name" to="4/seda" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="3/özellikle" positionX="850" positionY="600"/>
+<Connection from="person" to="3/özellikle" with="mod"/>
+<Word name="8/herkes" positionX="750" positionY="200"/>
+<Connection from="10/ilgilen" to="8/herkes" with="instrument"/>
+<Word name="9/çok" positionX="850" positionY="200"/>
+<Connection from="10/ilgilen" to="9/çok" with="degree"/>
+</Amr>

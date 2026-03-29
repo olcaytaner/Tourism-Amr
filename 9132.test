@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/kusur" positionX="750" positionY="100"/>
+<Word name="2/tefek" positionX="650" positionY="200"/>
+<Connection from="3/kusur" to="2/tefek" with="mod"/>
+<Word name="1/ufak" positionX="550" positionY="300"/>
+<Connection from="2/tefek" to="1/ufak"/>
+</Amr>

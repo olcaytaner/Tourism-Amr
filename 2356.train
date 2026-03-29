@@ -1,0 +1,14 @@
+<Amr>
+<Word name="5/puan 6/ver" positionX="750" positionY="100"/>
+<Word name="1/memnun 2/kal" positionX="650" positionY="200"/>
+<Connection from="5/puan 6/ver" to="1/memnun 2/kal" with="cause"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="1/memnun 2/kal" to="ben" with="ARG0"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="1/memnun 2/kal" to="-" with="polarity"/>
+<Word name="score-quantity" positionX="750" positionY="200"/>
+<Connection from="5/puan 6/ver" to="score-quantity" with="ARG1"/>
+<Word name="4/2" positionX="650" positionY="300"/>
+<Connection from="score-quantity" to="4/2" with="quant"/>
+<Connection from="5/puan 6/ver" to="ben" with="ARG0"/>
+</Amr>

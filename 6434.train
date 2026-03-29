@@ -1,0 +1,32 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/güzel" positionX="650" positionY="200"/>
+<Connection from="and" to="2/güzel" with="op1"/>
+<Word name="1/gayet" positionX="550" positionY="300"/>
+<Connection from="2/güzel" to="1/gayet" with="degree"/>
+<Word name="8/yakın" positionX="750" positionY="200"/>
+<Connection from="and" to="8/yakın" with="op2"/>
+<Word name="3/personel" positionX="650" positionY="300"/>
+<Connection from="8/yakın" to="3/personel"/>
+<Word name="4/aç" positionX="550" positionY="400"/>
+<Connection from="3/personel" to="4/aç"/>
+<Word name="o" positionX="450" positionY="500"/>
+<Connection from="4/aç" to="o" with="ARG0"/>
+<Connection from="4/aç" to="o" with="poss"/>
+<Word name="5/herkes" positionX="750" positionY="300"/>
+<Connection from="8/yakın" to="5/herkes"/>
+<Word name="onlar" positionX="650" positionY="400"/>
+<Connection from="5/herkes" to="onlar" with="poss"/>
+<Word name="6/çok" positionX="850" positionY="300"/>
+<Connection from="8/yakın" to="6/çok" with="degree"/>
+<Word name="7/can" positionX="950" positionY="300"/>
+<Connection from="8/yakın" to="7/can"/>
+<Word name="12/ulaş" positionX="850" positionY="200"/>
+<Connection from="and" to="12/ulaş" with="op3"/>
+<Word name="9/problem" positionX="750" positionY="300"/>
+<Connection from="12/ulaş" to="9/problem" with="ARG0"/>
+<Word name="10/anında" positionX="850" positionY="300"/>
+<Connection from="12/ulaş" to="10/anında" with="manner"/>
+<Word name="11/çözüm" positionX="950" positionY="300"/>
+<Connection from="12/ulaş" to="11/çözüm" with="ARG1"/>
+</Amr>

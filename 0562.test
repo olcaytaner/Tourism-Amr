@@ -1,0 +1,21 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/tesis" positionX="650" positionY="200"/>
+<Connection from="and" to="3/tesis" with="op1"/>
+<Word name="1/temiz" positionX="550" positionY="300"/>
+<Connection from="3/tesis" to="1/temiz" with="mod"/>
+<Word name="score-quantity" positionX="750" positionY="200"/>
+<Connection from="and" to="score-quantity" with="op2"/>
+<Word name="6/5" positionX="650" positionY="300"/>
+<Connection from="score-quantity" to="6/5" with="quant"/>
+<Word name="7/puan" positionX="750" positionY="300"/>
+<Connection from="score-quantity" to="7/puan" with="unit"/>
+<Word name="person" positionX="850" positionY="300"/>
+<Connection from="score-quantity" to="person" with="cause"/>
+<Word name="name" positionX="750" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="4/emre" positionX="650" positionY="500"/>
+<Connection from="name" to="4/emre" with="op1"/>
+<Word name="5/bey" positionX="750" positionY="500"/>
+<Connection from="name" to="5/bey" with="op2"/>
+</Amr>

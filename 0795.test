@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/iyi" positionX="750" positionY="100"/>
+<Word name="1/yemek" positionX="650" positionY="200"/>
+<Connection from="3/iyi" to="1/yemek" with="topic"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="3/iyi" to="-" with="polarity"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="3/iyi" to="o" with="domain"/>
+</Amr>

@@ -1,0 +1,39 @@
+<Amr>
+<Word name="17/memnun 18/kal" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="17/memnun 18/kal" to="ben" with="ARG0"/>
+<Word name="15/olanak" positionX="750" positionY="200"/>
+<Connection from="17/memnun 18/kal" to="15/olanak" with="ARG0"/>
+<Word name="14/otel" positionX="650" positionY="300"/>
+<Connection from="15/olanak" to="14/otel" with="mod"/>
+<Word name="12/kal" positionX="550" positionY="400"/>
+<Connection from="14/otel" to="12/kal"/>
+<Connection from="12/kal" to="ben" with="poss"/>
+<Word name="11/sıra" positionX="550" positionY="500"/>
+<Connection from="12/kal" to="11/sıra" with="mod"/>
+<Word name="10/organizasyon" positionX="450" positionY="600"/>
+<Connection from="11/sıra" to="10/organizasyon" with="mod"/>
+<Word name="9/katıl" positionX="350" positionY="700"/>
+<Connection from="10/organizasyon" to="9/katıl"/>
+<Connection from="9/katıl" to="ben" with="poss"/>
+<Word name="7/eğitim" positionX="350" positionY="800"/>
+<Connection from="9/katıl" to="7/eğitim" with="mod"/>
+<Word name="4/bakanlık" positionX="250" positionY="900"/>
+<Connection from="7/eğitim" to="4/bakanlık" with="mod"/>
+<Word name="and" positionX="150" positionY="1000"/>
+<Connection from="4/bakanlık" to="and"/>
+<Word name="3/şehircilik" positionX="50" positionY="1100"/>
+<Connection from="and" to="3/şehircilik" with="mod"/>
+<Word name="1/çevre" positionX="150" positionY="1100"/>
+<Connection from="and" to="1/çevre" with="mod"/>
+<Word name="6/memur" positionX="350" positionY="900"/>
+<Connection from="7/eğitim" to="6/memur" with="mod"/>
+<Word name="5/aday" positionX="250" positionY="1000"/>
+<Connection from="6/memur" to="5/aday" with="mod"/>
+<Word name="8/için" positionX="450" positionY="900"/>
+<Connection from="7/eğitim" to="8/için"/>
+<Word name="13/bu" positionX="650" positionY="400"/>
+<Connection from="14/otel" to="13/bu"/>
+<Word name="16/çok" positionX="850" positionY="200"/>
+<Connection from="17/memnun 18/kal" to="16/çok" with="degree"/>
+</Amr>

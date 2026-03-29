@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/gör" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/gör" to="ben" with="ARG0"/>
+<Word name="3/iyi" positionX="750" positionY="200"/>
+<Connection from="4/gör" to="3/iyi" with="ARG1"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="3/iyi" to="onlar" with="poss"/>
+<Word name="2/daha" positionX="750" positionY="300"/>
+<Connection from="3/iyi" to="2/daha" with="manner"/>
+<Word name="1/çok" positionX="650" positionY="400"/>
+<Connection from="2/daha" to="1/çok" with="degree"/>
+</Amr>

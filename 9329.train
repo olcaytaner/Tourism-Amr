@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="9/yaşa" positionX="650" positionY="200"/>
+<Connection from="and" to="9/yaşa" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="9/yaşa" to="biz" with="ARG0"/>
+<Word name="2/içerisinde" positionX="650" positionY="300"/>
+<Connection from="9/yaşa" to="2/içerisinde" with="manner"/>
+<Word name="1/hafta" positionX="550" positionY="400"/>
+<Connection from="2/içerisinde" to="1/hafta" with="mod"/>
+<Word name="8/balay" positionX="750" positionY="300"/>
+<Connection from="9/yaşa" to="8/balay"/>
+<Connection from="8/balay" to="and"/>
+<Word name="6/güzel" positionX="550" positionY="500"/>
+<Connection from="and" to="6/güzel" with="mod"/>
+<Word name="5/dolu" positionX="650" positionY="500"/>
+<Connection from="and" to="5/dolu" with="mod"/>
+<Word name="4/aktivite" positionX="550" positionY="600"/>
+<Connection from="5/dolu" to="4/aktivite" with="instrument"/>
+<Word name="3/değişik" positionX="450" positionY="700"/>
+<Connection from="4/aktivite" to="3/değişik" with="mod"/>
+<Word name="16/et 17/teşekkür 18/et" positionX="750" positionY="200"/>
+<Connection from="and" to="16/et 17/teşekkür 18/et" with="op2"/>
+<Connection from="16/et 17/teşekkür 18/et" to="biz" with="ARG0"/>
+<Word name="15/otel" positionX="750" positionY="300"/>
+<Connection from="16/et 17/teşekkür 18/et" to="15/otel" with="mod"/>
+</Amr>

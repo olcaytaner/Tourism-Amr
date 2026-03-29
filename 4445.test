@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/var" positionX="750" positionY="100"/>
+<Word name="1/çocuk" positionX="650" positionY="200"/>
+<Connection from="7/var" to="1/çocuk"/>
+<Word name="2/ile" positionX="750" positionY="200"/>
+<Connection from="7/var" to="2/ile"/>
+<Word name="3/gel" positionX="850" positionY="200"/>
+<Connection from="7/var" to="3/gel"/>
+<Word name="4/için" positionX="950" positionY="200"/>
+<Connection from="7/var" to="4/için"/>
+<Word name="5/mini" positionX="1050" positionY="200"/>
+<Connection from="7/var" to="5/mini"/>
+<Word name="6/havuz" positionX="1150" positionY="200"/>
+<Connection from="7/var" to="6/havuz"/>
+<Word name="8/." positionX="1250" positionY="200"/>
+<Connection from="7/var" to="8/."/>
+</Amr>

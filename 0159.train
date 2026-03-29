@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/kaftan" positionX="750" positionY="100"/>
+<Word name="4/biç" positionX="650" positionY="200"/>
+<Connection from="5/kaftan" to="4/biç" with="ARG1-of"/>
+<Word name="2/aile" positionX="550" positionY="300"/>
+<Connection from="4/biç" to="2/aile" with="beneficiary"/>
+<Word name="1/çocuklu" positionX="450" positionY="400"/>
+<Connection from="2/aile" to="1/çocuklu" with="mod"/>
+</Amr>

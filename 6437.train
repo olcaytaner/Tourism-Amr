@@ -1,0 +1,12 @@
+<Amr>
+<Word name="2/güzel" positionX="750" positionY="100"/>
+<Word name="1/gayet" positionX="650" positionY="200"/>
+<Connection from="2/güzel" to="1/gayet" with="degree"/>
+<Word name="3/personel" positionX="750" positionY="200"/>
+<Connection from="2/güzel" to="3/personel"/>
+<Word name="4/aç" positionX="650" positionY="300"/>
+<Connection from="3/personel" to="4/aç"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="4/aç" to="o" with="ARG0"/>
+<Connection from="4/aç" to="o" with="poss"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="2/bekle" positionX="650" positionY="200"/>
+<Connection from="yap" to="2/bekle"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="2/bekle" to="onlar" with="ARG0"/>
+<Word name="1/biz" positionX="650" positionY="300"/>
+<Connection from="2/bekle" to="1/biz" with="ARG1"/>
+</Amr>

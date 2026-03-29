@@ -1,0 +1,10 @@
+<Amr>
+<Word name="4/iste" positionX="750" positionY="100"/>
+<Word name="2/haberdar 3/ol" positionX="650" positionY="200"/>
+<Connection from="4/iste" to="2/haberdar 3/ol" with="ARG1"/>
+<Word name="1/kampanya" positionX="550" positionY="300"/>
+<Connection from="2/haberdar 3/ol" to="1/kampanya" with="ARG2"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/haberdar 3/ol" to="ben" with="ARG0"/>
+<Connection from="4/iste" to="ben" with="ARG0"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/yetersiz" positionX="750" positionY="100"/>
+<Word name="1/animasyon" positionX="650" positionY="200"/>
+<Connection from="3/yetersiz" to="1/animasyon" with="domain"/>
+<Word name="çok" positionX="750" positionY="200"/>
+<Connection from="3/yetersiz" to="çok" with="degree"/>
+</Amr>

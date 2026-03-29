@@ -1,0 +1,13 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="8/al" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="8/al" with="concession"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="8/al" to="-" with="polarity"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="8/al" to="ben" with="ARG0"/>
+<Word name="7/hizmet" positionX="750" positionY="300"/>
+<Connection from="8/al" to="7/hizmet" with="quant"/>
+<Word name="5/iyi" positionX="650" positionY="400"/>
+<Connection from="7/hizmet" to="5/iyi" with="mod"/>
+</Amr>

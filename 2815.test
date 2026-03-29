@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/güzel" positionX="750" positionY="100"/>
+<Word name="1/aqua 2/park" positionX="650" positionY="200"/>
+<Connection from="3/güzel" to="1/aqua 2/park"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/aqua 2/park" to="o" with="poss"/>
+</Amr>

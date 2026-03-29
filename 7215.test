@@ -1,0 +1,23 @@
+<Amr>
+<Word name="9/normal" positionX="750" positionY="100"/>
+<Word name="8/açı" positionX="650" positionY="200"/>
+<Connection from="9/normal" to="8/açı"/>
+<Word name="7/rahatlık" positionX="550" positionY="300"/>
+<Connection from="8/açı" to="7/rahatlık" with="mod"/>
+<Word name="6/yer" positionX="450" positionY="400"/>
+<Connection from="7/rahatlık" to="6/yer" with="mod"/>
+<Word name="5/konakla" positionX="350" positionY="500"/>
+<Connection from="6/yer" to="5/konakla"/>
+<Word name="biz" positionX="250" positionY="600"/>
+<Connection from="5/konakla" to="biz" with="poss"/>
+<Word name="date-entity" positionX="350" positionY="600"/>
+<Connection from="5/konakla" to="date-entity" with="date"/>
+<Word name="1/6" positionX="250" positionY="700"/>
+<Connection from="date-entity" to="1/6" with="day"/>
+<Word name="2/ağustos" positionX="350" positionY="700"/>
+<Connection from="date-entity" to="2/ağustos" with="month"/>
+<Word name="3/arkadaş" positionX="450" positionY="600"/>
+<Connection from="5/konakla" to="3/arkadaş" with="instrument"/>
+<Word name="4/birlikte" positionX="350" positionY="700"/>
+<Connection from="3/arkadaş" to="4/birlikte"/>
+</Amr>

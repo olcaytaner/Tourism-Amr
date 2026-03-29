@@ -1,0 +1,25 @@
+<Amr>
+<Word name="14/gönder" positionX="750" positionY="100"/>
+<Word name="3/müdür" positionX="650" positionY="200"/>
+<Connection from="14/gönder" to="3/müdür" with="ARG0"/>
+<Word name="2/servis" positionX="550" positionY="300"/>
+<Connection from="3/müdür" to="2/servis" with="mod"/>
+<Word name="1/otel" positionX="450" positionY="400"/>
+<Connection from="2/servis" to="1/otel" with="poss"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="14/gönder" to="and" with="ARG1"/>
+<Word name="8/tabak" positionX="650" positionY="300"/>
+<Connection from="and" to="8/tabak" with="op1"/>
+<Word name="7/meyve" positionX="550" positionY="400"/>
+<Connection from="8/tabak" to="7/meyve" with="mod"/>
+<Word name="6/yazılı" positionX="650" positionY="400"/>
+<Connection from="8/tabak" to="6/yazılı" with="mod"/>
+<Word name="4/geçmiş 5/ol" positionX="550" positionY="500"/>
+<Connection from="6/yazılı" to="4/geçmiş 5/ol" with="ARG1"/>
+<Word name="13/şarap" positionX="750" positionY="300"/>
+<Connection from="and" to="13/şarap" with="ARG1"/>
+<Word name="11/ucuz" positionX="650" positionY="400"/>
+<Connection from="13/şarap" to="11/ucuz" with="mod"/>
+<Word name="10/en" positionX="550" positionY="500"/>
+<Connection from="11/ucuz" to="10/en" with="degree"/>
+</Amr>

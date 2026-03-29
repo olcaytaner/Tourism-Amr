@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/temizle" positionX="750" positionY="100"/>
+<Word name="1/bayan" positionX="650" positionY="200"/>
+<Connection from="4/temizle" to="1/bayan" with="ARG0"/>
+<Word name="2/HERGÜN" positionX="750" positionY="200"/>
+<Connection from="4/temizle" to="2/HERGÜN" with="frequency"/>
+<Word name="3/oda" positionX="850" positionY="200"/>
+<Connection from="4/temizle" to="3/oda" with="ARG1"/>
+</Amr>

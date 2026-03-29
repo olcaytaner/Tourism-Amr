@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/var" positionX="750" positionY="100"/>
+<Word name="1/sadece" positionX="650" positionY="200"/>
+<Connection from="4/var" to="1/sadece" with="manner"/>
+<Word name="3/kahvaltı" positionX="750" positionY="200"/>
+<Connection from="4/var" to="3/kahvaltı" with="ARG1"/>
+<Word name="2/sabah" positionX="650" positionY="300"/>
+<Connection from="3/kahvaltı" to="2/sabah" with="mod"/>
+</Amr>

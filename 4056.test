@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/çeşit" positionX="750" positionY="100"/>
+<Word name="3/uygun" positionX="650" positionY="200"/>
+<Connection from="5/çeşit" to="3/uygun" with="mod"/>
+<Word name="1/damak 2/tat" positionX="550" positionY="300"/>
+<Connection from="3/uygun" to="1/damak 2/tat" with="mod"/>
+<Word name="4/az" positionX="750" positionY="200"/>
+<Connection from="5/çeşit" to="4/az" with="mod"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/var 1/dağ" positionX="750" positionY="100"/>
+<Word name="2/kadar" positionX="650" positionY="200"/>
+<Connection from="4/var 1/dağ" to="2/kadar"/>
+<Word name="3/fark" positionX="750" positionY="200"/>
+<Connection from="4/var 1/dağ" to="3/fark"/>
+</Amr>

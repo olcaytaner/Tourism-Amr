@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/iste" positionX="750" positionY="100"/>
+<Word name="4/al" positionX="650" positionY="200"/>
+<Connection from="5/iste" to="4/al" with="ARG1"/>
+<Word name="and" positionX="550" positionY="300"/>
+<Connection from="4/al" to="and" with="ARG1"/>
+<Word name="1/sms" positionX="450" positionY="400"/>
+<Connection from="and" to="1/sms" with="op1"/>
+<Word name="3/mail" positionX="550" positionY="400"/>
+<Connection from="and" to="3/mail" with="op2"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="5/iste" to="-" with="polarity"/>
+</Amr>

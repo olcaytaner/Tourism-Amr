@@ -1,0 +1,12 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="1/mükemmel" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="1/mükemmel" with="ARG1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/mükemmel" to="o" with="domain"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="1/mükemmel" to="-" with="polarity"/>
+<Word name="4/güzel" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="4/güzel" with="ARG2"/>
+<Connection from="4/güzel" to="o" with="domain"/>
+</Amr>

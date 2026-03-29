@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/mükemmel" positionX="750" positionY="100"/>
+<Word name="2/gerçekten" positionX="650" positionY="200"/>
+<Connection from="3/mükemmel" to="2/gerçekten" with="degree"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/mükemmel" to="o" with="domain"/>
+</Amr>

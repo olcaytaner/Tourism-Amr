@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/çok" positionX="750" positionY="100"/>
+<Word name="2/oda" positionX="650" positionY="200"/>
+<Connection from="3/çok" to="2/oda" with="ARG1"/>
+<Word name="1/tesis" positionX="750" positionY="200"/>
+<Connection from="3/çok" to="1/tesis" with="ARG0"/>
+</Amr>

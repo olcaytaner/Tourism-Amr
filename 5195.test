@@ -1,0 +1,20 @@
+<Amr>
+<Word name="8/sonlan" positionX="750" positionY="100"/>
+<Word name="6/ol" positionX="650" positionY="200"/>
+<Connection from="8/sonlan" to="6/ol" with="prep-after"/>
+<Word name="5/gerçekleş" positionX="550" positionY="300"/>
+<Connection from="6/ol" to="5/gerçekleş" with="ARG1"/>
+<Word name="4/anket" positionX="450" positionY="400"/>
+<Connection from="5/gerçekleş" to="4/anket" with="ARG1"/>
+<Word name="1/misafir" positionX="550" positionY="400"/>
+<Connection from="5/gerçekleş" to="1/misafir" with="ARG0"/>
+<Word name="3/önce" positionX="650" positionY="400"/>
+<Connection from="5/gerçekleş" to="3/önce" with="time"/>
+<Word name="2/daha" positionX="550" positionY="500"/>
+<Connection from="3/önce" to="2/daha" with="degree"/>
+<Word name="7/görüşme" positionX="750" positionY="200"/>
+<Connection from="8/sonlan" to="7/görüşme" with="ARG1"/>
+<Connection from="8/sonlan" to="1/misafir" with="ARG0"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="1/misafir" to="biz" with="poss"/>
+</Amr>

@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/dene" positionX="750" positionY="100"/>
+<Word name="2/biz" positionX="650" positionY="200"/>
+<Connection from="6/dene" to="2/biz" with="ARG0"/>
+<Word name="4/restoran" positionX="750" positionY="200"/>
+<Connection from="6/dene" to="4/restoran" with="ARG1"/>
+<Word name="person" positionX="650" positionY="300"/>
+<Connection from="4/restoran" to="person"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/asiana" positionX="450" positionY="500"/>
+<Connection from="name" to="3/asiana" with="op1"/>
+<Word name="-" positionX="650" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="5/da" positionX="750" positionY="300"/>
+<Connection from="4/restoran" to="5/da"/>
+</Amr>

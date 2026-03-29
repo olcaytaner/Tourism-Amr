@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/iste" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="6/iste" to="ben" with="ARG0"/>
+<Word name="5/yaşa" positionX="750" positionY="200"/>
+<Connection from="6/iste" to="5/yaşa" with="ARG1"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="5/yaşa" to="siz" with="ARG0"/>
+<Word name="4/ayrıcalık" positionX="750" positionY="300"/>
+<Connection from="5/yaşa" to="4/ayrıcalık"/>
+<Word name="2/hotel" positionX="650" positionY="400"/>
+<Connection from="4/ayrıcalık" to="2/hotel" with="mod"/>
+<Word name="1/park" positionX="550" positionY="500"/>
+<Connection from="2/hotel" to="1/park" with="mod"/>
+<Word name="3/ki" positionX="650" positionY="500"/>
+<Connection from="2/hotel" to="3/ki"/>
+</Amr>

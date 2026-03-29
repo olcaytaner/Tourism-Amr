@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/haket" positionX="750" positionY="100"/>
+<Word name="2/fiyat" positionX="650" positionY="200"/>
+<Connection from="3/haket" to="2/fiyat" with="ARG1"/>
+<Word name="1/o" positionX="550" positionY="300"/>
+<Connection from="2/fiyat" to="1/o" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/haket" to="o" with="ARG0"/>
+</Amr>

@@ -1,0 +1,25 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="8/başar" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="8/başar"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="8/başar" to="biz" with="ARG0"/>
+<Word name="4/gün" positionX="650" positionY="300"/>
+<Connection from="8/başar" to="4/gün" with="mod"/>
+<Word name="ordinal-entity" positionX="550" positionY="400"/>
+<Connection from="4/gün" to="ordinal-entity" with="ord"/>
+<Word name="4" positionX="450" positionY="500"/>
+<Connection from="ordinal-entity" to="4" with="value"/>
+<Word name="7/iç" positionX="750" positionY="300"/>
+<Connection from="8/başar" to="7/iç" with="ARG1"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="7/iç" to="o" with="ARG0"/>
+<Word name="2/kahve" positionX="750" positionY="400"/>
+<Connection from="7/iç" to="2/kahve"/>
+<Word name="1/türk" positionX="650" positionY="500"/>
+<Connection from="2/kahve" to="1/türk" with="mod"/>
+<Word name="6/uğraş" positionX="850" positionY="400"/>
+<Connection from="7/iç" to="6/uğraş" with="instrument"/>
+<Word name="5/uzun" positionX="750" positionY="500"/>
+<Connection from="6/uğraş" to="5/uzun" with="mod"/>
+</Amr>

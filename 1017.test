@@ -1,0 +1,13 @@
+<Amr>
+<Word name="8/ol" positionX="750" positionY="100"/>
+<Word name="or" positionX="650" positionY="200"/>
+<Connection from="8/ol" to="or" with="manner"/>
+<Word name="5/ücretli" positionX="550" positionY="300"/>
+<Connection from="or" to="5/ücretli" with="op1"/>
+<Word name="7/ücretsiz" positionX="650" positionY="300"/>
+<Connection from="or" to="7/ücretsiz" with="op2"/>
+<Word name="2/çağrıl" positionX="750" positionY="200"/>
+<Connection from="8/ol" to="2/çağrıl" with="time"/>
+<Word name="1/doktor" positionX="650" positionY="300"/>
+<Connection from="2/çağrıl" to="1/doktor" with="ARG1"/>
+</Amr>

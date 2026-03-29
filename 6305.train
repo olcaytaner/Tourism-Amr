@@ -1,0 +1,14 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="2/plan" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="2/plan" with="ARG1"/>
+<Word name="1/tatil" positionX="550" positionY="300"/>
+<Connection from="2/plan" to="1/tatil" with="mod"/>
+<Word name="5/net" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="5/net" with="ARG2"/>
+<Word name="2/plan" positionX="650" positionY="300"/>
+<Connection from="5/net" to="2/plan" with="domain"/>
+<Connection from="2/plan" to="1/tatil" with="mod"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="5/net" to="-" with="polarity"/>
+</Amr>

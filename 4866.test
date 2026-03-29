@@ -1,0 +1,23 @@
+<Amr>
+<Word name="9/planla" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="9/planla" to="biz" with="ARG0"/>
+<Word name="8/git" positionX="750" positionY="200"/>
+<Connection from="9/planla" to="8/git" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="8/git" to="o" with="ARG0"/>
+<Word name="3/ay" positionX="750" positionY="300"/>
+<Connection from="8/git" to="3/ay" with="mod"/>
+<Word name="1/seneye" positionX="650" positionY="400"/>
+<Connection from="3/ay" to="1/seneye" with="manner"/>
+<Word name="2/yaz" positionX="750" positionY="400"/>
+<Connection from="3/ay" to="2/yaz" with="mod"/>
+<Word name="5/çift" positionX="850" positionY="300"/>
+<Connection from="8/git" to="5/çift"/>
+<Word name="4/5" positionX="750" positionY="400"/>
+<Connection from="5/çift" to="4/5"/>
+<Word name="6/ol" positionX="850" positionY="400"/>
+<Connection from="5/çift" to="6/ol"/>
+<Word name="7/tatil" positionX="950" positionY="300"/>
+<Connection from="8/git" to="7/tatil"/>
+</Amr>

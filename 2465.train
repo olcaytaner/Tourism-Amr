@@ -1,0 +1,18 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/bilgi 2/ver" positionX="650" positionY="200"/>
+<Connection from="and" to="1/bilgi 2/ver" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/bilgi 2/ver" to="o" with="ARG1"/>
+<Word name="6/bilgi 7/ver" positionX="750" positionY="200"/>
+<Connection from="and" to="6/bilgi 7/ver" with="op2"/>
+<Word name="5/yap" positionX="650" positionY="300"/>
+<Connection from="6/bilgi 7/ver" to="5/yap" with="time"/>
+<Word name="4/plan" positionX="550" positionY="400"/>
+<Connection from="5/yap" to="4/plan" with="ARG1"/>
+<Word name="3/tatil" positionX="450" positionY="500"/>
+<Connection from="4/plan" to="3/tatil" with="purpose"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="5/yap" to="o" with="ARG0"/>
+<Connection from="6/bilgi 7/ver" to="o" with="ARG0"/>
+</Amr>

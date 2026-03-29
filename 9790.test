@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/yer" positionX="750" positionY="100"/>
+<Word name="2/ürün" positionX="650" positionY="200"/>
+<Connection from="4/yer" to="2/ürün"/>
+<Word name="1/diet" positionX="550" positionY="300"/>
+<Connection from="2/ürün" to="1/diet" with="mod"/>
+<Word name="3/de" positionX="650" positionY="300"/>
+<Connection from="2/ürün" to="3/de" with="manner"/>
+</Amr>

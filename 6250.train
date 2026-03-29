@@ -1,0 +1,17 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="6/ol" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="6/ol"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="6/ol" to="o" with="ARG0"/>
+<Word name="1/fiyat" positionX="650" positionY="300"/>
+<Connection from="6/ol" to="1/fiyat" with="mod"/>
+<Word name="2/göre" positionX="550" positionY="400"/>
+<Connection from="1/fiyat" to="2/göre"/>
+<Word name="3/hizmet" positionX="750" positionY="300"/>
+<Connection from="6/ol" to="3/hizmet"/>
+<Word name="5/iyi" positionX="850" positionY="300"/>
+<Connection from="6/ol" to="5/iyi" with="manner"/>
+<Word name="4/daha" positionX="750" positionY="400"/>
+<Connection from="5/iyi" to="4/daha" with="manner"/>
+</Amr>

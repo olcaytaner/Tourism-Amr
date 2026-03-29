@@ -1,0 +1,13 @@
+<Amr>
+<Word name="3/memnun 4/kal" positionX="750" positionY="100"/>
+<Word name="2/konakla" positionX="650" positionY="200"/>
+<Connection from="3/memnun 4/kal" to="2/konakla" with="ARG1"/>
+<Word name="ordinal-entity" positionX="550" positionY="300"/>
+<Connection from="2/konakla" to="ordinal-entity" with="ord"/>
+<Word name="1/son" positionX="450" positionY="400"/>
+<Connection from="ordinal-entity" to="1/son" with="value"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/memnun 4/kal" to="ben" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="3/memnun 4/kal" to="-" with="polarity"/>
+</Amr>

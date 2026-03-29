@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/konforlu" positionX="650" positionY="200"/>
+<Connection from="and" to="3/konforlu"/>
+<Word name="1/oda" positionX="550" positionY="300"/>
+<Connection from="3/konforlu" to="1/oda"/>
+<Word name="2/çok" positionX="650" positionY="300"/>
+<Connection from="3/konforlu" to="2/çok"/>
+<Word name="6/on" positionX="750" positionY="200"/>
+<Connection from="and" to="6/on"/>
+<Word name="7/numara" positionX="850" positionY="200"/>
+<Connection from="and" to="7/numara"/>
+<Word name="5/temizlik" positionX="750" positionY="300"/>
+<Connection from="7/numara" to="5/temizlik"/>
+</Amr>

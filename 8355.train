@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/değil" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/değil" to="o" with="ARG0"/>
+<Word name="1/yeterince" positionX="750" positionY="200"/>
+<Connection from="3/değil" to="1/yeterince" with="degree"/>
+<Word name="2/konforlu" positionX="850" positionY="200"/>
+<Connection from="3/değil" to="2/konforlu" with="mod"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="3/değil" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/yaşa" positionX="750" positionY="100"/>
+<Word name="3/problem" positionX="650" positionY="200"/>
+<Connection from="4/yaşa" to="3/problem" with="ARG1"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="4/yaşa" to="ben" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="4/yaşa" to="-" with="polarity"/>
+</Amr>

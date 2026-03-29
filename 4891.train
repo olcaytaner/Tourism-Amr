@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/uyan" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="3/uyan" to="biz" with="ARG0"/>
+<Word name="1/sabahları" positionX="750" positionY="200"/>
+<Connection from="3/uyan" to="1/sabahları" with="mod"/>
+<Word name="2/sincap" positionX="850" positionY="200"/>
+<Connection from="3/uyan" to="2/sincap" with="mod"/>
+</Amr>

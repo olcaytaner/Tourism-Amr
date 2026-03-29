@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/yap" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="6/yap" to="ben" with="ARG0"/>
+<Word name="5/otel" positionX="750" positionY="200"/>
+<Connection from="6/yap" to="5/otel" with="location"/>
+<Word name="4/bu" positionX="650" positionY="300"/>
+<Connection from="5/otel" to="4/bu" with="mod"/>
+<Word name="3/tatil" positionX="850" positionY="200"/>
+<Connection from="6/yap" to="3/tatil" with="ARG1"/>
+<Word name="have-degree" positionX="750" positionY="300"/>
+<Connection from="3/tatil" to="have-degree" with="ARG1-of"/>
+<Word name="1/en" positionX="650" positionY="400"/>
+<Connection from="have-degree" to="1/en" with="ARG3"/>
+<Word name="2/güzel" positionX="750" positionY="400"/>
+<Connection from="have-degree" to="2/güzel" with="ARG2"/>
+</Amr>

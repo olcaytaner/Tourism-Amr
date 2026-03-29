@@ -1,0 +1,15 @@
+<Amr>
+<Word name="3/ilgili" positionX="750" positionY="100"/>
+<Word name="1/konum" positionX="650" positionY="200"/>
+<Connection from="3/ilgili" to="1/konum"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/konum" to="o" with="poss"/>
+<Word name="person" positionX="750" positionY="200"/>
+<Connection from="3/ilgili" to="person"/>
+<Word name="name" positionX="650" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="2/KONUMUPERSONELLER" positionX="550" positionY="400"/>
+<Connection from="name" to="2/KONUMUPERSONELLER" with="op1"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+</Amr>

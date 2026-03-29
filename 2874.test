@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/konsept" positionX="750" positionY="100"/>
+<Word name="3/dahil" positionX="650" positionY="200"/>
+<Connection from="4/konsept" to="3/dahil" with="mod"/>
+<Word name="1/her 2/şey" positionX="550" positionY="300"/>
+<Connection from="3/dahil" to="1/her 2/şey" with="domain"/>
+</Amr>

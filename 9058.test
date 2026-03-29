@@ -1,0 +1,15 @@
+<Amr>
+<Word name="person" positionX="750" positionY="100"/>
+<Word name="name" positionX="650" positionY="200"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/türk" positionX="550" positionY="300"/>
+<Connection from="name" to="1/türk" with="op1"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="2/hava" positionX="850" positionY="200"/>
+<Connection from="person" to="2/hava"/>
+<Word name="3/yol" positionX="950" positionY="200"/>
+<Connection from="person" to="3/yol"/>
+<Word name="o" positionX="850" positionY="300"/>
+<Connection from="3/yol" to="o" with="poss"/>
+</Amr>

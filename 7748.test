@@ -1,0 +1,19 @@
+<Amr>
+<Word name="8/şanslı" positionX="750" positionY="100"/>
+<Word name="mümkün" positionX="650" positionY="200"/>
+<Connection from="8/şanslı" to="mümkün"/>
+<Word name="5/gör" positionX="550" positionY="300"/>
+<Connection from="mümkün" to="5/gör" with="cond"/>
+<Word name="siz" positionX="450" positionY="400"/>
+<Connection from="5/gör" to="siz" with="ARG0"/>
+<Word name="2/içer" positionX="550" positionY="400"/>
+<Connection from="5/gör" to="2/içer" with="mod"/>
+<Word name="1/gün" positionX="450" positionY="500"/>
+<Connection from="2/içer" to="1/gün" with="mod"/>
+<Word name="4/kişi" positionX="650" positionY="400"/>
+<Connection from="5/gör" to="4/kişi"/>
+<Word name="3/10" positionX="550" positionY="500"/>
+<Connection from="4/kişi" to="3/10"/>
+<Word name="6/süper" positionX="750" positionY="200"/>
+<Connection from="8/şanslı" to="6/süper" with="manner"/>
+</Amr>

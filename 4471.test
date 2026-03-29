@@ -1,0 +1,28 @@
+<Amr>
+<Word name="8/emin 9/ol" positionX="750" positionY="100"/>
+<Word name="siz" positionX="650" positionY="200"/>
+<Connection from="8/emin 9/ol" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="200"/>
+<Connection from="8/emin 9/ol" to="imperative" with="mode"/>
+<Word name="3/aktivite" positionX="850" positionY="200"/>
+<Connection from="8/emin 9/ol" to="3/aktivite"/>
+<Word name="2/bit" positionX="750" positionY="300"/>
+<Connection from="3/aktivite" to="2/bit"/>
+<Word name="-" positionX="650" positionY="400"/>
+<Connection from="2/bit" to="-" with="polarity"/>
+<Word name="1/hiç" positionX="750" positionY="400"/>
+<Connection from="2/bit" to="1/hiç" with="degree"/>
+<Word name="4/ile" positionX="850" positionY="300"/>
+<Connection from="3/aktivite" to="4/ile"/>
+<Word name="7/bit" positionX="950" positionY="200"/>
+<Connection from="8/emin 9/ol" to="7/bit" with="ARG1"/>
+<Connection from="7/bit" to="-" with="polarity"/>
+<Word name="o" positionX="950" positionY="300"/>
+<Connection from="7/bit" to="o" with="ARG0"/>
+<Connection from="7/bit" to="o" with="poss"/>
+<Word name="5/enerji" positionX="1150" positionY="300"/>
+<Connection from="7/bit" to="5/enerji"/>
+<Connection from="5/enerji" to="siz" with="poss"/>
+<Word name="6/hiç" positionX="1250" positionY="300"/>
+<Connection from="7/bit" to="6/hiç" with="degree"/>
+</Amr>

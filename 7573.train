@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/dile 1/iyi:ARG1" positionX="750" positionY="100"/>
+<Word name="2/çalış" positionX="650" positionY="200"/>
+<Connection from="3/dile 1/iyi" to="2/çalış" with="ARG1"/>
+<Word name="4/siz" positionX="750" positionY="200"/>
+<Connection from="3/dile 1/iyi" to="4/siz"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="3/dile 1/iyi" to="ben" with="ARG0"/>
+<Word name="5/." positionX="950" positionY="200"/>
+<Connection from="3/dile 1/iyi" to="5/."/>
+</Amr>

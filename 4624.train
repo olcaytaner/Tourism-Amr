@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/var 1/ufak" positionX="750" positionY="100"/>
+<Word name="2/tefek" positionX="650" positionY="200"/>
+<Connection from="4/var 1/ufak" to="2/tefek"/>
+<Word name="3/eksik" positionX="750" positionY="200"/>
+<Connection from="4/var 1/ufak" to="3/eksik"/>
+</Amr>

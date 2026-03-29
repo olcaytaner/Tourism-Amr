@@ -1,0 +1,18 @@
+<Amr>
+<Word name="5/ol" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="5/ol" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="5/ol" to="o" with="ARG0"/>
+<Word name="imperative" positionX="850" positionY="200"/>
+<Connection from="5/ol" to="imperative" with="mode"/>
+<Word name="3/ol" positionX="950" positionY="200"/>
+<Connection from="5/ol" to="3/ol" with="cond"/>
+<Connection from="3/ol" to="o" with="ARG0"/>
+<Word name="1/fiyat" positionX="950" positionY="300"/>
+<Connection from="3/ol" to="1/fiyat"/>
+<Word name="2/uygun" positionX="1050" positionY="300"/>
+<Connection from="3/ol" to="2/uygun" with="manner"/>
+<Word name="4/neden" positionX="1050" positionY="200"/>
+<Connection from="5/ol" to="4/neden" with="manner"/>
+</Amr>

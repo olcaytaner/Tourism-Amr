@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/müsait" positionX="750" positionY="100"/>
+<Word name="2/an" positionX="650" positionY="200"/>
+<Connection from="3/müsait" to="2/an" with="mod"/>
+<Word name="1/şu" positionX="550" positionY="300"/>
+<Connection from="2/an" to="1/şu" with="mod"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="3/müsait" to="-" with="polarity"/>
+</Amr>

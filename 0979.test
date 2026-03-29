@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/görün" positionX="750" positionY="100"/>
+<Word name="benze" positionX="650" positionY="200"/>
+<Connection from="5/görün" to="benze" with="manner"/>
+<Word name="3/otel" positionX="550" positionY="300"/>
+<Connection from="benze" to="3/otel" with="ARG1"/>
+<Word name="1/fena" positionX="450" positionY="400"/>
+<Connection from="3/otel" to="1/fena" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="5/görün" to="o" with="ARG0"/>
+</Amr>

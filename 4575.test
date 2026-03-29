@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/ol" positionX="650" positionY="200"/>
+<Connection from="and" to="4/ol" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="4/ol" to="-" with="polarity"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/ol" to="o" with="ARG0"/>
+<Connection from="4/ol" to="o" with="poss"/>
+<Word name="3/kişi" positionX="850" positionY="300"/>
+<Connection from="4/ol" to="3/kişi"/>
+<Word name="2/ilgilen" positionX="750" positionY="400"/>
+<Connection from="3/kişi" to="2/ilgilen"/>
+<Word name="1/plaj" positionX="650" positionY="500"/>
+<Connection from="2/ilgilen" to="1/plaj" with="mod"/>
+<Word name="9/kullan" positionX="750" positionY="200"/>
+<Connection from="and" to="9/kullan" with="op2"/>
+<Word name="6/şezlong" positionX="650" positionY="300"/>
+<Connection from="9/kullan" to="6/şezlong" with="ARG1"/>
+<Connection from="6/şezlong" to="o" with="poss"/>
+<Word name="5/bazı" positionX="650" positionY="400"/>
+<Connection from="6/şezlong" to="5/bazı"/>
+<Word name="7/halk" positionX="750" positionY="300"/>
+<Connection from="9/kullan" to="7/halk" with="ARG0"/>
+<Word name="8/da" positionX="650" positionY="400"/>
+<Connection from="7/halk" to="8/da"/>
+</Amr>

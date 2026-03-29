@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/tercih 4/et" positionX="750" positionY="100"/>
+<Word name="1/uygun 2/ol" positionX="650" positionY="200"/>
+<Connection from="3/tercih 4/et" to="1/uygun 2/ol" with="condition"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/uygun 2/ol" to="o" with="ARG0"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/tercih 4/et" to="ben" with="ARG0"/>
+</Amr>

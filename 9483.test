@@ -1,0 +1,10 @@
+<Amr>
+<Word name="3/ol:cause" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/ol:cause" to="o" with="ARG0"/>
+<Connection from="3/ol:cause" to="o" with="poss"/>
+<Word name="2/otel" positionX="850" positionY="200"/>
+<Connection from="3/ol:cause" to="2/otel"/>
+<Word name="1/aile" positionX="750" positionY="300"/>
+<Connection from="2/otel" to="1/aile" with="mod"/>
+</Amr>

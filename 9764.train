@@ -1,0 +1,5 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="1/git" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="1/git" with="ARG1"/>
+</Amr>

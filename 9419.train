@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/tur" positionX="750" positionY="100"/>
+<Word name="1/mükemmel" positionX="650" positionY="200"/>
+<Connection from="4/tur" to="1/mükemmel" with="mod"/>
+<Word name="3/test" positionX="750" positionY="200"/>
+<Connection from="4/tur" to="3/test" with="mod"/>
+</Amr>

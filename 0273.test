@@ -1,0 +1,17 @@
+<Amr>
+<Word name="9/ihtiyaç" positionX="750" positionY="100"/>
+<Word name="5/minibar" positionX="650" positionY="200"/>
+<Connection from="9/ihtiyaç" to="5/minibar" with="domain"/>
+<Word name="4/oda" positionX="550" positionY="300"/>
+<Connection from="5/minibar" to="4/oda" with="location-of"/>
+<Word name="3/gör" positionX="450" positionY="400"/>
+<Connection from="4/oda" to="3/gör" with="ARG1-of"/>
+<Word name="1/eksiklik" positionX="350" positionY="500"/>
+<Connection from="3/gör" to="1/eksiklik" with="manner"/>
+<Word name="6/gerçekten" positionX="750" positionY="200"/>
+<Connection from="9/ihtiyaç" to="6/gerçekten" with="manner"/>
+<Word name="8/hava" positionX="850" positionY="200"/>
+<Connection from="9/ihtiyaç" to="8/hava" with="time"/>
+<Word name="7/sıcak" positionX="750" positionY="300"/>
+<Connection from="8/hava" to="7/sıcak" with="mod"/>
+</Amr>

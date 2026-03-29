@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/beğen 1/ver" positionX="750" positionY="100"/>
+<Word name="2/ücret" positionX="650" positionY="200"/>
+<Connection from="6/beğen 1/ver" to="2/ücret"/>
+<Word name="3/göre" positionX="750" positionY="200"/>
+<Connection from="6/beğen 1/ver" to="3/göre"/>
+<Word name="4/hizmet" positionX="850" positionY="200"/>
+<Connection from="6/beğen 1/ver" to="4/hizmet" with="ARG1"/>
+<Word name="5/kalite" positionX="950" positionY="200"/>
+<Connection from="6/beğen 1/ver" to="5/kalite" with="ARG1"/>
+</Amr>

@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/orantı" positionX="750" positionY="100"/>
+<Word name="1/doğru" positionX="650" positionY="200"/>
+<Connection from="2/orantı" to="1/doğru" with="mod"/>
+</Amr>

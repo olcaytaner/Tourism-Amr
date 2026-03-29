@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/sat:cause" positionX="750" positionY="100"/>
+<Word name="1/o" positionX="650" positionY="200"/>
+<Connection from="7/sat:cause" to="1/o"/>
+<Word name="2/da" positionX="550" positionY="300"/>
+<Connection from="1/o" to="2/da" with="manner"/>
+<Word name="3/para" positionX="750" positionY="200"/>
+<Connection from="7/sat:cause" to="3/para"/>
+<Word name="4/ile" positionX="650" positionY="300"/>
+<Connection from="3/para" to="4/ile"/>
+<Word name="6/şey" positionX="850" positionY="200"/>
+<Connection from="7/sat:cause" to="6/şey"/>
+</Amr>

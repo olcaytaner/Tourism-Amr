@@ -1,0 +1,14 @@
+<Amr>
+<Word name="5/iyi" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="5/iyi" to="and" with="domain"/>
+<Word name="1/konum" positionX="550" positionY="300"/>
+<Connection from="and" to="1/konum" with="op1"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="1/konum" to="o" with="poss"/>
+<Word name="3/konfor" positionX="650" positionY="300"/>
+<Connection from="and" to="3/konfor" with="op2"/>
+<Connection from="3/konfor" to="o" with="poss"/>
+<Word name="4/çok" positionX="750" positionY="200"/>
+<Connection from="5/iyi" to="4/çok" with="degree"/>
+</Amr>

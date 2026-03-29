@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/rezervasyon" positionX="750" positionY="100"/>
+<Word name="1/şirket" positionX="650" positionY="200"/>
+<Connection from="2/rezervasyon" to="1/şirket" with="poss"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="2/rezervasyon" to="o" with="domain"/>
+</Amr>

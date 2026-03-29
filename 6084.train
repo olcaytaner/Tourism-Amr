@@ -1,0 +1,7 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/gör" 1/sadece" positionX="650" positionY="200"/>
+<Connection from="and" to="3/gör:op1 1/sadece"/>
+<Word name="2/gir" positionX="350" positionY="500"/>
+<Connection from="1/personel" to="2/gir"/>
+</Amr>

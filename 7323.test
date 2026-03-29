@@ -1,0 +1,23 @@
+<Amr>
+<Word name="11/otel" positionX="750" positionY="100"/>
+<Word name="7/ol" positionX="650" positionY="200"/>
+<Connection from="11/otel" to="7/ol"/>
+<Word name="6/biri" positionX="550" positionY="300"/>
+<Connection from="7/ol" to="6/biri"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="6/biri" to="o" with="poss"/>
+<Word name="5/yap" positionX="550" positionY="400"/>
+<Connection from="6/biri" to="5/yap"/>
+<Word name="2/sene" positionX="450" positionY="500"/>
+<Connection from="5/yap" to="2/sene" with="mod"/>
+<Word name="1/her" positionX="350" positionY="600"/>
+<Connection from="2/sene" to="1/her"/>
+<Word name="4/tatil" positionX="550" positionY="500"/>
+<Connection from="5/yap" to="4/tatil"/>
+<Word name="3/otel" positionX="450" positionY="600"/>
+<Connection from="4/tatil" to="3/otel" with="mod"/>
+<Word name="9/güzel" positionX="750" positionY="200"/>
+<Connection from="11/otel" to="9/güzel" with="mod"/>
+<Word name="8/gayet" positionX="650" positionY="300"/>
+<Connection from="9/güzel" to="8/gayet" with="degree"/>
+</Amr>

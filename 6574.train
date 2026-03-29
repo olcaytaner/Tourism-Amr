@@ -1,0 +1,18 @@
+<Amr>
+<Word name="6/iyi" positionX="750" positionY="100"/>
+<Word name="2/para" positionX="650" positionY="200"/>
+<Connection from="6/iyi" to="2/para"/>
+<Word name="1/ver" positionX="550" positionY="300"/>
+<Connection from="2/para" to="1/ver"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/ver" to="ben" with="poss"/>
+<Word name="3/göre" positionX="650" positionY="300"/>
+<Connection from="2/para" to="3/göre"/>
+<Word name="5/hizmet" positionX="750" positionY="200"/>
+<Connection from="6/iyi" to="5/hizmet"/>
+<Word name="4/al" positionX="650" positionY="300"/>
+<Connection from="5/hizmet" to="4/al"/>
+<Connection from="4/al" to="ben" with="poss"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="6/iyi" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,35 @@
+<Amr>
+<Word name="19/rezalet" positionX="750" positionY="100"/>
+<Word name="16/gel" positionX="650" positionY="200"/>
+<Connection from="19/rezalet" to="16/gel"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="16/gel" to="o" with="poss"/>
+<Word name="3/yer" positionX="650" positionY="300"/>
+<Connection from="16/gel" to="3/yer"/>
+<Word name="1/hele" positionX="550" positionY="400"/>
+<Connection from="3/yer" to="1/hele"/>
+<Word name="2/yemek" positionX="650" positionY="400"/>
+<Connection from="3/yer" to="2/yemek"/>
+<Word name="11/köpek" positionX="750" positionY="300"/>
+<Connection from="16/gel" to="11/köpek" with="instrument"/>
+<Word name="5/koca 6/koca" positionX="650" positionY="400"/>
+<Connection from="11/köpek" to="5/koca 6/koca"/>
+<Word name="4/o" positionX="550" positionY="500"/>
+<Connection from="5/koca 6/koca" to="4/o"/>
+<Word name="8/tane" positionX="750" positionY="400"/>
+<Connection from="11/köpek" to="8/tane" with="mod"/>
+<Word name="7/2" positionX="650" positionY="500"/>
+<Connection from="8/tane" to="7/2"/>
+<Word name="9/o" positionX="850" positionY="400"/>
+<Connection from="11/köpek" to="9/o"/>
+<Word name="10/sarı" positionX="950" positionY="400"/>
+<Connection from="11/köpek" to="10/sarı" with="mod"/>
+<Word name="14/kedi" positionX="850" positionY="300"/>
+<Connection from="16/gel" to="14/kedi"/>
+<Word name="15/masa" positionX="950" positionY="300"/>
+<Connection from="16/gel" to="15/masa"/>
+<Word name="siz" positionX="850" positionY="400"/>
+<Connection from="15/masa" to="siz" with="poss"/>
+<Word name="17/tam" positionX="750" positionY="200"/>
+<Connection from="19/rezalet" to="17/tam" with="degree"/>
+</Amr>

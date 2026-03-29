@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/bilgi 2/ver" positionX="650" positionY="200"/>
+<Connection from="and" to="1/bilgi 2/ver" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/bilgi 2/ver" to="o" with="ARG0"/>
+<Word name="4/uğra" positionX="750" positionY="200"/>
+<Connection from="and" to="4/uğra" with="op2"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="4/uğra" to="onlar" with="ARG0"/>
+<Word name="3/acenta" positionX="750" positionY="300"/>
+<Connection from="4/uğra" to="3/acenta" with="ARG1"/>
+<Word name="biz" positionX="650" positionY="400"/>
+<Connection from="3/acenta" to="biz" with="poss"/>
+</Amr>

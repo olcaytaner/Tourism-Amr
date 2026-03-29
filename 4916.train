@@ -1,0 +1,43 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/dikkatli" positionX="650" positionY="200"/>
+<Connection from="and" to="3/dikkatli" with="op1"/>
+<Word name="2/hepsi" positionX="550" positionY="300"/>
+<Connection from="3/dikkatli" to="2/hepsi"/>
+<Word name="1/personel" positionX="450" positionY="400"/>
+<Connection from="2/hepsi" to="1/personel" with="mod"/>
+<Word name="5/çalışkan" positionX="650" positionY="300"/>
+<Connection from="3/dikkatli" to="5/çalışkan"/>
+<Word name="17/dikkat 18/çek" positionX="750" positionY="200"/>
+<Connection from="and" to="17/dikkat 18/çek" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="17/dikkat 18/çek" to="o" with="ARG0"/>
+<Word name="16/ol" positionX="750" positionY="300"/>
+<Connection from="17/dikkat 18/çek" to="16/ol"/>
+<Word name="15/personel" positionX="650" positionY="400"/>
+<Connection from="16/ol" to="15/personel"/>
+<Word name="13/ilgili" positionX="550" positionY="500"/>
+<Connection from="15/personel" to="13/ilgili" with="mod"/>
+<Word name="11/iş" positionX="450" positionY="600"/>
+<Connection from="13/ilgili" to="11/iş" with="instrument"/>
+<Word name="12/çok" positionX="550" positionY="600"/>
+<Connection from="13/ilgili" to="12/çok" with="degree"/>
+<Word name="9/sempatik" positionX="850" positionY="200"/>
+<Connection from="and" to="9/sempatik" with="op3"/>
+<Connection from="9/sempatik" to="and"/>
+<Word name="person" positionX="850" positionY="300"/>
+<Connection from="9/sempatik" to="person"/>
+<Word name="name" positionX="750" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="7/hanım" positionX="650" positionY="500"/>
+<Connection from="name" to="7/hanım" with="op1"/>
+<Word name="-" positionX="850" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Connection from="person" to="person"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="6/selma" positionX="750" positionY="600"/>
+<Connection from="name" to="6/selma" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="8/çok" positionX="950" positionY="300"/>
+<Connection from="9/sempatik" to="8/çok" with="degree"/>
+</Amr>

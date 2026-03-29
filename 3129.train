@@ -1,0 +1,17 @@
+<Amr>
+<Word name="5/kullan" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="5/kullan" to="and" with="ARG1"/>
+<Word name="4/hizmet" positionX="550" positionY="300"/>
+<Connection from="and" to="4/hizmet" with="op1"/>
+<Word name="1/pastahane" positionX="450" positionY="400"/>
+<Connection from="4/hizmet" to="1/pastahane" with="mod"/>
+<Word name="4/hizmet" positionX="650" positionY="300"/>
+<Connection from="and" to="4/hizmet" with="op2"/>
+<Word name="3/lobi" positionX="550" positionY="400"/>
+<Connection from="4/hizmet" to="3/lobi" with="mod"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="5/kullan" to="ben" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="5/kullan" to="-" with="polarity"/>
+</Amr>

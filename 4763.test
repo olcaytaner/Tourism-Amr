@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/bul" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="7/bul" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="7/bul" to="o" with="ARG0"/>
+<Word name="3/an" positionX="850" positionY="200"/>
+<Connection from="7/bul" to="3/an" with="mod"/>
+<Word name="2/şu" positionX="750" positionY="300"/>
+<Connection from="3/an" to="2/şu"/>
+<Word name="4/için" positionX="850" positionY="300"/>
+<Connection from="3/an" to="4/için"/>
+<Word name="6/plan" positionX="950" positionY="200"/>
+<Connection from="7/bul" to="6/plan"/>
+<Word name="1/misafir" positionX="850" positionY="300"/>
+<Connection from="6/plan" to="1/misafir" with="mod"/>
+</Amr>

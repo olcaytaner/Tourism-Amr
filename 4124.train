@@ -1,0 +1,15 @@
+<Amr>
+<Word name="7/yemek" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="7/yemek" to="and" with="mod"/>
+<Word name="1/ye" positionX="550" positionY="300"/>
+<Connection from="and" to="1/ye" with="ARG1-of"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/ye" to="ben" with="ARG0"/>
+<Word name="3/güzel" positionX="650" positionY="300"/>
+<Connection from="and" to="3/güzel" with="mod"/>
+<Word name="4/en" positionX="550" positionY="400"/>
+<Connection from="3/güzel" to="4/en" with="degree"/>
+<Word name="5/zevk 6/al" positionX="750" positionY="300"/>
+<Connection from="and" to="5/zevk 6/al"/>
+</Amr>

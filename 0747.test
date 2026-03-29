@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/yetersiz" positionX="750" positionY="100"/>
+<Word name="2/çeşit" positionX="650" positionY="200"/>
+<Connection from="3/yetersiz" to="2/çeşit"/>
+<Word name="1/yemek" positionX="550" positionY="300"/>
+<Connection from="2/çeşit" to="1/yemek"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/iyi" positionX="750" positionY="100"/>
+<Word name="2/ücret" positionX="650" positionY="200"/>
+<Connection from="5/iyi" to="2/ücret"/>
+<Word name="1/o" positionX="550" positionY="300"/>
+<Connection from="2/ücret" to="1/o"/>
+<Word name="4/kalite" positionX="750" positionY="200"/>
+<Connection from="5/iyi" to="4/kalite"/>
+<Word name="3/o" positionX="650" positionY="300"/>
+<Connection from="4/kalite" to="3/o"/>
+</Amr>

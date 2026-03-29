@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/at" positionX="750" positionY="100"/>
+<Word name="1/mesaj" positionX="650" positionY="200"/>
+<Connection from="2/at" to="1/mesaj" with="ARG1"/>
+<Word name="3/sadece" positionX="750" positionY="200"/>
+<Connection from="2/at" to="3/sadece" with="manner"/>
+<Word name="onlar" positionX="850" positionY="200"/>
+<Connection from="2/at" to="onlar" with="ARG0"/>
+</Amr>

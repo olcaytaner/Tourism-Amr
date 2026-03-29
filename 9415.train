@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/sorun 6/et" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="5/sorun 6/et" to="biz" with="ARG0"/>
+<Word name="4/iç" positionX="750" positionY="200"/>
+<Connection from="5/sorun 6/et" to="4/iç" with="location"/>
+<Word name="3/güzellik" positionX="650" positionY="300"/>
+<Connection from="4/iç" to="3/güzellik" with="mod"/>
+<Word name="1/bu 2/kadar" positionX="550" positionY="400"/>
+<Connection from="3/güzellik" to="1/bu 2/kadar" with="degree"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="5/sorun 6/et" to="-" with="polarity"/>
+</Amr>

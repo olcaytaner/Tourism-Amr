@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/zorunda 6/kal" positionX="750" positionY="100"/>
+<Word name="frequency" positionX="650" positionY="200"/>
+<Connection from="5/zorunda 6/kal" to="frequency" with="rate-entity"/>
+<Word name="temporal-quantity" positionX="550" positionY="300"/>
+<Connection from="frequency" to="temporal-quantity" with="ARG2"/>
+<Word name="1/2" positionX="450" positionY="400"/>
+<Connection from="temporal-quantity" to="1/2" with="quant"/>
+<Word name="4/değiş" positionX="750" positionY="200"/>
+<Connection from="5/zorunda 6/kal" to="4/değiş" with="ARG1"/>
+<Word name="3/oda" positionX="650" positionY="300"/>
+<Connection from="4/değiş" to="3/oda" with="ARG1"/>
+<Word name="biz" positionX="850" positionY="200"/>
+<Connection from="5/zorunda 6/kal" to="biz" with="ARG0"/>
+</Amr>

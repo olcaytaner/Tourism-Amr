@@ -1,0 +1,26 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/gel" positionX="650" positionY="200"/>
+<Connection from="and" to="4/gel" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="4/gel" to="ben" with="ARG0"/>
+<Word name="2/otel" positionX="650" positionY="300"/>
+<Connection from="4/gel" to="2/otel"/>
+<Word name="1/bu" positionX="550" positionY="400"/>
+<Connection from="2/otel" to="1/bu"/>
+<Word name="ordinal-entity" positionX="750" positionY="300"/>
+<Connection from="4/gel" to="ordinal-entity" with="ord"/>
+<Word name="5" positionX="650" positionY="400"/>
+<Connection from="ordinal-entity" to="5" with="value"/>
+<Word name="7/mükemmel" positionX="850" positionY="300"/>
+<Connection from="4/gel" to="7/mükemmel"/>
+<Word name="6/animasyon" positionX="750" positionY="400"/>
+<Connection from="7/mükemmel" to="6/animasyon"/>
+<Word name="9/memnun 10/kal" positionX="750" positionY="200"/>
+<Connection from="and" to="9/memnun 10/kal" with="op2"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="9/memnun 10/kal" to="biz" with="ARG0"/>
+<Connection from="9/memnun 10/kal" to="and"/>
+<Word name="8/çok" positionX="850" positionY="300"/>
+<Connection from="9/memnun 10/kal" to="8/çok" with="degree"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/yer 5/ver" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/yer 5/ver" to="o" with="ARG0"/>
+<Word name="2/ürün" positionX="750" positionY="200"/>
+<Connection from="4/yer 5/ver" to="2/ürün" with="ARG1"/>
+<Word name="1/diet" positionX="650" positionY="300"/>
+<Connection from="2/ürün" to="1/diet" with="mod"/>
+<Word name="3/de" positionX="750" positionY="300"/>
+<Connection from="2/ürün" to="3/de" with="manner"/>
+</Amr>

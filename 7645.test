@@ -1,0 +1,17 @@
+<Amr>
+<Word name="9/de" positionX="750" positionY="100"/>
+<Word name="5/de" positionX="650" positionY="200"/>
+<Connection from="9/de" to="5/de"/>
+<Word name="4/var" positionX="550" positionY="300"/>
+<Connection from="5/de" to="4/var"/>
+<Word name="2/el" positionX="450" positionY="400"/>
+<Connection from="4/var" to="2/el" with="location"/>
+<Word name="3/kahve" positionX="550" positionY="400"/>
+<Connection from="4/var" to="3/kahve"/>
+<Word name="8/misafir" positionX="750" positionY="200"/>
+<Connection from="9/de" to="8/misafir" with="ARG1"/>
+<Word name="6/o" positionX="650" positionY="300"/>
+<Connection from="8/misafir" to="6/o"/>
+<Word name="7/patron" positionX="750" positionY="300"/>
+<Connection from="8/misafir" to="7/patron" with="mod"/>
+</Amr>

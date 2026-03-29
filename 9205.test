@@ -1,0 +1,13 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="4/öner" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="4/öner"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="4/öner" to="ben" with="ARG0"/>
+<Word name="1/tesis" positionX="650" positionY="300"/>
+<Connection from="4/öner" to="1/tesis"/>
+<Word name="3/aile" positionX="750" positionY="300"/>
+<Connection from="4/öner" to="3/aile"/>
+<Word name="2/çocuklu" positionX="650" positionY="400"/>
+<Connection from="3/aile" to="2/çocuklu" with="mod"/>
+</Amr>

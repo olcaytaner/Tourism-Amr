@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/tatil" positionX="750" positionY="100"/>
+<Word name="2/keyifli" positionX="650" positionY="200"/>
+<Connection from="4/tatil" to="2/keyifli" with="mod"/>
+<Word name="1/çok" positionX="550" positionY="300"/>
+<Connection from="2/keyifli" to="1/çok" with="degree"/>
+</Amr>

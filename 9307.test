@@ -1,0 +1,25 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/iste" positionX="650" positionY="200"/>
+<Connection from="and" to="5/iste" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="5/iste" to="o" with="ARG0"/>
+<Word name="2/tur" positionX="650" positionY="300"/>
+<Connection from="5/iste" to="2/tur"/>
+<Word name="1/mavi" positionX="550" positionY="400"/>
+<Connection from="2/tur" to="1/mavi" with="mod"/>
+<Word name="4/para" positionX="750" positionY="300"/>
+<Connection from="5/iste" to="4/para"/>
+<Word name="3/çok" positionX="650" positionY="400"/>
+<Connection from="4/para" to="3/çok" with="degree"/>
+<Word name="10/git" positionX="750" positionY="200"/>
+<Connection from="and" to="10/git" with="op2"/>
+<Word name="6/biz" positionX="650" positionY="300"/>
+<Connection from="10/git" to="6/biz" with="ARG0"/>
+<Word name="7/kendi" positionX="750" positionY="300"/>
+<Connection from="10/git" to="7/kendi" with="mod"/>
+<Word name="9/fiyat" positionX="850" positionY="300"/>
+<Connection from="10/git" to="9/fiyat" with="mod"/>
+<Word name="8/yarı" positionX="750" positionY="400"/>
+<Connection from="9/fiyat" to="8/yarı" with="mod"/>
+</Amr>

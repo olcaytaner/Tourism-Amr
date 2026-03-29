@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/iste" positionX="750" positionY="100"/>
+<Word name="1/cevap 2/ver" positionX="650" positionY="200"/>
+<Connection from="3/iste" to="1/cevap 2/ver" with="ARG1"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="3/iste" to="-" with="polarity"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="3/iste" to="ben" with="ARG0"/>
+</Amr>

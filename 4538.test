@@ -1,0 +1,21 @@
+<Amr>
+<Word name="8/fark" positionX="750" positionY="100"/>
+<Word name="3/ev" positionX="650" positionY="200"/>
+<Connection from="8/fark" to="3/ev"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="3/ev" to="person"/>
+<Word name="name" positionX="450" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/KADİRİN" positionX="350" positionY="500"/>
+<Connection from="name" to="1/KADİRİN" with="op1"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="2/ağaç" positionX="650" positionY="300"/>
+<Connection from="3/ev" to="2/ağaç"/>
+<Word name="4/ben" positionX="750" positionY="200"/>
+<Connection from="8/fark" to="4/ben" with="cause"/>
+<Word name="7/dünya" positionX="850" positionY="200"/>
+<Connection from="8/fark" to="7/dünya"/>
+<Word name="6/masal" positionX="750" positionY="300"/>
+<Connection from="7/dünya" to="6/masal" with="mod"/>
+</Amr>

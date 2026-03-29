@@ -1,0 +1,41 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="7/10" positionX="650" positionY="200"/>
+<Connection from="and" to="7/10" with="op1"/>
+<Connection from="7/10" to="and"/>
+<Word name="4/ikram" positionX="450" positionY="400"/>
+<Connection from="and" to="4/ikram" with="op1"/>
+<Word name="3/tüm" positionX="350" positionY="500"/>
+<Connection from="4/ikram" to="3/tüm"/>
+<Word name="1/yemek" positionX="550" positionY="400"/>
+<Connection from="and" to="1/yemek" with="op2"/>
+<Word name="6/üzeri" positionX="650" positionY="300"/>
+<Connection from="7/10" to="6/üzeri" with="mod"/>
+<Word name="5/10" positionX="550" positionY="400"/>
+<Connection from="6/üzeri" to="5/10"/>
+<Word name="19/ufak" positionX="750" positionY="200"/>
+<Connection from="and" to="19/ufak" with="op2"/>
+<Word name="9/sıkıntı" positionX="650" positionY="300"/>
+<Connection from="19/ufak" to="9/sıkıntı"/>
+<Word name="8/tek" positionX="550" positionY="400"/>
+<Connection from="9/sıkıntı" to="8/tek" with="mod"/>
+<Word name="13/bölüm" positionX="750" positionY="300"/>
+<Connection from="19/ufak" to="13/bölüm"/>
+<Connection from="13/bölüm" to="and"/>
+<Word name="12/sauna" positionX="550" positionY="500"/>
+<Connection from="and" to="12/sauna" with="mod"/>
+<Word name="10/hamam" positionX="650" positionY="500"/>
+<Connection from="and" to="10/hamam" with="mod"/>
+<Word name="17/yer" positionX="850" positionY="300"/>
+<Connection from="19/ufak" to="17/yer"/>
+<Word name="16/git" positionX="750" positionY="400"/>
+<Connection from="17/yer" to="16/git"/>
+<Word name="ben" positionX="650" positionY="500"/>
+<Connection from="16/git" to="ben" with="poss"/>
+<Word name="15/önce" positionX="750" positionY="500"/>
+<Connection from="16/git" to="15/önce" with="manner"/>
+<Word name="14/daha" positionX="650" positionY="600"/>
+<Connection from="15/önce" to="14/daha" with="manner"/>
+<Word name="18/göre" positionX="850" positionY="400"/>
+<Connection from="17/yer" to="18/göre"/>
+</Amr>

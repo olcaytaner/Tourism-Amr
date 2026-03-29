@@ -1,0 +1,21 @@
+<Amr>
+<Word name="7/ilgili" positionX="750" positionY="100"/>
+<Word name="3/bey" positionX="650" positionY="200"/>
+<Connection from="7/ilgili" to="3/bey"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="3/bey" to="person"/>
+<Word name="name" positionX="450" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/ferdi" positionX="350" positionY="500"/>
+<Connection from="name" to="1/ferdi" with="op1"/>
+<Word name="2/ay" positionX="450" positionY="500"/>
+<Connection from="name" to="2/ay" with="op2"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="4/tutum" positionX="750" positionY="200"/>
+<Connection from="7/ilgili" to="4/tutum" with="mod"/>
+<Word name="5/ile" positionX="650" positionY="300"/>
+<Connection from="4/tutum" to="5/ile"/>
+<Word name="6/çok" positionX="850" positionY="200"/>
+<Connection from="7/ilgili" to="6/çok" with="degree"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/kaliteli" positionX="750" positionY="100"/>
+<Word name="2/içecek" positionX="650" positionY="200"/>
+<Connection from="3/kaliteli" to="2/içecek"/>
+<Word name="1/yiyecek" positionX="550" positionY="300"/>
+<Connection from="2/içecek" to="1/yiyecek" with="mod"/>
+</Amr>

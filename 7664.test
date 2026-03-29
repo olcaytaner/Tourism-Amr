@@ -1,0 +1,17 @@
+<Amr>
+<Word name="9/geç" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="9/geç" to="-" with="polarity"/>
+<Word name="2/ben" positionX="750" positionY="200"/>
+<Connection from="9/geç" to="2/ben" with="ARG0"/>
+<Word name="4/daha" positionX="850" positionY="200"/>
+<Connection from="9/geç" to="4/daha" with="manner"/>
+<Word name="7/yan" positionX="950" positionY="200"/>
+<Connection from="9/geç" to="7/yan" with="ARG1"/>
+<Word name="6/otel" positionX="850" positionY="300"/>
+<Connection from="7/yan" to="6/otel" with="mod"/>
+<Word name="5/o" positionX="750" positionY="400"/>
+<Connection from="6/otel" to="5/o"/>
+<Word name="8/bile" positionX="1050" positionY="200"/>
+<Connection from="9/geç" to="8/bile"/>
+</Amr>

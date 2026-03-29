@@ -1,0 +1,25 @@
+<Amr>
+<Word name="9/belirt" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="9/belirt" to="o" with="ARG0"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="9/belirt" to="and"/>
+<Word name="8/ara" positionX="650" positionY="300"/>
+<Connection from="and" to="8/ara" with="op1"/>
+<Connection from="8/ara" to="o" with="ARG0"/>
+<Connection from="8/ara" to="o" with="poss"/>
+<Word name="7/sonra" positionX="750" positionY="400"/>
+<Connection from="8/ara" to="7/sonra" with="manner"/>
+<Word name="6/daha" positionX="650" positionY="500"/>
+<Connection from="7/sonra" to="6/daha" with="manner"/>
+<Word name="5/ol" positionX="750" positionY="300"/>
+<Connection from="and" to="5/ol" with="op2"/>
+<Connection from="5/ol" to="o" with="ARG0"/>
+<Connection from="5/ol" to="o" with="poss"/>
+<Word name="4/erken" positionX="850" positionY="400"/>
+<Connection from="5/ol" to="4/erken" with="manner"/>
+<Word name="2/plan" positionX="750" positionY="500"/>
+<Connection from="4/erken" to="2/plan" with="cause"/>
+<Word name="1/tatil" positionX="650" positionY="600"/>
+<Connection from="2/plan" to="1/tatil" with="mod"/>
+</Amr>

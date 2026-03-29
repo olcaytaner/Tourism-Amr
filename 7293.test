@@ -1,0 +1,17 @@
+<Amr>
+<Word name="10/otel" positionX="750" positionY="100"/>
+<Word name="7/tercih 8/et" positionX="650" positionY="200"/>
+<Connection from="10/otel" to="7/tercih 8/et"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="7/tercih 8/et" to="onlar" with="poss"/>
+<Word name="12/ad" positionX="750" positionY="200"/>
+<Connection from="10/otel" to="12/ad" with="mod"/>
+<Word name="person" positionX="650" positionY="300"/>
+<Connection from="12/ad" to="person"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="11/paloma" positionX="450" positionY="500"/>
+<Connection from="name" to="11/paloma" with="op1"/>
+<Word name="-" positionX="650" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+</Amr>

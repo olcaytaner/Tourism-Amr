@@ -1,0 +1,11 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/aile 2/otel" positionX="650" positionY="200"/>
+<Connection from="and" to="1/aile 2/otel" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/aile 2/otel" to="o" with="poss"/>
+<Word name="3/sessiz" positionX="750" positionY="200"/>
+<Connection from="and" to="3/sessiz" with="op2"/>
+<Word name="4/sakin" positionX="850" positionY="200"/>
+<Connection from="and" to="4/sakin" with="op3"/>
+</Amr>

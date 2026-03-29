@@ -1,0 +1,11 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="2/de" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="2/de" with="ARG1"/>
+<Word name="1/güzel" positionX="550" positionY="300"/>
+<Connection from="2/de" to="1/güzel" with="ARG1"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="1/güzel" to="o" with="domain"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/de" to="ben" with="ARG0"/>
+</Amr>

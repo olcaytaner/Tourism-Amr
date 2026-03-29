@@ -1,0 +1,5 @@
+<Amr>
+<Word name="1/harika" positionX="750" positionY="100"/>
+<Word name="2/hepsi" positionX="650" positionY="200"/>
+<Connection from="1/harika" to="2/hepsi" with="domain"/>
+</Amr>

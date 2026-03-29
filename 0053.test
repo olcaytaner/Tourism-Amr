@@ -1,0 +1,7 @@
+<Amr>
+<Word name="5/tavsiye 6/et" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="5/tavsiye 6/et" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="5/tavsiye 6/et" to="ben" with="ARG0"/>
+</Amr>

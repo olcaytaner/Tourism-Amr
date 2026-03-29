@@ -1,0 +1,15 @@
+<Amr>
+<Word name="4/git" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="4/git" to="biz" with="ARG0"/>
+<Word name="company" positionX="750" positionY="200"/>
+<Connection from="4/git" to="company" with="instrunment"/>
+<Word name="wiki" positionX="650" positionY="300"/>
+<Connection from="company" to="wiki" with=" etstur"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="company" to="name" with="name"/>
+<Word name="2/ets" positionX="650" positionY="400"/>
+<Connection from="name" to="2/ets" with="op1"/>
+<Word name="3/tur" positionX="750" positionY="400"/>
+<Connection from="name" to="3/tur" with="op2"/>
+</Amr>

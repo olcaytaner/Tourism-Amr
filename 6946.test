@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/git" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="2/git" to="ben" with="ARG0"/>
+<Word name="1/hiç" positionX="750" positionY="200"/>
+<Connection from="2/git" to="1/hiç" with="frequency"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="2/git" to="-" with="polarity"/>
+</Amr>

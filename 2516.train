@@ -1,0 +1,7 @@
+<Amr>
+<Word name="5/otel" positionX="750" positionY="100"/>
+<Word name="1/aile" positionX="650" positionY="200"/>
+<Connection from="5/otel" to="1/aile" with="beneficiary"/>
+<Word name="3/uygun" positionX="750" positionY="200"/>
+<Connection from="5/otel" to="3/uygun" with="mod"/>
+</Amr>

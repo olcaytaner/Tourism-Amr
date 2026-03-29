@@ -1,0 +1,33 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/güzel" positionX="650" positionY="200"/>
+<Connection from="and" to="2/güzel" with="op1"/>
+<Word name="1/hizmet" positionX="550" positionY="300"/>
+<Connection from="2/güzel" to="1/hizmet" with="domain"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="1/hizmet" to="o" with="poss"/>
+<Word name="4/ilgili" positionX="750" positionY="200"/>
+<Connection from="and" to="4/ilgili" with="op2"/>
+<Word name="3/personel" positionX="650" positionY="300"/>
+<Connection from="4/ilgili" to="3/personel" with="domain"/>
+<Connection from="3/personel" to="o" with="poss"/>
+<Word name="6/lezzetli" positionX="850" positionY="200"/>
+<Connection from="and" to="6/lezzetli" with="op3"/>
+<Word name="5/yemek" positionX="750" positionY="300"/>
+<Connection from="6/lezzetli" to="5/yemek" with="domain"/>
+<Connection from="5/yemek" to="o" with="poss"/>
+<Word name="9/güzel" positionX="950" positionY="200"/>
+<Connection from="and" to="9/güzel" with="op4"/>
+<Word name="and" positionX="850" positionY="300"/>
+<Connection from="9/güzel" to="and" with="domain"/>
+<Word name="8/deniz" positionX="750" positionY="400"/>
+<Connection from="and" to="8/deniz" with="op1"/>
+<Connection from="8/deniz" to="o" with="poss"/>
+<Word name="7/havuz" positionX="850" positionY="400"/>
+<Connection from="and" to="7/havuz" with="op2"/>
+<Connection from="7/havuz" to="o" with="poss"/>
+<Word name="10/tavsiye 11/et" positionX="1050" positionY="200"/>
+<Connection from="and" to="10/tavsiye 11/et" with="op5"/>
+<Word name="ben" positionX="950" positionY="300"/>
+<Connection from="10/tavsiye 11/et" to="ben" with="ARG0"/>
+</Amr>

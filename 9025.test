@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/kot" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/kot" to="o" with="poss"/>
+<Word name="1/yemek" positionX="750" positionY="200"/>
+<Connection from="3/kot" to="1/yemek"/>
+<Word name="2/çok" positionX="850" positionY="200"/>
+<Connection from="3/kot" to="2/çok" with="degree"/>
+</Amr>

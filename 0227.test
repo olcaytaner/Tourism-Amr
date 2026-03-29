@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/otel" positionX="750" positionY="100"/>
+<Word name="mümkün" positionX="650" positionY="200"/>
+<Connection from="4/otel" to="mümkün" with="mod"/>
+<Word name="2/git" positionX="550" positionY="300"/>
+<Connection from="mümkün" to="2/git" with="ARG1"/>
+<Word name="1/ailece" positionX="450" positionY="400"/>
+<Connection from="2/git" to="1/ailece" with="manner"/>
+</Amr>

@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/güzel" positionX="650" positionY="200"/>
+<Connection from="and" to="2/güzel" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="2/güzel" to="o" with="domain"/>
+<Word name="1/çok" positionX="650" positionY="300"/>
+<Connection from="2/güzel" to="1/çok" with="degree"/>
+<Word name="5/ver" positionX="750" positionY="200"/>
+<Connection from="and" to="5/ver" with="op2"/>
+<Word name="score-quantity" positionX="650" positionY="300"/>
+<Connection from="5/ver" to="score-quantity"/>
+<Word name="3/yıldızlı" positionX="550" positionY="400"/>
+<Connection from="score-quantity" to="3/yıldızlı" with="mod"/>
+<Word name="4/5" positionX="650" positionY="400"/>
+<Connection from="score-quantity" to="4/5" with="quant"/>
+<Word name="puan" positionX="750" positionY="400"/>
+<Connection from="score-quantity" to="puan" with="unit"/>
+</Amr>

@@ -1,0 +1,39 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="3/söyle" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="3/söyle"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="3/söyle" to="ben" with="ARG0"/>
+<Word name="2/samimiyet" positionX="650" positionY="300"/>
+<Connection from="3/söyle" to="2/samimiyet" with="instrument"/>
+<Word name="1/tüm" positionX="550" positionY="400"/>
+<Connection from="2/samimiyet" to="1/tüm"/>
+<Word name="16/git" positionX="750" positionY="300"/>
+<Connection from="3/söyle" to="16/git"/>
+<Word name="siz" positionX="650" positionY="400"/>
+<Connection from="16/git" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="400"/>
+<Connection from="16/git" to="imperative" with="mode"/>
+<Word name="4/ki" positionX="850" positionY="400"/>
+<Connection from="16/git" to="4/ki"/>
+<Word name="9/ver" positionX="950" positionY="400"/>
+<Connection from="16/git" to="9/ver"/>
+<Word name="8/fazla" positionX="850" positionY="500"/>
+<Connection from="9/ver" to="8/fazla" with="degree"/>
+<Word name="6/kur" positionX="750" positionY="600"/>
+<Connection from="8/fazla" to="6/kur" with="mod"/>
+<Word name="5/üç" positionX="650" positionY="700"/>
+<Connection from="6/kur" to="5/üç"/>
+<Word name="7/daha" positionX="850" positionY="600"/>
+<Connection from="8/fazla" to="7/daha" with="manner"/>
+<Word name="15/otel" positionX="1050" positionY="400"/>
+<Connection from="16/git" to="15/otel"/>
+<Word name="and" positionX="950" positionY="500"/>
+<Connection from="15/otel" to="and"/>
+<Word name="13/güvenilir" positionX="850" positionY="600"/>
+<Connection from="and" to="13/güvenilir" with="mod"/>
+<Word name="11/konforlu" positionX="950" positionY="600"/>
+<Connection from="and" to="11/konforlu" with="mod"/>
+<Word name="10/daha" positionX="850" positionY="700"/>
+<Connection from="11/konforlu" to="10/daha" with="manner"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/konaklama" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/konaklama" to="ben" with="ARG0"/>
+<Word name="3/otel" positionX="750" positionY="200"/>
+<Connection from="4/konaklama" to="3/otel" with="location"/>
+<Word name="1/öyle" positionX="650" positionY="300"/>
+<Connection from="3/otel" to="1/öyle" with="mod"/>
+</Amr>

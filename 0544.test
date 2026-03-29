@@ -1,0 +1,17 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="5/hisset" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="5/hisset"/>
+<Word name="4/kal" positionX="550" positionY="300"/>
+<Connection from="5/hisset" to="4/kal" with="ARG1"/>
+<Word name="facility" positionX="450" positionY="400"/>
+<Connection from="4/kal" to="facility" with="location"/>
+<Word name="name" positionX="350" positionY="500"/>
+<Connection from="facility" to="name" with="name"/>
+<Word name="2/hilton" positionX="250" positionY="600"/>
+<Connection from="name" to="2/hilton" with="op1"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="-" to="siz" with="ARG0"/>
+</Amr>

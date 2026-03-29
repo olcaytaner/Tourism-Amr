@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/yap:cond" positionX="750" positionY="100"/>
+<Word name="2/tasarım" positionX="650" positionY="200"/>
+<Connection from="4/yap:cond" to="2/tasarım" with="ARG1"/>
+<Word name="1/oda" positionX="550" positionY="300"/>
+<Connection from="2/tasarım" to="1/oda" with="mod"/>
+<Word name="3/kim" positionX="750" positionY="200"/>
+<Connection from="4/yap:cond" to="3/kim" with="ARG0"/>
+</Amr>

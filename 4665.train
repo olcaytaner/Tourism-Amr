@@ -1,0 +1,16 @@
+<Amr>
+<Word name="5/ziyaret 6/et" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/ziyaret 6/et" to="o" with="ARG0"/>
+<Word name="3/görüş" positionX="750" positionY="200"/>
+<Connection from="5/ziyaret 6/et" to="3/görüş"/>
+<Word name="1/aile" positionX="650" positionY="300"/>
+<Connection from="3/görüş" to="1/aile" with="ARG1"/>
+<Connection from="1/aile" to="o" with="poss"/>
+<Word name="2/ile" positionX="650" positionY="400"/>
+<Connection from="1/aile" to="2/ile"/>
+<Word name="4/ofis" positionX="850" positionY="200"/>
+<Connection from="5/ziyaret 6/et" to="4/ofis" with="ARG1"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="4/ofis" to="biz" with="poss"/>
+</Amr>

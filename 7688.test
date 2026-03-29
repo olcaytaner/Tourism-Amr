@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/memnun 5/kal" positionX="750" positionY="100"/>
+<Word name="1/biz" positionX="650" positionY="200"/>
+<Connection from="4/memnun 5/kal" to="1/biz" with="ARG0"/>
+<Word name="2/ailecek" positionX="750" positionY="200"/>
+<Connection from="4/memnun 5/kal" to="2/ailecek" with="ARG0"/>
+<Word name="3/çok" positionX="850" positionY="200"/>
+<Connection from="4/memnun 5/kal" to="3/çok" with="degree"/>
+</Amr>

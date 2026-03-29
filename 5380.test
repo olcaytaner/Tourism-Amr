@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/gör" positionX="750" positionY="100"/>
+<Word name="2/kez" positionX="650" positionY="200"/>
+<Connection from="3/gör" to="2/kez" with="frequency"/>
+<Word name="1/bir" positionX="550" positionY="300"/>
+<Connection from="2/kez" to="1/bir" with="quant"/>
+<Word name="4/sadece" positionX="750" positionY="200"/>
+<Connection from="3/gör" to="4/sadece" with="manner"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="3/gör" to="ben" with="ARG0"/>
+</Amr>

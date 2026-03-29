@@ -1,0 +1,11 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="5/ol" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="5/ol" with="ARG1"/>
+<Word name="4/oda" positionX="550" positionY="300"/>
+<Connection from="5/ol" to="4/oda" with="ARG0"/>
+<Word name="2/iyi" positionX="450" positionY="400"/>
+<Connection from="4/oda" to="2/iyi" with="mod"/>
+<Word name="1/daha" positionX="350" positionY="500"/>
+<Connection from="2/iyi" to="1/daha" with="degree"/>
+</Amr>

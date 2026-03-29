@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/avantaj" positionX="750" positionY="100"/>
+<Word name="4/ol" positionX="650" positionY="200"/>
+<Connection from="5/avantaj" to="4/ol" with="domain"/>
+<Word name="1/otel" positionX="550" positionY="300"/>
+<Connection from="4/ol" to="1/otel" with="ARG0"/>
+<Word name="2/herkes" positionX="650" positionY="300"/>
+<Connection from="4/ol" to="2/herkes" with="ARG2"/>
+<Word name="3/yakın" positionX="750" positionY="300"/>
+<Connection from="4/ol" to="3/yakın" with="ARG1"/>
+</Amr>

@@ -1,0 +1,16 @@
+<Amr>
+<Word name="5/düşün" positionX="750" positionY="100"/>
+<Word name="4/haket" positionX="650" positionY="200"/>
+<Connection from="5/düşün" to="4/haket" with="ARG1"/>
+<Word name="1/otel" positionX="550" positionY="300"/>
+<Connection from="4/haket" to="1/otel" with="ARG0"/>
+<Word name="3/fiyat" positionX="650" positionY="300"/>
+<Connection from="4/haket" to="3/fiyat" with="ARG1"/>
+<Word name="2/iste" positionX="550" positionY="400"/>
+<Connection from="3/fiyat" to="2/iste" with="ARG1-of"/>
+<Connection from="2/iste" to="1/otel" with="ARG0"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="4/haket" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="5/düşün" to="ben" with="ARG0"/>
+</Amr>

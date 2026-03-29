@@ -1,0 +1,15 @@
+<Amr>
+<Word name="2/art" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="2/art" to="o" with="ARG0"/>
+<Word name="person" positionX="750" positionY="200"/>
+<Connection from="2/art" to="person" with="ARG1"/>
+<Word name="name" positionX="650" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/kaya" positionX="550" positionY="400"/>
+<Connection from="name" to="1/kaya" with="op1"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="3/sürekli" positionX="850" positionY="200"/>
+<Connection from="2/art" to="3/sürekli" with="frequency"/>
+</Amr>

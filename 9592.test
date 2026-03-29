@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/4" positionX="650" positionY="200"/>
+<Connection from="and" to="2/4" with="op1"/>
+<Word name="1/git" positionX="550" positionY="300"/>
+<Connection from="2/4" to="1/git"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="1/git" to="o" with="ARG0"/>
+<Word name="ordinal-entity" positionX="750" positionY="200"/>
+<Connection from="and" to="ordinal-entity" with="ord"/>
+<Word name="5" positionX="650" positionY="300"/>
+<Connection from="ordinal-entity" to="5" with="value"/>
+<Word name="3/dönüş" positionX="750" positionY="300"/>
+<Connection from="ordinal-entity" to="3/dönüş"/>
+</Amr>

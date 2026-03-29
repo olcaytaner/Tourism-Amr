@@ -1,0 +1,11 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/iyi" positionX="650" positionY="200"/>
+<Connection from="and" to="2/iyi" with="op1"/>
+<Word name="1/ne" positionX="550" positionY="300"/>
+<Connection from="2/iyi" to="1/ne" with="polarity"/>
+<Word name="4/kötü" positionX="750" positionY="200"/>
+<Connection from="and" to="4/kötü" with="op2"/>
+<Word name="3/ne" positionX="650" positionY="300"/>
+<Connection from="4/kötü" to="3/ne" with="polarity"/>
+</Amr>

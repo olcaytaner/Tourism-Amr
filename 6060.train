@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/karşılaş" positionX="750" positionY="100"/>
+<Word name="rate-entity" positionX="650" positionY="200"/>
+<Connection from="3/karşılaş" to="rate-entity" with="frequency"/>
+<Word name="1/bir" positionX="550" positionY="300"/>
+<Connection from="rate-entity" to="1/bir" with="quant"/>
+</Amr>

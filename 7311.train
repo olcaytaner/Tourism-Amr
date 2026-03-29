@@ -1,0 +1,19 @@
+<Amr>
+<Word name="8/dön" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="8/dön" to="o" with="ARG0"/>
+<Word name="4/alt" positionX="750" positionY="200"/>
+<Connection from="8/dön" to="4/alt" with="location"/>
+<Word name="3/ad" positionX="650" positionY="300"/>
+<Connection from="4/alt" to="3/ad" with="mod"/>
+<Word name="2/temizle" positionX="550" positionY="400"/>
+<Connection from="3/ad" to="2/temizle"/>
+<Word name="1/oda" positionX="450" positionY="500"/>
+<Connection from="2/temizle" to="1/oda" with="ARG0"/>
+<Word name="7/şey" positionX="850" positionY="200"/>
+<Connection from="8/dön" to="7/şey"/>
+<Word name="6/farklı" positionX="750" positionY="300"/>
+<Connection from="7/şey" to="6/farklı" with="mod"/>
+<Word name="5/daha" positionX="650" positionY="400"/>
+<Connection from="6/farklı" to="5/daha" with="manner"/>
+</Amr>

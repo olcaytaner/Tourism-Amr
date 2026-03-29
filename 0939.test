@@ -1,0 +1,45 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="11/düz 12/ayak" positionX="650" positionY="200"/>
+<Connection from="and" to="11/düz 12/ayak" with="op1"/>
+<Word name="8/baştan 9/son" positionX="550" positionY="300"/>
+<Connection from="11/düz 12/ayak" to="8/baştan 9/son" with="degree"/>
+<Word name="7/otel" positionX="650" positionY="300"/>
+<Connection from="11/düz 12/ayak" to="7/otel" with="domain"/>
+<Word name="6/bu" positionX="550" positionY="400"/>
+<Connection from="7/otel" to="6/bu" with="mod"/>
+<Word name="4/otel" positionX="750" positionY="300"/>
+<Connection from="11/düz 12/ayak" to="4/otel" with="concession"/>
+<Word name="2/bir 3/çok" positionX="650" positionY="400"/>
+<Connection from="4/otel" to="2/bir 3/çok" with="mod"/>
+<Word name="village" positionX="750" positionY="400"/>
+<Connection from="4/otel" to="village" with="location-of"/>
+<Word name="name" positionX="650" positionY="500"/>
+<Connection from="village" to="name" with="name"/>
+<Word name="1/bodrum" positionX="550" positionY="600"/>
+<Connection from="name" to="1/bodrum" with="op1"/>
+<Word name="1/bodrum" positionX="750" positionY="500"/>
+<Connection from="village" to="1/bodrum" with="wiki"/>
+<Word name="19/muhteşem" positionX="750" positionY="200"/>
+<Connection from="and" to="19/muhteşem" with="op2"/>
+<Word name="18/kesinlikle" positionX="650" positionY="300"/>
+<Connection from="19/muhteşem" to="18/kesinlikle" with="degree"/>
+<Word name="and" positionX="750" positionY="300"/>
+<Connection from="19/muhteşem" to="and" with="beneficiary"/>
+<Word name="16/aile" positionX="650" positionY="400"/>
+<Connection from="and" to="16/aile" with="op1"/>
+<Word name="15/bebekli" positionX="550" positionY="500"/>
+<Connection from="16/aile" to="15/bebekli" with="mod"/>
+<Word name="13/yaşlı" positionX="750" positionY="400"/>
+<Connection from="and" to="13/yaşlı" with="op2"/>
+<Word name="14/engel" positionX="850" positionY="400"/>
+<Connection from="and" to="14/engel" with="op3"/>
+<Connection from="19/muhteşem" to="7/otel" with="domain"/>
+<Connection from="7/otel" to="6/bu" with="mod"/>
+<Connection from="19/muhteşem" to="4/otel" with="concession"/>
+<Connection from="4/otel" to="2/bir 3/çok" with="mod"/>
+<Connection from="4/otel" to="village" with="location-of"/>
+<Connection from="village" to="name" with="name"/>
+<Connection from="name" to="1/bodrum" with="op1"/>
+<Connection from="village" to="1/bodrum" with="wiki"/>
+</Amr>

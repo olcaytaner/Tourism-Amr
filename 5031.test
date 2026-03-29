@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/memnun" positionX="750" positionY="100"/>
+<Word name="2/otel" positionX="650" positionY="200"/>
+<Connection from="1/memnun" to="2/otel" with="cause"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="1/memnun" to="ben" with="ARG0"/>
+</Amr>

@@ -1,0 +1,14 @@
+<Amr>
+<Word name="5/zorunda 6/kal" positionX="750" positionY="100"/>
+<Word name="siz" positionX="650" positionY="200"/>
+<Connection from="5/zorunda 6/kal" to="siz" with="ARG0"/>
+<Word name="4/uy" positionX="750" positionY="200"/>
+<Connection from="5/zorunda 6/kal" to="4/uy" with="ARG1"/>
+<Connection from="4/uy" to="siz" with="ARG0"/>
+<Word name="3/düzen" positionX="750" positionY="300"/>
+<Connection from="4/uy" to="3/düzen" with="ARG1"/>
+<Word name="2/bu" positionX="650" positionY="400"/>
+<Connection from="3/düzen" to="2/bu" with="mod"/>
+<Word name="1/mecburen" positionX="850" positionY="200"/>
+<Connection from="5/zorunda 6/kal" to="1/mecburen" with="manner"/>
+</Amr>

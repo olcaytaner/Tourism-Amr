@@ -1,0 +1,23 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="8/git" positionX="650" positionY="200"/>
+<Connection from="and" to="8/git" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="8/git" to="ben" with="ARG0"/>
+<Word name="3/sorun" positionX="650" positionY="300"/>
+<Connection from="8/git" to="3/sorun" with="ARG0"/>
+<Word name="4/her 5/zaman" positionX="750" positionY="300"/>
+<Connection from="8/git" to="4/her 5/zaman"/>
+<Word name="7/yer" positionX="850" positionY="300"/>
+<Connection from="8/git" to="7/yer" with="ARG1"/>
+<Word name="6/kadıköy" positionX="750" positionY="400"/>
+<Connection from="7/yer" to="6/kadıköy" with="mod"/>
+<Word name="person" positionX="750" positionY="200"/>
+<Connection from="and" to="person" with="op2"/>
+<Word name="name" positionX="650" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/YAZİNİZİLGİLENDİLER" positionX="550" positionY="400"/>
+<Connection from="name" to="1/YAZİNİZİLGİLENDİLER" with="op1"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+</Amr>

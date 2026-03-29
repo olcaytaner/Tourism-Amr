@@ -1,0 +1,21 @@
+<Amr>
+<Word name="10/yap" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="10/yap" to="biz" with="ARG0"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="10/yap" to="and" with="instrument"/>
+<Word name="2/bardak" positionX="650" positionY="300"/>
+<Connection from="and" to="2/bardak" with="op1"/>
+<Word name="1/cam" positionX="550" positionY="400"/>
+<Connection from="2/bardak" to="1/cam" with="mod"/>
+<Word name="6/servis" positionX="750" positionY="300"/>
+<Connection from="and" to="6/servis" with="op2"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="6/servis" to="o" with="poss"/>
+<Word name="4/kişi 5/özel" positionX="750" positionY="400"/>
+<Connection from="6/servis" to="4/kişi 5/özel" with="mod"/>
+<Word name="9/kahvaltı" positionX="850" positionY="200"/>
+<Connection from="10/yap" to="9/kahvaltı" with="ARG1"/>
+<Word name="7/güzel" positionX="750" positionY="300"/>
+<Connection from="9/kahvaltı" to="7/güzel" with="mod"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/tesis" positionX="750" positionY="100"/>
+<Word name="2/uzak" positionX="650" positionY="200"/>
+<Connection from="4/tesis" to="2/uzak" with="mod"/>
+<Word name="1/deniz" positionX="550" positionY="300"/>
+<Connection from="2/uzak" to="1/deniz"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/memnun 3/kal" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="2/memnun 3/kal" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="2/memnun 3/kal" to="ben" with="ARG0"/>
+<Word name="1/hiç" positionX="850" positionY="200"/>
+<Connection from="2/memnun 3/kal" to="1/hiç" with="degree"/>
+</Amr>

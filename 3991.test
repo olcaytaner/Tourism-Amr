@@ -1,0 +1,15 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="3/ol" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="3/ol" with="ARG1"/>
+<Word name="4/fiyat" positionX="550" positionY="300"/>
+<Connection from="3/ol" to="4/fiyat" with="ARG0"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="4/fiyat" to="o" with="poss"/>
+<Word name="have-degree" positionX="550" positionY="400"/>
+<Connection from="4/fiyat" to="have-degree" with="ARG1-of"/>
+<Word name="1/daha" positionX="450" positionY="500"/>
+<Connection from="have-degree" to="1/daha" with="ARG3"/>
+<Word name="2/uygun" positionX="550" positionY="500"/>
+<Connection from="have-degree" to="2/uygun" with="ARG2"/>
+</Amr>

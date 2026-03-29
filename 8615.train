@@ -1,0 +1,15 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="2/yap" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="2/yap" with="op1"/>
+<Word name="1/eş" positionX="550" positionY="300"/>
+<Connection from="2/yap" to="1/eş" with="ARG0"/>
+<Word name="5/iste" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="5/iste" with="op2"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="5/iste" to="ben" with="ARG0"/>
+<Word name="3/puanlama 4/yap" positionX="750" positionY="300"/>
+<Connection from="5/iste" to="3/puanlama 4/yap" with="ARG1"/>
+<Word name="-" positionX="850" positionY="300"/>
+<Connection from="5/iste" to="-" with="polarity"/>
+</Amr>

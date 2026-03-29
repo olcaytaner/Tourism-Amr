@@ -1,0 +1,9 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/kaybol" positionX="650" positionY="200"/>
+<Connection from="and" to="2/kaybol" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="2/kaybol" to="-" with="polarity"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="2/kaybol" to="siz" with="ARG0"/>
+</Amr>

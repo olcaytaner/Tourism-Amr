@@ -1,0 +1,7 @@
+<Amr>
+<Word name="5/iyi" positionX="750" positionY="100"/>
+<Word name="4/kalite" positionX="650" positionY="200"/>
+<Connection from="5/iyi" to="4/kalite" with="domain"/>
+<Word name="3/hizmet" positionX="550" positionY="300"/>
+<Connection from="4/kalite" to="3/hizmet" with="poss"/>
+</Amr>

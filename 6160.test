@@ -1,0 +1,7 @@
+<Amr>
+<Word name="yap 2/ab:ARG0 morphological" positionX="750" positionY="100"/>
+<Word name="3/yap" positionX="650" positionY="200"/>
+<Connection from="yap 2/ab" to="3/yap" with="ARG1"/>
+<Word name="1/rezervasyon" positionX="550" positionY="300"/>
+<Connection from="3/yap" to="1/rezervasyon" with="ARG1"/>
+</Amr>

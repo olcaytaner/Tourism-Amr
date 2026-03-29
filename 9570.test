@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/doldur" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/doldur" to="ben" with="ARG0"/>
+<Word name="2/link" positionX="750" positionY="200"/>
+<Connection from="4/doldur" to="2/link"/>
+<Word name="1/gönder" positionX="650" positionY="300"/>
+<Connection from="2/link" to="1/gönder"/>
+<Word name="siz" positionX="550" positionY="400"/>
+<Connection from="1/gönder" to="siz" with="poss"/>
+<Word name="3/anket" positionX="850" positionY="200"/>
+<Connection from="4/doldur" to="3/anket" with="ARG1"/>
+</Amr>

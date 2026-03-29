@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/yok" positionX="750" positionY="100"/>
+<Word name="1/kendi" positionX="650" positionY="200"/>
+<Connection from="5/yok" to="1/kendi"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/kendi" to="o" with="poss"/>
+<Word name="3/an" positionX="750" positionY="200"/>
+<Connection from="5/yok" to="3/an" with="mod"/>
+<Word name="2/şu" positionX="650" positionY="300"/>
+<Connection from="3/an" to="2/şu" with="mod"/>
+<Word name="4/burada" positionX="850" positionY="200"/>
+<Connection from="5/yok" to="4/burada" with="manner"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="have-degree" positionX="750" positionY="100"/>
+<Word name="4/ücret" positionX="650" positionY="200"/>
+<Connection from="have-degree" to="4/ücret" with="ARG1"/>
+<Word name="3/o" positionX="550" positionY="300"/>
+<Connection from="4/ücret" to="3/o" with="mod"/>
+<Word name="5/fazla" positionX="750" positionY="200"/>
+<Connection from="have-degree" to="5/fazla" with="ARG2"/>
+<Word name="2/kalite" positionX="850" positionY="200"/>
+<Connection from="have-degree" to="2/kalite" with="ARG4"/>
+<Word name="1/o" positionX="750" positionY="300"/>
+<Connection from="2/kalite" to="1/o" with="mod"/>
+</Amr>

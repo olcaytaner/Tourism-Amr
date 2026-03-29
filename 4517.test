@@ -1,0 +1,30 @@
+<Amr>
+<Word name="11/memnun 12/kal" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="11/memnun 12/kal" to="biz" with="ARG0"/>
+<Word name="2/dış" positionX="750" positionY="200"/>
+<Connection from="11/memnun 12/kal" to="2/dış" with="mod"/>
+<Word name="1/bu" positionX="650" positionY="300"/>
+<Connection from="2/dış" to="1/bu" with="mod"/>
+<Word name="and" positionX="850" positionY="200"/>
+<Connection from="11/memnun 12/kal" to="and"/>
+<Word name="5/deniz" positionX="750" positionY="300"/>
+<Connection from="and" to="5/deniz" with="ARG1"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="5/deniz" to="o" with="poss"/>
+<Connection from="5/deniz" to="and"/>
+<Word name="10/kalite" positionX="650" positionY="500"/>
+<Connection from="and" to="10/kalite" with="op1"/>
+<Word name="8/ayrıca" positionX="550" positionY="600"/>
+<Connection from="10/kalite" to="8/ayrıca"/>
+<Word name="9/yemek" positionX="650" positionY="600"/>
+<Connection from="10/kalite" to="9/yemek" with="mod"/>
+<Word name="7/kumsal" positionX="750" positionY="500"/>
+<Connection from="and" to="7/kumsal" with="op2"/>
+<Connection from="7/kumsal" to="o" with="poss"/>
+<Word name="4/personel" positionX="850" positionY="300"/>
+<Connection from="and" to="4/personel" with="ARG1"/>
+<Word name="3/otel" positionX="750" positionY="400"/>
+<Connection from="4/personel" to="3/otel" with="mod"/>
+<Connection from="4/personel" to="and"/>
+</Amr>

@@ -1,0 +1,42 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="12/ilet" positionX="650" positionY="200"/>
+<Connection from="and" to="12/ilet" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="12/ilet" to="o" with="ARG0"/>
+<Word name="7/de" positionX="650" positionY="300"/>
+<Connection from="12/ilet" to="7/de" with="prep-after"/>
+<Word name="4/yap" positionX="550" positionY="400"/>
+<Connection from="7/de" to="4/yap" with="prep-while"/>
+<Word name="1/turist" positionX="450" positionY="500"/>
+<Connection from="4/yap" to="1/turist" with="ARG0"/>
+<Word name="3/şey" positionX="550" positionY="500"/>
+<Connection from="4/yap" to="3/şey" with="ARG1"/>
+<Word name="2/her" positionX="450" positionY="600"/>
+<Connection from="3/şey" to="2/her" with="mod"/>
+<Word name="6/şey" positionX="650" positionY="400"/>
+<Connection from="7/de" to="6/şey" with="ARG1"/>
+<Word name="-" positionX="750" positionY="400"/>
+<Connection from="7/de" to="-" with="polarity"/>
+<Word name="8/gel" positionX="750" positionY="300"/>
+<Connection from="12/ilet" to="8/gel" with="prep-after"/>
+<Word name="9/ben" positionX="850" positionY="300"/>
+<Connection from="12/ilet" to="9/ben" with="ARG2"/>
+<Word name="11/durum" positionX="950" positionY="300"/>
+<Connection from="12/ilet" to="11/durum" with="ARG1"/>
+<Word name="19/konuş" positionX="750" positionY="200"/>
+<Connection from="and" to="19/konuş" with="op2"/>
+<Word name="13/ben" positionX="650" positionY="300"/>
+<Connection from="19/konuş" to="13/ben" with="ARG0"/>
+<Word name="16/rahatsız 17/ol" positionX="750" positionY="300"/>
+<Connection from="19/konuş" to="16/rahatsız 17/ol" with="cause"/>
+<Word name="ben" positionX="650" positionY="400"/>
+<Connection from="16/rahatsız 17/ol" to="ben" with="ARG0"/>
+<Word name="15/o" positionX="750" positionY="400"/>
+<Connection from="16/rahatsız 17/ol" to="15/o" with="ARG1"/>
+<Word name="22/hakaret 23/et" positionX="850" positionY="200"/>
+<Connection from="and" to="22/hakaret 23/et" with="op3"/>
+<Connection from="22/hakaret 23/et" to="o" with="ARG0"/>
+<Word name="21/ben" positionX="850" positionY="300"/>
+<Connection from="22/hakaret 23/et" to="21/ben" with="ARG1"/>
+</Amr>

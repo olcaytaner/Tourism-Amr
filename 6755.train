@@ -1,0 +1,26 @@
+<Amr>
+<Word name="8/seçim" positionX="750" positionY="100"/>
+<Word name="7/doğru" positionX="650" positionY="200"/>
+<Connection from="8/seçim" to="7/doğru" with="mod"/>
+<Word name="5/tercih 6/et" positionX="750" positionY="200"/>
+<Connection from="8/seçim" to="5/tercih 6/et" with="domain"/>
+<Word name="4/misafir" positionX="650" positionY="300"/>
+<Connection from="5/tercih 6/et" to="4/misafir" with="ARG1"/>
+<Word name="and" positionX="550" positionY="400"/>
+<Connection from="4/misafir" to="and" with="mod"/>
+<Word name="country" positionX="450" positionY="500"/>
+<Connection from="and" to="country" with="op1"/>
+<Word name="Türkiye" positionX="350" positionY="600"/>
+<Connection from="country" to="Türkiye" with="wiki"/>
+<Word name="name" positionX="450" positionY="600"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="Türkiye" positionX="350" positionY="700"/>
+<Connection from="name" to="Türkiye" with="op1"/>
+<Word name="country" positionX="550" positionY="500"/>
+<Connection from="and" to="country" with="op2"/>
+<Word name="İtalya" positionX="450" positionY="600"/>
+<Connection from="country" to="İtalya" with="wiki"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="İtalya" positionX="450" positionY="700"/>
+<Connection from="name" to="İtalya" with="op1"/>
+</Amr>

@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="8/pis" positionX="650" positionY="200"/>
+<Connection from="and" to="8/pis" with="op1"/>
+<Word name="6/derece" positionX="550" positionY="300"/>
+<Connection from="8/pis" to="6/derece" with="mod"/>
+<Word name="5/aşırı" positionX="450" positionY="400"/>
+<Connection from="6/derece" to="5/aşırı" with="manner"/>
+<Word name="7/de" positionX="550" positionY="400"/>
+<Connection from="6/derece" to="7/de"/>
+<Word name="3/cahil" positionX="750" positionY="200"/>
+<Connection from="and" to="3/cahil" with="op2"/>
+<Word name="2/hepsi" positionX="650" positionY="300"/>
+<Connection from="3/cahil" to="2/hepsi"/>
+<Word name="1/çalışan" positionX="550" positionY="400"/>
+<Connection from="2/hepsi" to="1/çalışan" with="mod"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/piş" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="4/piş" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="4/piş" to="o" with="ARG0"/>
+<Word name="2/yemek" positionX="850" positionY="200"/>
+<Connection from="4/piş" to="2/yemek" with="ARG1"/>
+<Word name="1/bazı" positionX="750" positionY="300"/>
+<Connection from="2/yemek" to="1/bazı"/>
+<Word name="3/iyi" positionX="950" positionY="200"/>
+<Connection from="4/piş" to="3/iyi" with="manner"/>
+</Amr>

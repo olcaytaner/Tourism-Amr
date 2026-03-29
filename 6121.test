@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/merkez" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/merkez" to="o" with="poss"/>
+<Word name="2/ol" positionX="750" positionY="200"/>
+<Connection from="5/merkez" to="2/ol"/>
+<Word name="1/konum" positionX="650" positionY="300"/>
+<Connection from="2/ol" to="1/konum" with="mod"/>
+<Word name="4/merkez" positionX="850" positionY="200"/>
+<Connection from="5/merkez" to="4/merkez"/>
+<Word name="3/şehir" positionX="750" positionY="300"/>
+<Connection from="4/merkez" to="3/şehir" with="mod"/>
+</Amr>

@@ -1,0 +1,33 @@
+<Amr>
+<Word name="11/insan" positionX="750" positionY="100"/>
+<Word name="9/hepsi" positionX="650" positionY="200"/>
+<Connection from="11/insan" to="9/hepsi"/>
+<Word name="7/görevli" positionX="550" positionY="300"/>
+<Connection from="9/hepsi" to="7/görevli" with="mod"/>
+<Word name="5/abla" positionX="450" positionY="400"/>
+<Connection from="7/görevli" to="5/abla" with="mod"/>
+<Word name="4/burcu" positionX="350" positionY="500"/>
+<Connection from="5/abla" to="4/burcu"/>
+<Word name="sen" positionX="250" positionY="600"/>
+<Connection from="4/burcu" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="350" positionY="600"/>
+<Connection from="4/burcu" to="imperative" with="mode"/>
+<Word name="3/barmen" positionX="450" positionY="600"/>
+<Connection from="4/burcu" to="3/barmen"/>
+<Word name="2/iskele" positionX="350" positionY="700"/>
+<Connection from="3/barmen" to="2/iskele" with="location"/>
+<Word name="person" positionX="250" positionY="800"/>
+<Connection from="2/iskele" to="person"/>
+<Word name="name" positionX="150" positionY="900"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/PAPATYA" positionX="50" positionY="1000"/>
+<Connection from="name" to="1/PAPATYA" with="op1"/>
+<Word name="-" positionX="250" positionY="900"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="6/resepsiyon" positionX="550" positionY="400"/>
+<Connection from="7/görevli" to="6/resepsiyon" with="location"/>
+<Word name="8/kadar" positionX="650" positionY="400"/>
+<Connection from="7/görevli" to="8/kadar"/>
+<Word name="10/muhteşem" positionX="750" positionY="200"/>
+<Connection from="11/insan" to="10/muhteşem" with="mod"/>
+</Amr>

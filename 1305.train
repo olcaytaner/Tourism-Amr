@@ -1,0 +1,17 @@
+<Amr>
+<Word name="8/lezzetli" positionX="750" positionY="100"/>
+<Word name="7/çok" positionX="650" positionY="200"/>
+<Connection from="8/lezzetli" to="7/çok" with="degree"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="8/lezzetli" to="and" with="domain"/>
+<Word name="3/yemek" positionX="650" positionY="300"/>
+<Connection from="and" to="3/yemek" with="op1"/>
+<Word name="2/et" positionX="550" positionY="400"/>
+<Connection from="3/yemek" to="2/et" with="consist-of"/>
+<Word name="1/kırmızı" positionX="450" positionY="500"/>
+<Connection from="2/et" to="1/kırmızı" with="mod"/>
+<Word name="6/tatlı" positionX="750" positionY="300"/>
+<Connection from="and" to="6/tatlı" with="op2"/>
+<Word name="5/şerbetli" positionX="650" positionY="400"/>
+<Connection from="6/tatlı" to="5/şerbetli" with="mod"/>
+</Amr>

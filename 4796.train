@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/var" positionX="750" positionY="100"/>
+<Word name="1/yoğunluk" positionX="650" positionY="200"/>
+<Connection from="2/var" to="1/yoğunluk" with="ARG1"/>
+</Amr>

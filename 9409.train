@@ -1,0 +1,31 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="11/hisset" positionX="650" positionY="200"/>
+<Connection from="yap" to="11/hisset"/>
+<Word name="2/tatil" positionX="550" positionY="300"/>
+<Connection from="11/hisset" to="2/tatil"/>
+<Word name="biz" positionX="450" positionY="400"/>
+<Connection from="2/tatil" to="biz" with="poss"/>
+<Word name="1/tüm" positionX="550" positionY="400"/>
+<Connection from="2/tatil" to="1/tüm"/>
+<Word name="3/boyunca" positionX="650" positionY="400"/>
+<Connection from="2/tatil" to="3/boyunca"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="11/hisset" to="and"/>
+<Word name="7/ilgi" positionX="550" positionY="400"/>
+<Connection from="and" to="7/ilgi" with="op1"/>
+<Word name="o" positionX="450" positionY="500"/>
+<Connection from="7/ilgi" to="o" with="poss"/>
+<Word name="8/ile" positionX="550" positionY="500"/>
+<Connection from="7/ilgi" to="8/ile"/>
+<Word name="5/yüz" positionX="650" positionY="400"/>
+<Connection from="and" to="5/yüz" with="op2"/>
+<Connection from="5/yüz" to="o" with="poss"/>
+<Word name="4/gül" positionX="650" positionY="500"/>
+<Connection from="5/yüz" to="4/gül"/>
+<Word name="9/kendi" positionX="750" positionY="300"/>
+<Connection from="11/hisset" to="9/kendi" with="ARG0"/>
+<Connection from="9/kendi" to="biz" with="poss"/>
+<Word name="10/iyi" positionX="850" positionY="300"/>
+<Connection from="11/hisset" to="10/iyi" with="ARG1"/>
+</Amr>

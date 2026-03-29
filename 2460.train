@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/görüş" positionX="750" positionY="100"/>
+<Word name="1/pek" positionX="650" positionY="200"/>
+<Connection from="2/görüş" to="1/pek" with="degree"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="2/görüş" to="biz" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="2/görüş" to="-" with="polarity"/>
+</Amr>

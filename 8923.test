@@ -1,0 +1,11 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="3/git" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="3/git"/>
+<Word name="1/fiyat" positionX="550" positionY="300"/>
+<Connection from="3/git" to="1/fiyat"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="1/fiyat" to="o" with="poss"/>
+<Word name="2/göre" positionX="550" positionY="400"/>
+<Connection from="1/fiyat" to="2/göre"/>
+</Amr>

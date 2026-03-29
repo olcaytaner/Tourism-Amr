@@ -1,0 +1,34 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="11/kal" positionX="650" positionY="200"/>
+<Connection from="and" to="11/kal" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="11/kal" to="-" with="polarity"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="11/kal" to="onlar" with="ARG0"/>
+<Connection from="11/kal" to="and"/>
+<Word name="8/sevgili" positionX="650" positionY="400"/>
+<Connection from="and" to="8/sevgili" with="op1"/>
+<Word name="6/ev" positionX="550" positionY="500"/>
+<Connection from="8/sevgili" to="6/ev" with="mod"/>
+<Word name="5/yeni" positionX="450" positionY="600"/>
+<Connection from="6/ev" to="5/yeni" with="mod"/>
+<Word name="7/çift" positionX="650" positionY="500"/>
+<Connection from="8/sevgili" to="7/çift" with="mod"/>
+<Word name="3/bekar" positionX="750" positionY="400"/>
+<Connection from="and" to="3/bekar" with="op2"/>
+<Word name="2/yüzden" positionX="650" positionY="500"/>
+<Connection from="3/bekar" to="2/yüzden" with="mod"/>
+<Word name="1/o" positionX="550" positionY="600"/>
+<Connection from="2/yüzden" to="1/o"/>
+<Word name="9/otel" positionX="850" positionY="300"/>
+<Connection from="11/kal" to="9/otel"/>
+<Word name="10/memnun" positionX="950" positionY="300"/>
+<Connection from="11/kal" to="10/memnun"/>
+<Word name="13/belirt" positionX="750" positionY="200"/>
+<Connection from="and" to="13/belirt" with="op2"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="13/belirt" to="ben" with="ARG0"/>
+<Word name="12/baştan" positionX="750" positionY="300"/>
+<Connection from="13/belirt" to="12/baştan" with="manner"/>
+</Amr>

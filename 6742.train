@@ -1,0 +1,21 @@
+<Amr>
+<Word name="9/yer" positionX="750" positionY="100"/>
+<Word name="8/güzel" positionX="650" positionY="200"/>
+<Connection from="9/yer" to="8/güzel" with="mod"/>
+<Word name="6/en" positionX="550" positionY="300"/>
+<Connection from="8/güzel" to="6/en" with="degree"/>
+<Word name="7/en" positionX="650" positionY="300"/>
+<Connection from="8/güzel" to="7/en" with="degree"/>
+<Word name="city" positionX="750" positionY="200"/>
+<Connection from="9/yer" to="city" with="location"/>
+<Word name="Antalya" positionX="650" positionY="300"/>
+<Connection from="city" to="Antalya" with="wiki"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="city" to="name" with="name"/>
+<Word name="5/antalya" positionX="650" positionY="400"/>
+<Connection from="name" to="5/antalya" with="op1"/>
+<Word name="2/konum" positionX="850" positionY="200"/>
+<Connection from="9/yer" to="2/konum" with="domain"/>
+<Word name="1/otel" positionX="750" positionY="300"/>
+<Connection from="2/konum" to="1/otel" with="poss"/>
+</Amr>

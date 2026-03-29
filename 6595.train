@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/bilgi 3/ver" positionX="750" positionY="100"/>
+<Word name="1/yanlış" positionX="650" positionY="200"/>
+<Connection from="2/bilgi 3/ver" to="1/yanlış" with="manner"/>
+</Amr>

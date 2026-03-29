@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/sevin" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/sevin" to="ben" with="ARG0"/>
+<Word name="3/ara" positionX="750" positionY="200"/>
+<Connection from="4/sevin" to="3/ara" with="cond"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="3/ara" to="-" with="polarity"/>
+<Word name="siz" positionX="750" positionY="300"/>
+<Connection from="3/ara" to="siz" with="ARG0"/>
+<Word name="2/daha" positionX="850" positionY="300"/>
+<Connection from="3/ara" to="2/daha" with="manner"/>
+</Amr>

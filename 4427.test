@@ -1,0 +1,34 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="13/ol" positionX="650" positionY="200"/>
+<Connection from="and" to="13/ol" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="13/ol" to="o" with="ARG0"/>
+<Word name="11/balık" positionX="650" positionY="300"/>
+<Connection from="13/ol" to="11/balık"/>
+<Word name="10/kedi" positionX="550" positionY="400"/>
+<Connection from="11/balık" to="10/kedi" with="mod"/>
+<Word name="12/harika" positionX="750" positionY="300"/>
+<Connection from="13/ol" to="12/harika"/>
+<Word name="8/yaşan" positionX="750" positionY="200"/>
+<Connection from="and" to="8/yaşan" with="op2"/>
+<Connection from="8/yaşan" to="and"/>
+<Word name="6/sokak" positionX="550" positionY="400"/>
+<Connection from="and" to="6/sokak" with="ARG0"/>
+<Word name="person" positionX="450" positionY="500"/>
+<Connection from="6/sokak" to="person"/>
+<Word name="name" positionX="350" positionY="600"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="5/seda" positionX="250" positionY="700"/>
+<Connection from="name" to="5/seda" with="op1"/>
+<Word name="-" positionX="450" positionY="600"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="3/kafe" positionX="650" positionY="400"/>
+<Connection from="and" to="3/kafe" with="ARG0"/>
+<Word name="1/bedava" positionX="550" positionY="500"/>
+<Connection from="3/kafe" to="1/bedava" with="mod"/>
+<Word name="2/türk" positionX="650" positionY="500"/>
+<Connection from="3/kafe" to="2/türk" with="mod"/>
+<Word name="7/mutlaka" positionX="750" positionY="300"/>
+<Connection from="8/yaşan" to="7/mutlaka" with="manner"/>
+</Amr>

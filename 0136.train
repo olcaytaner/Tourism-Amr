@@ -1,0 +1,5 @@
+<Amr>
+<Word name="1/tabi" positionX="750" positionY="100"/>
+<Word name="2/ki" positionX="650" positionY="200"/>
+<Connection from="1/tabi" to="2/ki"/>
+</Amr>

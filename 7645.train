@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/çok:degree" positionX="750" positionY="100"/>
+<Word name="2/kalite" positionX="650" positionY="200"/>
+<Connection from="3/çok:degree" to="2/kalite"/>
+<Word name="1/yemek" positionX="550" positionY="300"/>
+<Connection from="2/kalite" to="1/yemek" with="mod"/>
+</Amr>

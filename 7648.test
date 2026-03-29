@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/gir" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="3/gir" to="ben" with="ARG0"/>
+<Word name="2/kuyruk" positionX="750" positionY="200"/>
+<Connection from="3/gir" to="2/kuyruk" with="ARG1"/>
+<Word name="1/pide" positionX="650" positionY="300"/>
+<Connection from="2/kuyruk" to="1/pide" with="mod"/>
+</Amr>

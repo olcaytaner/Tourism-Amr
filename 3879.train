@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/kapat" positionX="750" positionY="100"/>
+<Word name="1/misafir" positionX="650" positionY="200"/>
+<Connection from="4/kapat" to="1/misafir" with="ARG0"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="1/misafir" to="biz" with="poss"/>
+<Word name="2/teşekkür 3/et" positionX="750" positionY="200"/>
+<Connection from="4/kapat" to="2/teşekkür 3/et"/>
+</Amr>

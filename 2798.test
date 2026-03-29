@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/ara" positionX="750" positionY="100"/>
+<Word name="4/anket" positionX="650" positionY="200"/>
+<Connection from="6/ara" to="4/anket" with="cause"/>
+<Word name="mode" positionX="750" positionY="200"/>
+<Connection from="6/ara" to="mode" with="imperative"/>
+<Word name="1/ben" positionX="850" positionY="200"/>
+<Connection from="6/ara" to="1/ben" with="ARG1"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="6/ara" to="-" with="polarity"/>
+<Word name="siz" positionX="1050" positionY="200"/>
+<Connection from="6/ara" to="siz" with="ARG0"/>
+</Amr>

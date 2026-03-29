@@ -1,0 +1,44 @@
+<Amr>
+<Word name="20/anla" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="20/anla" to="biz" with="ARG0"/>
+<Word name="12/karşıla" positionX="750" positionY="200"/>
+<Connection from="20/anla" to="12/karşıla"/>
+<Word name="3/gir 4/gir" positionX="650" positionY="300"/>
+<Connection from="12/karşıla" to="3/gir 4/gir"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="3/gir 4/gir" to="-" with="polarity"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="3/gir 4/gir" to="o" with="ARG0"/>
+<Word name="2/kapı" positionX="750" positionY="400"/>
+<Connection from="3/gir 4/gir" to="2/kapı" with="mod"/>
+<Word name="1/tesis" positionX="650" positionY="500"/>
+<Connection from="2/kapı" to="1/tesis" with="mod"/>
+<Word name="9/insan" positionX="750" positionY="300"/>
+<Connection from="12/karşıla" to="9/insan"/>
+<Word name="and" positionX="650" positionY="400"/>
+<Connection from="9/insan" to="and"/>
+<Word name="7/güler 8/yüz" positionX="550" positionY="500"/>
+<Connection from="and" to="7/güler 8/yüz" with="mod"/>
+<Word name="5/kaliteli" positionX="650" positionY="500"/>
+<Connection from="and" to="5/kaliteli" with="mod"/>
+<Word name="10/al" positionX="750" positionY="400"/>
+<Connection from="9/insan" to="10/al"/>
+<Word name="sen" positionX="650" positionY="500"/>
+<Connection from="10/al" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="500"/>
+<Connection from="10/al" to="imperative" with="mode"/>
+<Word name="11/da" positionX="850" positionY="400"/>
+<Connection from="9/insan" to="11/da"/>
+<Word name="16/yap" positionX="850" positionY="200"/>
+<Connection from="20/anla" to="16/yap" with="ARG1"/>
+<Connection from="16/yap" to="biz" with="ARG0"/>
+<Word name="15/seçim" positionX="850" positionY="300"/>
+<Connection from="16/yap" to="15/seçim"/>
+<Word name="13/iyi" positionX="750" positionY="400"/>
+<Connection from="15/seçim" to="13/iyi" with="mod"/>
+<Word name="19/daha" positionX="950" positionY="200"/>
+<Connection from="20/anla" to="19/daha" with="manner"/>
+<Word name="18/defa" positionX="850" positionY="300"/>
+<Connection from="19/daha" to="18/defa" with="mod"/>
+</Amr>

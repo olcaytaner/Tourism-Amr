@@ -1,0 +1,29 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/temizle" positionX="650" positionY="200"/>
+<Connection from="and" to="6/temizle" with="op1"/>
+<Word name="1/oda" positionX="550" positionY="300"/>
+<Connection from="6/temizle" to="1/oda" with="ARG1"/>
+<Word name="3/gün" positionX="650" positionY="300"/>
+<Connection from="6/temizle" to="3/gün" with="time"/>
+<Word name="2/her" positionX="550" positionY="400"/>
+<Connection from="3/gün" to="2/her" with="mod"/>
+<Word name="4/düzenli" positionX="750" positionY="300"/>
+<Connection from="6/temizle" to="4/düzenli" with="manner"/>
+<Word name="10/rahat" positionX="750" positionY="200"/>
+<Connection from="and" to="10/rahat" with="op2"/>
+<Word name="8/oda" positionX="650" positionY="300"/>
+<Connection from="10/rahat" to="8/oda" with="domain"/>
+<Word name="9/çok" positionX="750" positionY="300"/>
+<Connection from="10/rahat" to="9/çok" with="degree"/>
+<Word name="14/memnun 15/kal" positionX="850" positionY="200"/>
+<Connection from="and" to="14/memnun 15/kal" with="op3"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="14/memnun 15/kal" to="biz" with="ARG0"/>
+<Word name="12/yaklaşım" positionX="850" positionY="300"/>
+<Connection from="14/memnun 15/kal" to="12/yaklaşım"/>
+<Word name="11/personel" positionX="750" positionY="400"/>
+<Connection from="12/yaklaşım" to="11/personel" with="poss"/>
+<Word name="13/çok" positionX="950" positionY="300"/>
+<Connection from="14/memnun 15/kal" to="13/çok" with="degree"/>
+</Amr>

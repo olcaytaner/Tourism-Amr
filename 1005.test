@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/gel" positionX="750" positionY="100"/>
+<Word name="3/mesaj" positionX="650" positionY="200"/>
+<Connection from="4/gel" to="3/mesaj" with="ARG0"/>
+<Word name="2/çok" positionX="550" positionY="300"/>
+<Connection from="3/mesaj" to="2/çok" with="degree"/>
+<Word name="1/telefon" positionX="750" positionY="200"/>
+<Connection from="4/gel" to="1/telefon" with="ARG1"/>
+</Amr>

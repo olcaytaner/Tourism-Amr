@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/belirt" positionX="750" positionY="100"/>
+<Word name="1/misafir" positionX="650" positionY="200"/>
+<Connection from="4/belirt" to="1/misafir" with="ARG0"/>
+<Word name="3/uğra" positionX="750" positionY="200"/>
+<Connection from="4/belirt" to="3/uğra" with="ARG1"/>
+<Word name="2/ofis" positionX="650" positionY="300"/>
+<Connection from="3/uğra" to="2/ofis" with="destination"/>
+</Amr>

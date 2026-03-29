@@ -1,0 +1,9 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="4/al" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="4/al" with="concession"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="4/al" to="-" with="polarity"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="4/al" to="biz" with="ARG0"/>
+</Amr>

@@ -1,0 +1,16 @@
+<Amr>
+<Word name="7/iste" positionX="750" positionY="100"/>
+<Word name="6/katıl" positionX="650" positionY="200"/>
+<Connection from="7/iste" to="6/katıl" with="ARG1"/>
+<Word name="2/çalış" positionX="550" positionY="300"/>
+<Connection from="6/katıl" to="2/çalış" with="ARG1"/>
+<Word name="1/anket" positionX="450" positionY="400"/>
+<Connection from="2/çalış" to="1/anket" with="mod"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="6/katıl" to="ben" with="ARG0"/>
+<Word name="4/sonra" positionX="750" positionY="200"/>
+<Connection from="7/iste" to="4/sonra" with="time"/>
+<Connection from="7/iste" to="ben" with="ARG0"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="7/iste" to="-" with="polarity"/>
+</Amr>

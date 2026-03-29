@@ -1,0 +1,31 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/asık 5/surat" positionX="650" positionY="200"/>
+<Connection from="and" to="4/asık 5/surat" with="op1"/>
+<Word name="1/personel" positionX="550" positionY="300"/>
+<Connection from="4/asık 5/surat" to="1/personel" with="domain"/>
+<Word name="3/tamamen" positionX="650" positionY="300"/>
+<Connection from="4/asık 5/surat" to="3/tamamen" with="degree"/>
+<Word name="6/yavaş" positionX="750" positionY="200"/>
+<Connection from="and" to="6/yavaş" with="op2"/>
+<Word name="10/var" positionX="650" positionY="300"/>
+<Connection from="6/yavaş" to="10/var" with="cause"/>
+<Word name="9/insan" positionX="550" positionY="400"/>
+<Connection from="10/var" to="9/insan" with="ARG1"/>
+<Word name="8/çok" positionX="450" positionY="500"/>
+<Connection from="9/insan" to="8/çok" with="degree"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="6/yavaş" to="o" with="domain"/>
+<Word name="and" positionX="850" positionY="200"/>
+<Connection from="and" to="and" with="op3"/>
+<Word name="13/hak" positionX="750" positionY="300"/>
+<Connection from="and" to="13/hak" with="op1"/>
+<Word name="11/o" positionX="650" positionY="400"/>
+<Connection from="13/hak" to="11/o" with="domain"/>
+<Word name="mümkün" positionX="850" positionY="300"/>
+<Connection from="and" to="mümkün" with="op2"/>
+<Word name="14/yetiş" positionX="750" positionY="400"/>
+<Connection from="mümkün" to="14/yetiş" with="ARG1"/>
+<Word name="11/o" positionX="650" positionY="500"/>
+<Connection from="14/yetiş" to="11/o" with="ARG0"/>
+</Amr>

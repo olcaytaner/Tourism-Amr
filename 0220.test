@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/var" positionX="750" positionY="100"/>
+<Word name="4/yiyecek" positionX="650" positionY="200"/>
+<Connection from="5/var" to="4/yiyecek" with="ARG1"/>
+<Word name="3/yakış" positionX="550" positionY="300"/>
+<Connection from="4/yiyecek" to="3/yakış" with="ARG0-of"/>
+<Word name="2/yıldız" positionX="450" positionY="400"/>
+<Connection from="3/yakış" to="2/yıldız" with="ARG1"/>
+<Word name="score-quantity" positionX="350" positionY="500"/>
+<Connection from="2/yıldız" to="score-quantity" with="mod"/>
+<Word name="1/5" positionX="250" positionY="600"/>
+<Connection from="score-quantity" to="1/5" with="quant"/>
+</Amr>

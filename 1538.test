@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/ilgili" positionX="750" positionY="100"/>
+<Word name="1/personel" positionX="650" positionY="200"/>
+<Connection from="2/ilgili" to="1/personel"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/personel" to="o" with="poss"/>
+</Amr>

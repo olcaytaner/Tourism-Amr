@@ -1,0 +1,9 @@
+<Amr>
+<Word name="var" positionX="750" positionY="100"/>
+<Word name="2/fiyat" positionX="650" positionY="200"/>
+<Connection from="var" to="2/fiyat" with="ARG1"/>
+<Word name="1/uygun" positionX="550" positionY="300"/>
+<Connection from="2/fiyat" to="1/uygun" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="var" to="o" with="ARG0"/>
+</Amr>

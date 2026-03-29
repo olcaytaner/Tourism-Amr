@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/yakış" positionX="750" positionY="100"/>
+<Word name="2/hizmet" positionX="650" positionY="200"/>
+<Connection from="5/yakış" to="2/hizmet" with="ARG1"/>
+<Word name="3/biraz" positionX="750" positionY="200"/>
+<Connection from="5/yakış" to="3/biraz" with="degree"/>
+<Word name="4/hilton" positionX="850" positionY="200"/>
+<Connection from="5/yakış" to="4/hilton" with="ARG2"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="5/yakış" to="-" with="polarity"/>
+</Amr>

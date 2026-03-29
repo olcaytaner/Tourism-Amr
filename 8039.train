@@ -1,0 +1,32 @@
+<Amr>
+<Word name="11/yakış" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="11/yakış" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="11/yakış" to="o" with="ARG0"/>
+<Word name="5/uygulama" positionX="850" positionY="200"/>
+<Connection from="11/yakış" to="5/uygulama"/>
+<Word name="3/ol" positionX="750" positionY="300"/>
+<Connection from="5/uygulama" to="3/ol"/>
+<Word name="2/genel" positionX="650" positionY="400"/>
+<Connection from="3/ol" to="2/genel" with="mod"/>
+<Word name="person" positionX="550" positionY="500"/>
+<Connection from="2/genel" to="person"/>
+<Word name="name" positionX="450" positionY="600"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/mersin" positionX="350" positionY="700"/>
+<Connection from="name" to="1/mersin" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="4/bu" positionX="850" positionY="300"/>
+<Connection from="5/uygulama" to="4/bu"/>
+<Word name="6/ben" positionX="950" positionY="200"/>
+<Connection from="11/yakış" to="6/ben"/>
+<Word name="9/işletme" positionX="1050" positionY="200"/>
+<Connection from="11/yakış" to="9/işletme"/>
+<Word name="8/tarz" positionX="950" positionY="300"/>
+<Connection from="9/işletme" to="8/tarz" with="mod"/>
+<Word name="7/bu" positionX="850" positionY="400"/>
+<Connection from="8/tarz" to="7/bu"/>
+<Word name="10/artık" positionX="1150" positionY="200"/>
+<Connection from="11/yakış" to="10/artık" with="manner"/>
+</Amr>

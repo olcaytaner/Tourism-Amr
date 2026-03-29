@@ -1,0 +1,27 @@
+<Amr>
+<Word name="14/tercih 15/et" positionX="750" positionY="100"/>
+<Word name="13/çalışan" positionX="650" positionY="200"/>
+<Connection from="14/tercih 15/et" to="13/çalışan" with="ARG1"/>
+<Word name="12/yaş" positionX="550" positionY="300"/>
+<Connection from="13/çalışan" to="12/yaş" with="mod"/>
+<Word name="11/uygun" positionX="450" positionY="400"/>
+<Connection from="12/yaş" to="11/uygun" with="mod"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="13/çalışan" to="and" with="mod"/>
+<Word name="6/bilgili" positionX="550" positionY="400"/>
+<Connection from="and" to="6/bilgili" with="op1"/>
+<Word name="9/kontrol 10/et" positionX="650" positionY="400"/>
+<Connection from="and" to="9/kontrol 10/et" with="op2"/>
+<Word name="8/davranış" positionX="550" positionY="500"/>
+<Connection from="9/kontrol 10/et" to="8/davranış" with="ARG1"/>
+<Word name="4/animatör" positionX="750" positionY="300"/>
+<Connection from="13/çalışan" to="4/animatör" with="example"/>
+<Word name="country" positionX="650" positionY="400"/>
+<Connection from="4/animatör" to="country" with="mod"/>
+<Word name="İtalya" positionX="550" positionY="500"/>
+<Connection from="country" to="İtalya" with="wiki"/>
+<Word name="name" positionX="650" positionY="500"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="İtalya" positionX="550" positionY="600"/>
+<Connection from="name" to="İtalya" with="op1"/>
+</Amr>

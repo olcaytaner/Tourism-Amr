@@ -1,0 +1,7 @@
+<Amr>
+<Word name="score-quantity 1/animasyon" positionX="750" positionY="100"/>
+<Word name="2/beş" positionX="650" positionY="200"/>
+<Connection from="score-quantity 1/animasyon" to="2/beş"/>
+<Word name="3/puan" positionX="750" positionY="200"/>
+<Connection from="score-quantity 1/animasyon" to="3/puan"/>
+</Amr>

@@ -1,0 +1,12 @@
+<Amr>
+<Word name="3/iste" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="3/iste" to="ben" with="ARG0"/>
+<Word name="2/düzen" positionX="750" positionY="200"/>
+<Connection from="3/iste" to="2/düzen" with="ARG1"/>
+<Word name="1/şahıs" positionX="650" positionY="300"/>
+<Connection from="2/düzen" to="1/şahıs" with="mod"/>
+<Word name="4/fatura" positionX="750" positionY="300"/>
+<Connection from="2/düzen" to="4/fatura"/>
+<Connection from="4/fatura" to="ben" with="poss"/>
+</Amr>

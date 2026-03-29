@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/ulaş" positionX="750" positionY="100"/>
+<Word name="2/kimse" positionX="650" positionY="200"/>
+<Connection from="3/ulaş" to="2/kimse" with="ARG0"/>
+<Word name="1/biz" positionX="750" positionY="200"/>
+<Connection from="3/ulaş" to="1/biz" with="ARG1"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="3/ulaş" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/uzak" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/uzak" to="o" with="domain"/>
+<Word name="1/merkez" positionX="750" positionY="200"/>
+<Connection from="3/uzak" to="1/merkez" with="location"/>
+<Word name="2/biraz" positionX="850" positionY="200"/>
+<Connection from="3/uzak" to="2/biraz" with="degree"/>
+</Amr>

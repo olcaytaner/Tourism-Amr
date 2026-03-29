@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/bilgi 4/ver" positionX="750" positionY="100"/>
+<Word name="2/telefon" positionX="650" positionY="200"/>
+<Connection from="3/bilgi 4/ver" to="2/telefon" with="medium"/>
+<Word name="1/misafir" positionX="750" positionY="200"/>
+<Connection from="3/bilgi 4/ver" to="1/misafir" with="ARG1"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="1/misafir" to="biz" with="poss"/>
+</Amr>

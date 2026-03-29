@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/belli" positionX="750" positionY="100"/>
+<Word name="1/tarih" positionX="650" positionY="200"/>
+<Connection from="2/belli" to="1/tarih" with="domain"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="1/tarih" to="onlar" with="poss"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="2/belli" to="-" with="polarity"/>
+</Amr>

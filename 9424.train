@@ -1,0 +1,20 @@
+<Amr>
+<Word name="8/avantajlı" positionX="750" positionY="100"/>
+<Word name="2/ol" positionX="650" positionY="200"/>
+<Connection from="8/avantajlı" to="2/ol"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="2/ol" to="o" with="ARG0"/>
+<Connection from="2/ol" to="o" with="poss"/>
+<Word name="1/aqua" positionX="750" positionY="300"/>
+<Connection from="2/ol" to="1/aqua"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="8/avantajlı" to="and"/>
+<Word name="5/yetişkin" positionX="650" positionY="300"/>
+<Connection from="and" to="5/yetişkin" with="op1"/>
+<Word name="6/için" positionX="550" positionY="400"/>
+<Connection from="5/yetişkin" to="6/için"/>
+<Word name="3/çocuk" positionX="750" positionY="300"/>
+<Connection from="and" to="3/çocuk" with="op2"/>
+<Word name="7/oldukça" positionX="850" positionY="200"/>
+<Connection from="8/avantajlı" to="7/oldukça" with="manner"/>
+</Amr>

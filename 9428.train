@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/otel" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/otel" to="o" with="domain"/>
+<Word name="1/kesinlikle" positionX="750" positionY="200"/>
+<Connection from="5/otel" to="1/kesinlikle" with="degree"/>
+<Word name="3/dost" positionX="850" positionY="200"/>
+<Connection from="5/otel" to="3/dost" with="mod"/>
+<Word name="2/bebek" positionX="750" positionY="300"/>
+<Connection from="3/dost" to="2/bebek" with="mod"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="5/otel" to="-" with="polarity"/>
+</Amr>

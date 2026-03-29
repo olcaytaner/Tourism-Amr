@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/dengeli" positionX="750" positionY="100"/>
+<Word name="1/tam" positionX="650" positionY="200"/>
+<Connection from="2/dengeli" to="1/tam" with="degree"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="2/dengeli" to="o" with="domain"/>
+</Amr>

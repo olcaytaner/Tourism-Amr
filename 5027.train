@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/tatmin 5/ol" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/tatmin 5/ol" to="ben" with="ARG0"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="4/tatmin 5/ol" to="and" with="ARG1"/>
+<Word name="1/fiyat" positionX="650" positionY="300"/>
+<Connection from="and" to="1/fiyat" with="op1"/>
+<Word name="2/performans" positionX="750" positionY="300"/>
+<Connection from="and" to="2/performans" with="op1"/>
+</Amr>

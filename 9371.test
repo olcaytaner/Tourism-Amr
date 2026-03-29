@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/yap" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="4/yap" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="4/yap" to="o" with="ARG0"/>
+<Word name="1/henüz" positionX="850" positionY="200"/>
+<Connection from="4/yap" to="1/henüz" with="manner"/>
+<Word name="3/program" positionX="950" positionY="200"/>
+<Connection from="4/yap" to="3/program" with="ARG1"/>
+<Word name="2/tatil" positionX="850" positionY="300"/>
+<Connection from="3/program" to="2/tatil" with="mod"/>
+</Amr>

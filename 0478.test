@@ -1,0 +1,15 @@
+<Amr>
+<Word name="7/al o:ARG1" positionX="750" positionY="100"/>
+<Word name="6/hizmet 4/iyi" positionX="650" positionY="200"/>
+<Connection from="7/al o" to="6/hizmet 4/iyi"/>
+<Word name="have-degree" 3/gayet:mod" positionX="550" positionY="300"/>
+<Connection from="6/hizmet 4/iyi" to="have-degree:ARG1-of 3/gayet:mod"/>
+<Word name="1/fiyat" 1/fiyat:ARG4" positionX="450" positionY="400"/>
+<Connection from="have-degree:ARG1-of 3/gayet" to="1/fiyat:ARG4 1/fiyat:ARG4"/>
+<Word name="4/düşük" o:poss" positionX="550" positionY="400"/>
+<Connection from="have-degree:ARG1-of 3/gayet" to="4/düşük:ARG2 o:poss"/>
+<Word name="3/çok" positionX="650" positionY="400"/>
+<Connection from="have-degree:ARG1-of 3/gayet" to="3/çok" with="ARG3"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="7/al o" to="ben" with="ARG0"/>
+</Amr>

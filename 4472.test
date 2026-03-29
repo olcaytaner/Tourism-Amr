@@ -1,0 +1,34 @@
+<Amr>
+<Word name="14/ver" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="14/ver" to="ben" with="ARG0"/>
+<Word name="13/garanti" positionX="750" positionY="200"/>
+<Connection from="14/ver" to="13/garanti" with="ARG1"/>
+<Word name="12/anla" positionX="650" positionY="300"/>
+<Connection from="13/garanti" to="12/anla" with="mod"/>
+<Word name="10/geç" positionX="550" positionY="400"/>
+<Connection from="12/anla" to="10/geç"/>
+<Word name="o" positionX="450" positionY="500"/>
+<Connection from="10/geç" to="o" with="ARG0"/>
+<Word name="8/zaman" positionX="550" positionY="500"/>
+<Connection from="10/geç" to="8/zaman" with="mod"/>
+<Word name="7/ara" positionX="450" positionY="600"/>
+<Connection from="8/zaman" to="7/ara" with="mod"/>
+<Word name="6/gün" positionX="350" positionY="700"/>
+<Connection from="7/ara" to="6/gün" with="mod"/>
+<Word name="3/gün" positionX="250" positionY="800"/>
+<Connection from="6/gün" to="3/gün" with="mod"/>
+<Word name="2/başla" positionX="150" positionY="900"/>
+<Connection from="3/gün" to="2/başla"/>
+<Word name="1/tatil" positionX="50" positionY="1000"/>
+<Connection from="2/başla" to="1/tatil" with="mod"/>
+<Word name="4/ile" positionX="250" positionY="900"/>
+<Connection from="3/gün" to="4/ile"/>
+<Word name="5/bit" positionX="350" positionY="800"/>
+<Connection from="6/gün" to="5/bit"/>
+<Connection from="5/bit" to="o" with="poss"/>
+<Word name="9/nasıl" positionX="650" positionY="500"/>
+<Connection from="10/geç" to="9/nasıl" with="manner"/>
+<Word name="11/kesinlikle" positionX="650" positionY="400"/>
+<Connection from="12/anla" to="11/kesinlikle" with="manner"/>
+</Amr>

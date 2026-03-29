@@ -1,0 +1,11 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="3/bilgilen" positionX="650" positionY="200"/>
+<Connection from="yap" to="3/bilgilen"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="3/bilgilen" to="o" with="ARG0"/>
+<Word name="1/sms" positionX="650" positionY="300"/>
+<Connection from="3/bilgilen" to="1/sms" with="mod"/>
+<Word name="2/ile" positionX="550" positionY="400"/>
+<Connection from="1/sms" to="2/ile"/>
+</Amr>

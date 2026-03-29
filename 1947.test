@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/performans" positionX="750" positionY="100"/>
+<Word name="1/fiyat" positionX="650" positionY="200"/>
+<Connection from="2/performans" to="1/fiyat" with="mod"/>
+<Word name="3/açı" positionX="750" positionY="200"/>
+<Connection from="2/performans" to="3/açı"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/açı" to="o" with="poss"/>
+</Amr>

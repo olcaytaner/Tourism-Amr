@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/puan 8/ver" positionX="750" positionY="100"/>
+<Word name="4/ol" positionX="650" positionY="200"/>
+<Connection from="7/puan 8/ver" to="4/ol" with="cause"/>
+<Word name="3/puan" positionX="550" positionY="300"/>
+<Connection from="4/ol" to="3/puan" with="ARG1"/>
+<Word name="1/ortalama" positionX="450" positionY="400"/>
+<Connection from="3/puan" to="1/ortalama" with="mod"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/ol" to="o" with="ARG0"/>
+<Word name="score-quantity" positionX="750" positionY="200"/>
+<Connection from="7/puan 8/ver" to="score-quantity" with="ARG1"/>
+<Word name="6/3" positionX="650" positionY="300"/>
+<Connection from="score-quantity" to="6/3" with="quant"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="7/puan 8/ver" to="ben" with="ARG0"/>
+</Amr>

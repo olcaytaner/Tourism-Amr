@@ -1,0 +1,13 @@
+<Amr>
+<Word name="3/memnun" positionX="750" positionY="100"/>
+<Word name="company" positionX="650" positionY="200"/>
+<Connection from="3/memnun" to="company" with="ARG1"/>
+<Word name="name" positionX="550" positionY="300"/>
+<Connection from="company" to="name" with="name"/>
+<Word name="1/ets" positionX="450" positionY="400"/>
+<Connection from="name" to="1/ets" with="op1"/>
+<Word name="2/tur" positionX="550" positionY="400"/>
+<Connection from="name" to="2/tur" with="op2"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="3/memnun" to="biz" with="ARG0"/>
+</Amr>

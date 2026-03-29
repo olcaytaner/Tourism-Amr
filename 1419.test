@@ -1,0 +1,13 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/bilgi 3/ver" positionX="650" positionY="200"/>
+<Connection from="and" to="2/bilgi 3/ver" with="op1"/>
+<Word name="1/misafir" positionX="550" positionY="300"/>
+<Connection from="2/bilgi 3/ver" to="1/misafir" with="ARG1"/>
+<Word name="5/gel" positionX="750" positionY="200"/>
+<Connection from="and" to="5/gel" with="op2"/>
+<Word name="4/acenta" positionX="650" positionY="300"/>
+<Connection from="5/gel" to="4/acenta" with="location"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="5/gel" to="o" with="ARG0"/>
+</Amr>

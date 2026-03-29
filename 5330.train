@@ -1,0 +1,53 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="11/otel" positionX="650" positionY="200"/>
+<Connection from="and" to="11/otel" with="op1"/>
+<Word name="7/ol" positionX="550" positionY="300"/>
+<Connection from="11/otel" to="7/ol"/>
+<Word name="6/biri" positionX="450" positionY="400"/>
+<Connection from="7/ol" to="6/biri"/>
+<Word name="o" positionX="350" positionY="500"/>
+<Connection from="6/biri" to="o" with="poss"/>
+<Word name="5/yap" positionX="450" positionY="500"/>
+<Connection from="6/biri" to="5/yap"/>
+<Word name="2/sene" positionX="350" positionY="600"/>
+<Connection from="5/yap" to="2/sene" with="mod"/>
+<Word name="1/her" positionX="250" positionY="700"/>
+<Connection from="2/sene" to="1/her"/>
+<Word name="4/tatil" positionX="450" positionY="600"/>
+<Connection from="5/yap" to="4/tatil"/>
+<Word name="3/otel" positionX="350" positionY="700"/>
+<Connection from="4/tatil" to="3/otel" with="mod"/>
+<Word name="9/güzel" positionX="650" positionY="300"/>
+<Connection from="11/otel" to="9/güzel" with="mod"/>
+<Word name="8/gayet" positionX="550" positionY="400"/>
+<Connection from="9/güzel" to="8/gayet" with="degree"/>
+<Word name="15/takıl" positionX="750" positionY="200"/>
+<Connection from="and" to="15/takıl" with="op2"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="15/takıl" to="-" with="polarity"/>
+<Word name="siz" positionX="750" positionY="300"/>
+<Connection from="15/takıl" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="850" positionY="300"/>
+<Connection from="15/takıl" to="imperative" with="mode"/>
+<Word name="12/sakın" positionX="950" positionY="300"/>
+<Connection from="15/takıl" to="12/sakın"/>
+<Word name="14/yorum" positionX="1050" positionY="300"/>
+<Connection from="15/takıl" to="14/yorum"/>
+<Word name="13/kötü" positionX="950" positionY="400"/>
+<Connection from="14/yorum" to="13/kötü" with="mod"/>
+<Word name="23/kapa" positionX="850" positionY="200"/>
+<Connection from="and" to="23/kapa" with="op3"/>
+<Word name="20/güzellik" positionX="750" positionY="300"/>
+<Connection from="23/kapa" to="20/güzellik" with="ARG0"/>
+<Word name="19/deniz" positionX="650" positionY="400"/>
+<Connection from="20/güzellik" to="19/deniz" with="mod"/>
+<Word name="22/eksik" positionX="850" positionY="300"/>
+<Connection from="23/kapa" to="22/eksik" with="ARG1"/>
+<Word name="21/o" positionX="750" positionY="400"/>
+<Connection from="22/eksik" to="21/o"/>
+<Word name="17/ufak" positionX="950" positionY="200"/>
+<Connection from="and" to="17/ufak" with="op4"/>
+<Word name="16/havuz" positionX="850" positionY="300"/>
+<Connection from="17/ufak" to="16/havuz"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/sağla" positionX="750" positionY="100"/>
+<Word name="2/düşün" positionX="650" positionY="200"/>
+<Connection from="6/sağla" to="2/düşün" with="time"/>
+<Word name="1/tatil" positionX="550" positionY="300"/>
+<Connection from="2/düşün" to="1/tatil" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/düşün" to="o" with="ARG0"/>
+<Word name="4/geri 5/dönüş" positionX="750" positionY="200"/>
+<Connection from="6/sağla" to="4/geri 5/dönüş" with="ARG1"/>
+<Word name="3/biz" positionX="850" positionY="200"/>
+<Connection from="6/sağla" to="3/biz" with="ARG2"/>
+</Amr>

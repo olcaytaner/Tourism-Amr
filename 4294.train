@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/eski" positionX="750" positionY="100"/>
+<Word name="1/mobilya" positionX="650" positionY="200"/>
+<Connection from="2/eski" to="1/mobilya" with="domain"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/mobilya" to="o" with="poss"/>
+</Amr>

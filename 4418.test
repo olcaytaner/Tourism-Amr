@@ -1,0 +1,55 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="7/bul" positionX="650" positionY="200"/>
+<Connection from="and" to="7/bul" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="7/bul" to="biz" with="ARG0"/>
+<Word name="1/otel" positionX="650" positionY="300"/>
+<Connection from="7/bul" to="1/otel" with="mod"/>
+<Word name="4/balay" positionX="750" positionY="300"/>
+<Connection from="7/bul" to="4/balay" with="mod"/>
+<Word name="5/için" positionX="650" positionY="400"/>
+<Connection from="4/balay" to="5/için"/>
+<Word name="6/gel" positionX="850" positionY="300"/>
+<Connection from="7/bul" to="6/gel"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="6/gel" to="o" with="ARG0"/>
+<Word name="3/kez" positionX="850" positionY="400"/>
+<Connection from="6/gel" to="3/kez" with="mod"/>
+<Word name="2/ilk" positionX="750" positionY="500"/>
+<Connection from="3/kez" to="2/ilk" with="mod"/>
+<Word name="11/yap" positionX="750" positionY="200"/>
+<Connection from="and" to="11/yap" with="op2"/>
+<Connection from="11/yap" to="biz" with="ARG0"/>
+<Word name="date-entity" positionX="750" positionY="300"/>
+<Connection from="11/yap" to="date-entity" with="date"/>
+<Word name="8/6" positionX="650" positionY="400"/>
+<Connection from="date-entity" to="8/6" with="day"/>
+<Word name="9/haziran" positionX="750" positionY="400"/>
+<Connection from="date-entity" to="9/haziran" with="month"/>
+<Word name="10/giriş" positionX="850" positionY="300"/>
+<Connection from="11/yap" to="10/giriş" with="ARG1"/>
+<Word name="15/ol" positionX="950" positionY="300"/>
+<Connection from="11/yap" to="15/ol"/>
+<Connection from="15/ol" to="o" with="ARG0"/>
+<Word name="14/gün" positionX="950" positionY="400"/>
+<Connection from="15/ol" to="14/gün"/>
+<Word name="13/3" positionX="850" positionY="500"/>
+<Connection from="14/gün" to="13/3"/>
+<Word name="16/gel" positionX="1050" positionY="400"/>
+<Connection from="15/ol" to="16/gel" with="manner"/>
+<Word name="22/içeri" positionX="850" positionY="200"/>
+<Connection from="and" to="22/içeri" with="location"/>
+<Connection from="22/içeri" to="and"/>
+<Word name="21/üzüntü" positionX="850" positionY="300"/>
+<Connection from="22/içeri" to="21/üzüntü" with="mod"/>
+<Word name="20/yap" positionX="750" positionY="400"/>
+<Connection from="21/üzüntü" to="20/yap" with="mod"/>
+<Word name="18/gün" positionX="650" positionY="500"/>
+<Connection from="20/yap" to="18/gün" with="mod"/>
+<Connection from="18/gün" to="date-entity" with="date"/>
+<Word name="17/cumartesi" positionX="450" positionY="700"/>
+<Connection from="date-entity" to="17/cumartesi" with="weekday"/>
+<Word name="19/çıkış" positionX="750" positionY="500"/>
+<Connection from="20/yap" to="19/çıkış"/>
+</Amr>

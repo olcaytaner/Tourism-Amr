@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/görüş" positionX="750" positionY="100"/>
+<Word name="rate-entity" positionX="650" positionY="200"/>
+<Connection from="3/görüş" to="rate-entity" with="frequency"/>
+<Word name="1/1" positionX="550" positionY="300"/>
+<Connection from="rate-entity" to="1/1" with="quant"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="3/görüş" to="biz" with="ARG0"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/normal" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/normal" to="o" with="domain"/>
+<Word name="have-degree" positionX="750" positionY="200"/>
+<Connection from="3/normal" to="have-degree" with="ARG1-of"/>
+<Word name="1/ücret" positionX="650" positionY="300"/>
+<Connection from="have-degree" to="1/ücret" with="ARG4"/>
+</Amr>

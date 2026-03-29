@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/puan 3/ver" positionX="650" positionY="200"/>
+<Connection from="and" to="2/puan 3/ver" with="op1"/>
+<Word name="1/tam" positionX="550" positionY="300"/>
+<Connection from="2/puan 3/ver" to="1/tam" with="degree"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/puan 3/ver" to="ben" with="ARG0"/>
+<Word name="5/ilgili" positionX="750" positionY="200"/>
+<Connection from="and" to="5/ilgili" with="op2"/>
+<Word name="4/çok" positionX="650" positionY="300"/>
+<Connection from="5/ilgili" to="4/çok" with="degree"/>
+<Word name="onlar" positionX="750" positionY="300"/>
+<Connection from="5/ilgili" to="onlar" with="ARG0"/>
+</Amr>

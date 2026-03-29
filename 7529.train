@@ -1,0 +1,45 @@
+<Amr>
+<Word name="17/ol" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="17/ol" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="17/ol" to="o" with="ARG0"/>
+<Word name="9/ol" positionX="850" positionY="200"/>
+<Connection from="17/ol" to="9/ol"/>
+<Connection from="9/ol" to="o" with="ARG0"/>
+<Word name="4/ara 5/mesafe" positionX="850" positionY="300"/>
+<Connection from="9/ol" to="4/ara 5/mesafe" with="mod"/>
+<Word name="and" positionX="750" positionY="400"/>
+<Connection from="4/ara 5/mesafe" to="and"/>
+<Word name="3/plaj" positionX="650" positionY="500"/>
+<Connection from="and" to="3/plaj" with="mod"/>
+<Word name="2/ile" positionX="550" positionY="600"/>
+<Connection from="3/plaj" to="2/ile"/>
+<Word name="1/otel" positionX="750" positionY="500"/>
+<Connection from="and" to="1/otel" with="mod"/>
+<Word name="person" positionX="950" positionY="300"/>
+<Connection from="9/ol" to="person"/>
+<Word name="name" positionX="850" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="8/m." positionX="750" positionY="500"/>
+<Connection from="name" to="8/m." with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="7/500" positionX="1050" positionY="400"/>
+<Connection from="person" to="7/500"/>
+<Word name="6/yaklaşık" positionX="950" positionY="500"/>
+<Connection from="7/500" to="6/yaklaşık" with="manner"/>
+<Word name="16/imkan" positionX="950" positionY="200"/>
+<Connection from="17/ol" to="16/imkan"/>
+<Word name="15/faydalan" positionX="850" positionY="300"/>
+<Connection from="16/imkan" to="15/faydalan" with="mod"/>
+<Word name="13/konsept" positionX="750" positionY="400"/>
+<Connection from="15/faydalan" to="13/konsept"/>
+<Word name="12/dahil" positionX="650" positionY="500"/>
+<Connection from="13/konsept" to="12/dahil" with="mod"/>
+<Word name="11/şey" positionX="550" positionY="600"/>
+<Connection from="12/dahil" to="11/şey" with="mod"/>
+<Word name="10/her" positionX="450" positionY="700"/>
+<Connection from="11/şey" to="10/her"/>
+<Word name="14/de" positionX="750" positionY="500"/>
+<Connection from="13/konsept" to="14/de" with="manner"/>
+</Amr>

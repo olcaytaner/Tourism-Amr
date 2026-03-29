@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/tesis" positionX="750" positionY="100"/>
+<Word name="3/iç" positionX="650" positionY="200"/>
+<Connection from="5/tesis" to="3/iç" with="mod"/>
+<Word name="1/doğa" positionX="550" positionY="300"/>
+<Connection from="3/iç" to="1/doğa" with="instrument"/>
+<Word name="2/iç" positionX="650" positionY="300"/>
+<Connection from="3/iç" to="2/iç"/>
+</Amr>

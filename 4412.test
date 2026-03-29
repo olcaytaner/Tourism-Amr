@@ -1,0 +1,17 @@
+<Amr>
+<Word name="11/var" positionX="750" positionY="100"/>
+<Word name="10/rüzgar" positionX="650" positionY="200"/>
+<Connection from="11/var" to="10/rüzgar" with="ARG1"/>
+<Word name="4/sürekli" positionX="550" positionY="300"/>
+<Connection from="10/rüzgar" to="4/sürekli" with="manner"/>
+<Word name="3/bil" positionX="650" positionY="300"/>
+<Connection from="10/rüzgar" to="3/bil" with="ARG1-of"/>
+<Word name="2/bit" positionX="550" positionY="400"/>
+<Connection from="3/bil" to="2/bit" with="ARG1"/>
+<Word name="8/çarpıcı" positionX="750" positionY="300"/>
+<Connection from="10/rüzgar" to="8/çarpıcı" with="mod"/>
+<Word name="13/konum" positionX="750" positionY="200"/>
+<Connection from="11/var" to="13/konum" with="cause"/>
+<Word name="12/otel" positionX="650" positionY="300"/>
+<Connection from="13/konum" to="12/otel" with="poss"/>
+</Amr>

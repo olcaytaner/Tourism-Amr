@@ -1,0 +1,24 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/güzel" positionX="650" positionY="200"/>
+<Connection from="and" to="3/güzel" with="op1"/>
+<Word name="1/manzara" positionX="550" positionY="300"/>
+<Connection from="3/güzel" to="1/manzara"/>
+<Word name="2/çok" positionX="650" positionY="300"/>
+<Connection from="3/güzel" to="2/çok" with="degree"/>
+<Word name="9/oda" positionX="750" positionY="300"/>
+<Connection from="3/güzel" to="9/oda"/>
+<Word name="6/iyi" positionX="650" positionY="400"/>
+<Connection from="9/oda" to="6/iyi" with="mod"/>
+<Word name="5/çok" positionX="550" positionY="500"/>
+<Connection from="6/iyi" to="5/çok" with="degree"/>
+<Word name="7/konforlu" positionX="750" positionY="400"/>
+<Connection from="9/oda" to="7/konforlu" with="mod"/>
+<Word name="12/güzel" positionX="750" positionY="200"/>
+<Connection from="and" to="12/güzel" with="op2"/>
+<Connection from="12/güzel" to="and"/>
+<Word name="10/manzara" positionX="750" positionY="300"/>
+<Connection from="12/güzel" to="10/manzara"/>
+<Word name="11/çok" positionX="850" positionY="300"/>
+<Connection from="12/güzel" to="11/çok" with="degree"/>
+</Amr>

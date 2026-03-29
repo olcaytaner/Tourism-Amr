@@ -1,0 +1,16 @@
+<Amr>
+<Word name="5/beğen" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="5/beğen" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="5/beğen" to="ben" with="ARG0"/>
+<Word name="2/para" positionX="850" positionY="200"/>
+<Connection from="5/beğen" to="2/para"/>
+<Word name="1/öde" positionX="750" positionY="300"/>
+<Connection from="2/para" to="1/öde"/>
+<Connection from="1/öde" to="ben" with="poss"/>
+<Word name="3/göre" positionX="850" positionY="300"/>
+<Connection from="2/para" to="3/göre"/>
+<Word name="4/hizmet" positionX="950" positionY="200"/>
+<Connection from="5/beğen" to="4/hizmet" with="ARG1"/>
+</Amr>

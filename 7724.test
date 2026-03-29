@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/gel" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="6/gel" to="biz" with="ARG0"/>
+<Word name="5/kez" positionX="750" positionY="200"/>
+<Connection from="6/gel" to="5/kez"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="5/kez" to="and"/>
+<Word name="4/8" positionX="550" positionY="400"/>
+<Connection from="and" to="4/8" with="op1"/>
+<Word name="3/ya" positionX="450" positionY="500"/>
+<Connection from="4/8" to="3/ya"/>
+<Word name="1/7" positionX="650" positionY="400"/>
+<Connection from="and" to="1/7" with="op2"/>
+</Amr>

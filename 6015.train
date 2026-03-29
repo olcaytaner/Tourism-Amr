@@ -1,0 +1,19 @@
+<Amr>
+<Word name="9/al" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="9/al" to="onlar" with="ARG0"/>
+<Word name="5/insan" positionX="750" positionY="200"/>
+<Connection from="9/al" to="5/insan"/>
+<Word name="1/ben" positionX="650" positionY="300"/>
+<Connection from="5/insan" to="1/ben"/>
+<Word name="2/gibi" positionX="550" positionY="400"/>
+<Connection from="1/ben" to="2/gibi"/>
+<Word name="3/titiz" positionX="750" positionY="300"/>
+<Connection from="5/insan" to="3/titiz" with="mod"/>
+<Word name="6/temizlik" positionX="850" positionY="200"/>
+<Connection from="9/al" to="6/temizlik" with="location"/>
+<Word name="8/puan" positionX="950" positionY="200"/>
+<Connection from="9/al" to="8/puan"/>
+<Word name="7/tam" positionX="850" positionY="300"/>
+<Connection from="8/puan" to="7/tam" with="degree"/>
+</Amr>

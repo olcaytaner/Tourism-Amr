@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/zengin" positionX="750" positionY="100"/>
+<Word name="person" positionX="650" positionY="200"/>
+<Connection from="2/zengin" to="person" with="domain"/>
+<Word name="name" positionX="550" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/fatih" positionX="450" positionY="400"/>
+<Connection from="name" to="1/fatih" with="op1"/>
+</Amr>

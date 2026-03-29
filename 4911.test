@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/kullan" positionX="750" positionY="100"/>
+<Word name="1/mevsim" positionX="650" positionY="200"/>
+<Connection from="3/kullan" to="1/mevsim" with="cause"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/kullan" to="ben" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="3/kullan" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,24 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="mümkün" positionX="650" positionY="200"/>
+<Connection from="and" to="mümkün" with="op1"/>
+<Word name="3/ol" positionX="550" positionY="300"/>
+<Connection from="mümkün" to="3/ol" with="ARG1"/>
+<Word name="2/iyi" positionX="450" positionY="400"/>
+<Connection from="3/ol" to="2/iyi" with="manner"/>
+<Word name="o" positionX="350" positionY="500"/>
+<Connection from="2/iyi" to="o" with="poss"/>
+<Word name="daha" positionX="450" positionY="500"/>
+<Connection from="2/iyi" to="daha" with="degree"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+<Word name="4/oda" positionX="750" positionY="200"/>
+<Connection from="and" to="4/oda" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/oda" to="o" with="domain"/>
+<Word name="4/oda" positionX="850" positionY="200"/>
+<Connection from="and" to="4/oda" with="op3"/>
+<Word name="5/mükemmel" positionX="750" positionY="300"/>
+<Connection from="4/oda" to="5/mükemmel" with="mod"/>
+<Connection from="4/oda" to="o" with="domain"/>
+</Amr>

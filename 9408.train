@@ -1,0 +1,51 @@
+<Amr>
+<Word name="20/al" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="20/al" to="biz" with="ARG0"/>
+<Word name="3/otel" positionX="750" positionY="200"/>
+<Connection from="20/al" to="3/otel" with="location"/>
+<Word name="1/mükemmel" positionX="650" positionY="300"/>
+<Connection from="3/otel" to="1/mükemmel" with="mod"/>
+<Word name="7/otel" positionX="850" positionY="200"/>
+<Connection from="20/al" to="7/otel" with="location"/>
+<Word name="6/gel" positionX="750" positionY="300"/>
+<Connection from="7/otel" to="6/gel"/>
+<Connection from="6/gel" to="biz" with="poss"/>
+<Word name="4/tur" positionX="750" positionY="400"/>
+<Connection from="6/gel" to="4/tur"/>
+<Word name="5/ile" positionX="650" positionY="500"/>
+<Connection from="4/tur" to="5/ile"/>
+<Word name="9/gel" positionX="950" positionY="200"/>
+<Connection from="20/al" to="9/gel" with="concession"/>
+<Connection from="9/gel" to="biz" with="ARG0"/>
+<Word name="8/erken" positionX="950" positionY="300"/>
+<Connection from="9/gel" to="8/erken" with="manner"/>
+<Word name="16/ilgi" positionX="1050" positionY="200"/>
+<Connection from="20/al" to="16/ilgi"/>
+<Word name="13/yetkili" positionX="950" positionY="300"/>
+<Connection from="16/ilgi" to="13/yetkili" with="mod"/>
+<Word name="person" positionX="850" positionY="400"/>
+<Connection from="13/yetkili" to="person"/>
+<Word name="name" positionX="750" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="11/ets" positionX="650" positionY="600"/>
+<Connection from="name" to="11/ets" with="op1"/>
+<Word name="-" positionX="850" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="12/tur" positionX="950" positionY="500"/>
+<Connection from="person" to="12/tur"/>
+<Word name="15/bey" positionX="950" positionY="400"/>
+<Connection from="13/yetkili" to="15/bey"/>
+<Connection from="15/bey" to="person"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="14/bahtiyar" positionX="650" positionY="700"/>
+<Connection from="name" to="14/bahtiyar" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="17/ile" positionX="1050" positionY="300"/>
+<Connection from="16/ilgi" to="17/ile"/>
+<Word name="18/hemen" positionX="1150" positionY="200"/>
+<Connection from="20/al" to="18/hemen" with="manner"/>
+<Word name="19/oda" positionX="1250" positionY="200"/>
+<Connection from="20/al" to="19/oda" with="ARG2"/>
+<Connection from="19/oda" to="biz" with="poss"/>
+</Amr>

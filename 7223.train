@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/ihtiyaç 6/var" positionX="750" positionY="100"/>
+<Word name="1/mutfak" positionX="650" positionY="200"/>
+<Connection from="5/ihtiyaç 6/var" to="1/mutfak" with="ARG0"/>
+<Word name="4/şef" positionX="750" positionY="200"/>
+<Connection from="5/ihtiyaç 6/var" to="4/şef" with="ARG1"/>
+<Word name="2/iyi" positionX="650" positionY="300"/>
+<Connection from="4/şef" to="2/iyi" with="mod"/>
+</Amr>

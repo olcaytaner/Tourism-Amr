@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/iste" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="7/iste" to="ben" with="ARG0"/>
+<Word name="5/bilgi 6/al" positionX="750" positionY="200"/>
+<Connection from="7/iste" to="5/bilgi 6/al" with="ARG1"/>
+<Word name="3/tur" positionX="650" positionY="300"/>
+<Connection from="5/bilgi 6/al" to="3/tur" with="topic"/>
+<Word name="2/yurtdışı" positionX="550" positionY="400"/>
+<Connection from="3/tur" to="2/yurtdışı" with="mod"/>
+<Word name="1/çok" positionX="850" positionY="200"/>
+<Connection from="7/iste" to="1/çok" with="degree"/>
+</Amr>

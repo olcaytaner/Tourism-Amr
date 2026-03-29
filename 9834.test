@@ -1,0 +1,11 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="3/bekle" positionX="650" positionY="200"/>
+<Connection from="yap" to="3/bekle"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="3/bekle" to="onlar" with="ARG0"/>
+<Word name="1/biz" positionX="650" positionY="300"/>
+<Connection from="3/bekle" to="1/biz" with="ARG1"/>
+<Word name="2/çok" positionX="750" positionY="300"/>
+<Connection from="3/bekle" to="2/çok" with="degree"/>
+</Amr>

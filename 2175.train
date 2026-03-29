@@ -1,0 +1,14 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="4/denil" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="4/denil"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/denil" to="o" with="ARG0"/>
+<Word name="3/güzel" positionX="650" positionY="300"/>
+<Connection from="4/denil" to="3/güzel" with="ARG1"/>
+<Word name="2/kap" positionX="550" positionY="400"/>
+<Connection from="3/güzel" to="2/kap"/>
+<Connection from="2/kap" to="o" with="ARG0"/>
+<Word name="1/eğlence" positionX="550" positionY="500"/>
+<Connection from="2/kap" to="1/eğlence" with="mod"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="5/ver" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="5/ver"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="5/ver" to="ben" with="ARG0"/>
+<Word name="1/hatta" positionX="650" positionY="300"/>
+<Connection from="5/ver" to="1/hatta" with="manner"/>
+<Word name="3/puan" positionX="750" positionY="300"/>
+<Connection from="5/ver" to="3/puan"/>
+<Word name="2/10" positionX="650" positionY="400"/>
+<Connection from="3/puan" to="2/10"/>
+<Word name="4/bile" positionX="750" positionY="400"/>
+<Connection from="3/puan" to="4/bile" with="manner"/>
+</Amr>

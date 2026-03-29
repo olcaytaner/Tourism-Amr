@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/memnun kal" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/memnun kal" to="o" with="ARG0"/>
+<Word name="1/hizmet" positionX="750" positionY="200"/>
+<Connection from="3/memnun kal" to="1/hizmet" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="1/hizmet" to="o" with="poss"/>
+<Word name="2/çok" positionX="850" positionY="200"/>
+<Connection from="3/memnun kal" to="2/çok" with="degree"/>
+</Amr>

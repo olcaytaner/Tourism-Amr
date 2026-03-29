@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/kapalı" positionX="650" positionY="200"/>
+<Connection from="and" to="2/kapalı" with="op1"/>
+<Word name="1/çamaşırhane" positionX="550" positionY="300"/>
+<Connection from="2/kapalı" to="1/çamaşırhane"/>
+<Word name="3/i" positionX="650" positionY="300"/>
+<Connection from="2/kapalı" to="3/i" with="cond"/>
+<Word name="7/var" positionX="750" positionY="200"/>
+<Connection from="and" to="7/var" with="op2"/>
+<Word name="6/depo" positionX="650" positionY="300"/>
+<Connection from="7/var" to="6/depo"/>
+<Word name="5/araba" positionX="550" positionY="400"/>
+<Connection from="6/depo" to="5/araba" with="mod"/>
+<Word name="4/katçı" positionX="450" positionY="500"/>
+<Connection from="5/araba" to="4/katçı" with="mod"/>
+</Amr>

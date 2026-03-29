@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/temizle" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="2/temizle" to="-" with="polarity"/>
+<Word name="1/havuz" positionX="750" positionY="200"/>
+<Connection from="2/temizle" to="1/havuz" with="ARG0"/>
+</Amr>

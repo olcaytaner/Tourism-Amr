@@ -1,0 +1,13 @@
+<Amr>
+<Word name="mümkün " positionX="750" positionY="100"/>
+<Word name="4/ver" positionX="650" positionY="200"/>
+<Connection from="mümkün " to="4/ver" with="ARG1"/>
+<Word name="score-quantity" positionX="550" positionY="300"/>
+<Connection from="4/ver" to="score-quantity" with="ARG1"/>
+<Word name="1/6" positionX="450" positionY="400"/>
+<Connection from="score-quantity" to="1/6" with="quant"/>
+<Word name="2/puan" positionX="550" positionY="400"/>
+<Connection from="score-quantity" to="2/puan" with="unit"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="mümkün " to="ben" with="ARG0"/>
+</Amr>

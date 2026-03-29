@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/kaliteli" positionX="750" positionY="100"/>
+<Word name="2/malzeme" positionX="650" positionY="200"/>
+<Connection from="4/kaliteli" to="2/malzeme" with="domain"/>
+<Word name="1/oda" positionX="550" positionY="300"/>
+<Connection from="2/malzeme" to="1/oda" with="poss"/>
+<Word name="3/çok" positionX="750" positionY="200"/>
+<Connection from="4/kaliteli" to="3/çok" with="degree"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/gayet:degree" positionX="750" positionY="100"/>
+<Word name="2/personel" positionX="650" positionY="200"/>
+<Connection from="3/gayet:degree" to="2/personel"/>
+<Word name="1/tesis" positionX="550" positionY="300"/>
+<Connection from="2/personel" to="1/tesis" with="mod"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/memnun" positionX="750" positionY="100"/>
+<Word name="sürekli" positionX="650" positionY="200"/>
+<Connection from="3/memnun" to="sürekli" with="mod"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/memnun" to="ben" with="ARG0"/>
+</Amr>

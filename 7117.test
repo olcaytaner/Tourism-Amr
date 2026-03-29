@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/var" positionX="750" positionY="100"/>
+<Word name="2/kon" positionX="650" positionY="200"/>
+<Connection from="4/var" to="2/kon" with="topic"/>
+<Word name="1/hijyen" positionX="550" positionY="300"/>
+<Connection from="2/kon" to="1/hijyen" with="mod"/>
+<Word name="3/sıkıntı" positionX="750" positionY="200"/>
+<Connection from="4/var" to="3/sıkıntı" with="ARG1"/>
+</Amr>

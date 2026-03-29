@@ -1,0 +1,21 @@
+<Amr>
+<Word name="11/mevcut" positionX="750" positionY="100"/>
+<Word name="4/aile" positionX="650" positionY="200"/>
+<Connection from="11/mevcut" to="4/aile" with="cause"/>
+<Word name="1/otel" positionX="550" positionY="300"/>
+<Connection from="4/aile" to="1/otel"/>
+<Word name="2/tam" positionX="650" positionY="300"/>
+<Connection from="4/aile" to="2/tam" with="degree"/>
+<Word name="3/çocuklu" positionX="750" positionY="300"/>
+<Connection from="4/aile" to="3/çocuklu" with="mod"/>
+<Word name="10/etkinlik" positionX="750" positionY="200"/>
+<Connection from="11/mevcut" to="10/etkinlik"/>
+<Word name="6/çocuk" positionX="650" positionY="300"/>
+<Connection from="10/etkinlik" to="6/çocuk" with="mod"/>
+<Word name="7/için" positionX="550" positionY="400"/>
+<Connection from="6/çocuk" to="7/için"/>
+<Word name="9/güzel" positionX="750" positionY="300"/>
+<Connection from="10/etkinlik" to="9/güzel" with="mod"/>
+<Word name="8/çok" positionX="650" positionY="400"/>
+<Connection from="9/güzel" to="8/çok" with="degree"/>
+</Amr>

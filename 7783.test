@@ -1,0 +1,31 @@
+<Amr>
+<Word name="13/ol" positionX="750" positionY="100"/>
+<Word name="5/doğrultu" positionX="650" positionY="200"/>
+<Connection from="13/ol" to="5/doğrultu" with="location"/>
+<Word name="4/memnuniyet" positionX="550" positionY="300"/>
+<Connection from="5/doğrultu" to="4/memnuniyet" with="mod"/>
+<Word name="3/misafir" positionX="450" positionY="400"/>
+<Connection from="4/memnuniyet" to="3/misafir" with="mod"/>
+<Word name="2/ol" positionX="350" positionY="500"/>
+<Connection from="3/misafir" to="2/ol"/>
+<Word name="1/gel" positionX="250" positionY="600"/>
+<Connection from="2/ol" to="1/gel"/>
+<Word name="o" positionX="150" positionY="700"/>
+<Connection from="1/gel" to="o" with="ARG0"/>
+<Word name="10/zaman" positionX="750" positionY="200"/>
+<Connection from="13/ol" to="10/zaman" with="mod"/>
+<Word name="9/her" positionX="650" positionY="300"/>
+<Connection from="10/zaman" to="9/her"/>
+<Word name="12/hotel" positionX="850" positionY="200"/>
+<Connection from="13/ol" to="12/hotel" with="ARG0"/>
+<Word name="7/tercih" positionX="750" positionY="300"/>
+<Connection from="12/hotel" to="7/tercih"/>
+<Word name="biz" positionX="650" positionY="400"/>
+<Connection from="7/tercih" to="biz" with="poss"/>
+<Word name="6/biz" positionX="750" positionY="400"/>
+<Connection from="7/tercih" to="6/biz" with="mod"/>
+<Word name="8/de" positionX="850" positionY="400"/>
+<Connection from="7/tercih" to="8/de"/>
+<Word name="11/park" positionX="850" positionY="300"/>
+<Connection from="12/hotel" to="11/park" with="mod"/>
+</Amr>

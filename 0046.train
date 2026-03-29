@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/katıl" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="1/katıl" to="-" with="polarity"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="1/katıl" to="biz" with="ARG0"/>
+</Amr>

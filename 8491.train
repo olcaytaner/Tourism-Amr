@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/uygun" positionX="750" positionY="100"/>
+<Word name="1/ücret" positionX="650" positionY="200"/>
+<Connection from="4/uygun" to="1/ücret"/>
+<Word name="2/göre" positionX="550" positionY="300"/>
+<Connection from="1/ücret" to="2/göre"/>
+<Word name="3/kalite" positionX="750" positionY="200"/>
+<Connection from="4/uygun" to="3/kalite"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/kalite" to="o" with="poss"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="4/uygun" to="-" with="polarity"/>
+</Amr>

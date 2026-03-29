@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/yok" positionX="650" positionY="200"/>
+<Connection from="and" to="4/yok" with="op1"/>
+<Word name="1/henüz" positionX="550" positionY="300"/>
+<Connection from="4/yok" to="1/henüz" with="manner"/>
+<Word name="3/tarih" positionX="650" positionY="300"/>
+<Connection from="4/yok" to="3/tarih"/>
+<Word name="5/akıl" positionX="750" positionY="200"/>
+<Connection from="and" to="5/akıl" with="location"/>
+<Word name="6/teşekkür" positionX="850" positionY="200"/>
+<Connection from="and" to="6/teşekkür" with="op3"/>
+<Word name="7/bilgi 8/ver" positionX="750" positionY="300"/>
+<Connection from="6/teşekkür" to="7/bilgi 8/ver"/>
+<Word name="siz" positionX="650" positionY="400"/>
+<Connection from="7/bilgi 8/ver" to="siz" with="poss"/>
+</Amr>

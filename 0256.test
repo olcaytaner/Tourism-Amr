@@ -1,0 +1,28 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/merkez" positionX="650" positionY="200"/>
+<Connection from="and" to="3/merkez" with="op1"/>
+<Word name="city" positionX="550" positionY="300"/>
+<Connection from="3/merkez" to="city" with="poss"/>
+<Word name="2/sivas" positionX="450" positionY="400"/>
+<Connection from="city" to="2/sivas" with="wiki"/>
+<Word name="2/sivas" positionX="550" positionY="400"/>
+<Connection from="city" to="2/sivas" with="name"/>
+<Word name="1/konum" positionX="650" positionY="300"/>
+<Connection from="3/merkez" to="1/konum" with="location-of"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="1/konum" to="o" with="poss"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="and" to="mümkün" with="op2"/>
+<Word name="9/ulaş" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="9/ulaş" with="ARG1"/>
+<Word name="6/her 7/şey" positionX="550" positionY="400"/>
+<Connection from="9/ulaş" to="6/her 7/şey" with="ARG1"/>
+<Word name="5/iste" positionX="450" positionY="500"/>
+<Connection from="6/her 7/şey" to="5/iste" with="ARG1-of"/>
+<Word name="siz" positionX="350" positionY="600"/>
+<Connection from="5/iste" to="siz" with="ARG0"/>
+<Word name="8/kolay" positionX="650" positionY="400"/>
+<Connection from="9/ulaş" to="8/kolay" with="manner"/>
+<Connection from="9/ulaş" to="siz" with="ARG0"/>
+</Amr>

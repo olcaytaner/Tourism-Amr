@@ -1,0 +1,13 @@
+<Amr>
+<Word name="2/tercih 3/et" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="2/tercih 3/et" to="ben" with="ARG0"/>
+<Word name="company" positionX="750" positionY="200"/>
+<Connection from="2/tercih 3/et" to="company" with="ARG1"/>
+<Word name="Etstur" positionX="650" positionY="300"/>
+<Connection from="company" to="Etstur" with="wiki"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="company" to="name" with="name"/>
+<Word name="1/ets" positionX="650" positionY="400"/>
+<Connection from="name" to="1/ets" with="op1"/>
+</Amr>

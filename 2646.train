@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/gör" positionX="750" positionY="100"/>
+<Word name="1/giriş" positionX="650" positionY="200"/>
+<Connection from="2/gör" to="1/giriş" with="location"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="2/gör" to="biz" with="ARG0"/>
+</Amr>

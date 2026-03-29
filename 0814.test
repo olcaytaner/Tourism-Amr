@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/iyi" positionX="750" positionY="100"/>
+<Word name="4/hizmet" positionX="650" positionY="200"/>
+<Connection from="5/iyi" to="4/hizmet" with="domain"/>
+<Word name="have-degree" positionX="550" positionY="300"/>
+<Connection from="4/hizmet" to="have-degree" with="ARG1-of"/>
+<Word name="2/ücret" positionX="450" positionY="400"/>
+<Connection from="have-degree" to="2/ücret" with="ARG4"/>
+<Word name="1/ver" positionX="350" positionY="500"/>
+<Connection from="2/ücret" to="1/ver" with="ARG1-of"/>
+<Word name="ben" positionX="250" positionY="600"/>
+<Connection from="1/ver" to="ben" with="ARG0"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="5/iyi" to="-" with="polarity"/>
+</Amr>

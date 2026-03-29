@@ -1,0 +1,24 @@
+<Amr>
+<Word name="9/düzenle" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="9/düzenle" to="o" with="ARG0"/>
+<Word name="3/haricinde" positionX="750" positionY="200"/>
+<Connection from="9/düzenle" to="3/haricinde"/>
+<Word name="2/temizle" positionX="650" positionY="300"/>
+<Connection from="3/haricinde" to="2/temizle" with="mod"/>
+<Word name="1/oda" positionX="550" positionY="400"/>
+<Connection from="2/temizle" to="1/oda" with="mod"/>
+<Word name="8/çek" positionX="850" positionY="200"/>
+<Connection from="9/düzenle" to="8/çek"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="8/çek" to="biz" with="ARG0"/>
+<Word name="7/bul" positionX="850" positionY="300"/>
+<Connection from="8/çek" to="7/bul"/>
+<Connection from="7/bul" to="o" with="poss"/>
+<Word name="6/eşya" positionX="850" positionY="400"/>
+<Connection from="7/bul" to="6/eşya"/>
+<Word name="4/sadece" positionX="750" positionY="500"/>
+<Connection from="6/eşya" to="4/sadece" with="mod"/>
+<Word name="5/özel" positionX="850" positionY="500"/>
+<Connection from="6/eşya" to="5/özel" with="mod"/>
+</Amr>

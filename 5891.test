@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/güzel" positionX="750" positionY="100"/>
+<Word name="1/temiz" positionX="650" positionY="200"/>
+<Connection from="4/güzel" to="1/temiz"/>
+<Word name="2/bir" positionX="750" positionY="200"/>
+<Connection from="4/güzel" to="2/bir"/>
+<Word name="3/konum" positionX="850" positionY="200"/>
+<Connection from="4/güzel" to="3/konum"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="3/konum" to="o" with="poss"/>
+</Amr>

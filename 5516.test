@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/davran" positionX="750" positionY="100"/>
+<Word name="1/iyi" positionX="650" positionY="200"/>
+<Connection from="2/davran" to="1/iyi" with="manner"/>
+<Word name="onlar" positionX="750" positionY="200"/>
+<Connection from="2/davran" to="onlar" with="ARG0"/>
+</Amr>

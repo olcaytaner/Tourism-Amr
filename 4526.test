@@ -1,0 +1,31 @@
+<Amr>
+<Word name="11/memnun 12/kal" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="11/memnun 12/kal" to="biz" with="ARG0"/>
+<Word name="3/show" positionX="750" positionY="200"/>
+<Connection from="11/memnun 12/kal" to="3/show" with="mod"/>
+<Word name="2/başla" positionX="650" positionY="300"/>
+<Connection from="3/show" to="2/başla"/>
+<Word name="1/akşamları" positionX="550" positionY="400"/>
+<Connection from="2/başla" to="1/akşamları" with="manner"/>
+<Word name="and" positionX="850" positionY="200"/>
+<Connection from="11/memnun 12/kal" to="and"/>
+<Word name="8/toto" positionX="750" positionY="300"/>
+<Connection from="and" to="8/toto" with="ARG1"/>
+<Word name="person" positionX="850" positionY="300"/>
+<Connection from="and" to="person" with="ARG1"/>
+<Word name="name" positionX="750" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="6/mehmet" positionX="650" positionY="500"/>
+<Connection from="name" to="6/mehmet" with="op1"/>
+<Word name="-" positionX="850" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="4/özellikle" positionX="950" positionY="400"/>
+<Connection from="person" to="4/özellikle" with="mod"/>
+<Word name="5/animatör" positionX="1050" positionY="400"/>
+<Connection from="person" to="5/animatör" with="mod"/>
+<Word name="9/dün" positionX="950" positionY="200"/>
+<Connection from="11/memnun 12/kal" to="9/dün"/>
+<Word name="10/çok" positionX="1050" positionY="200"/>
+<Connection from="11/memnun 12/kal" to="10/çok" with="degree"/>
+</Amr>

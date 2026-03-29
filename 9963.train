@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/kullan" positionX="750" positionY="100"/>
+<Word name="2/hizmet" positionX="650" positionY="200"/>
+<Connection from="3/kullan" to="2/hizmet" with="ARG1"/>
+<Word name="1/bar" positionX="550" positionY="300"/>
+<Connection from="2/hizmet" to="1/bar" with="mod"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="3/kullan" to="biz" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="3/kullan" to="-" with="polarity"/>
+</Amr>

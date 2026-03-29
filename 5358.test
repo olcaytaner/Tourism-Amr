@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/kararsız" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/kararsız" to="ben" with="domain"/>
+<Word name="3/tatil" positionX="750" positionY="200"/>
+<Connection from="5/kararsız" to="3/tatil" with="cause"/>
+<Word name="1/bu" positionX="650" positionY="300"/>
+<Connection from="3/tatil" to="1/bu" with="mod"/>
+<Word name="2/son" positionX="750" positionY="300"/>
+<Connection from="3/tatil" to="2/son" with="mod"/>
+<Word name="ben" positionX="850" positionY="300"/>
+<Connection from="3/tatil" to="ben" with="poss"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="benze" positionX="750" positionY="100"/>
+<Word name="4/otel" positionX="650" positionY="200"/>
+<Connection from="benze" to="4/otel" with="ARG1"/>
+<Word name="2/yıldızlı" positionX="550" positionY="300"/>
+<Connection from="4/otel" to="2/yıldızlı" with="mod"/>
+<Word name="1/4" positionX="450" positionY="400"/>
+<Connection from="2/yıldızlı" to="1/4" with="mod"/>
+</Amr>

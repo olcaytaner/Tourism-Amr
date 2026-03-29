@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/puan 7/ver" positionX="750" positionY="100"/>
+<Word name="3/görüş" positionX="650" positionY="200"/>
+<Connection from="6/puan 7/ver" to="3/görüş" with="cause"/>
+<Word name="1/sadece" positionX="550" positionY="300"/>
+<Connection from="3/görüş" to="1/sadece" with="manner"/>
+<Word name="2/telefon" positionX="650" positionY="300"/>
+<Connection from="3/görüş" to="2/telefon" with="medium"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="3/görüş" to="biz" with="ARG0"/>
+<Word name="score-quantity" positionX="750" positionY="200"/>
+<Connection from="6/puan 7/ver" to="score-quantity" with="ARG1"/>
+<Word name="5/3" positionX="650" positionY="300"/>
+<Connection from="score-quantity" to="5/3" with="quant"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="6/puan 7/ver" to="ben" with="ARG0"/>
+</Amr>

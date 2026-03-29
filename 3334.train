@@ -1,0 +1,19 @@
+<Amr>
+<Word name="benze" positionX="750" positionY="100"/>
+<Word name="7/otel" positionX="650" positionY="200"/>
+<Connection from="benze" to="7/otel" with="ARG1"/>
+<Word name="hotel" positionX="550" positionY="300"/>
+<Connection from="7/otel" to="hotel" with="location"/>
+<Word name="5/ver" positionX="450" positionY="400"/>
+<Connection from="hotel" to="5/ver"/>
+<Word name="4/tatil" positionX="350" positionY="500"/>
+<Connection from="5/ver" to="4/tatil"/>
+<Word name="3/bedava" positionX="250" positionY="600"/>
+<Connection from="4/tatil" to="3/bedava"/>
+<Word name="2/genel" positionX="450" positionY="500"/>
+<Connection from="5/ver" to="2/genel"/>
+<Word name="thing" positionX="750" positionY="200"/>
+<Connection from="benze" to="thing" with="ARG2"/>
+<Word name="1/sat" positionX="650" positionY="300"/>
+<Connection from="thing" to="1/sat" with="ARG1-of"/>
+</Amr>

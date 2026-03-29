@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/karşıla" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="5/karşıla" to="-" with="polarity"/>
+<Word name="3/ücret" positionX="750" positionY="200"/>
+<Connection from="5/karşıla" to="3/ücret" with="ARG1"/>
+<Word name="2/ol" positionX="650" positionY="300"/>
+<Connection from="3/ücret" to="2/ol"/>
+<Word name="ben" positionX="550" positionY="400"/>
+<Connection from="2/ol" to="ben" with="poss"/>
+<Word name="1/ver" positionX="650" positionY="400"/>
+<Connection from="2/ol" to="1/ver"/>
+<Word name="4/tesis" positionX="850" positionY="200"/>
+<Connection from="5/karşıla" to="4/tesis" with="ARG0"/>
+</Amr>

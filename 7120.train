@@ -1,0 +1,20 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="7/al" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="7/al"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="7/al" to="-" with="polarity"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="7/al" to="ben" with="ARG0"/>
+<Word name="2/ücret" positionX="750" positionY="300"/>
+<Connection from="7/al" to="2/ücret"/>
+<Word name="1/öde" positionX="650" positionY="400"/>
+<Connection from="2/ücret" to="1/öde"/>
+<Connection from="1/öde" to="ben" with="poss"/>
+<Word name="3/göre" positionX="750" positionY="400"/>
+<Connection from="2/ücret" to="3/göre"/>
+<Word name="6/hizmet" positionX="850" positionY="300"/>
+<Connection from="7/al" to="6/hizmet" with="ARG1"/>
+<Word name="4/iyi" positionX="750" positionY="400"/>
+<Connection from="6/hizmet" to="4/iyi" with="mod"/>
+</Amr>

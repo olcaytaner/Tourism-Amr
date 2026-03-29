@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/surat" positionX="750" positionY="100"/>
+<Word name="1/personel" positionX="650" positionY="200"/>
+<Connection from="5/surat" to="1/personel"/>
+<Word name="3/derece" positionX="750" positionY="200"/>
+<Connection from="5/surat" to="3/derece" with="mod"/>
+<Word name="2/son" positionX="650" positionY="300"/>
+<Connection from="3/derece" to="2/son" with="mod"/>
+<Word name="4/asık" positionX="850" positionY="200"/>
+<Connection from="5/surat" to="4/asık"/>
+</Amr>

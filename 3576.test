@@ -1,0 +1,11 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/bağ" positionX="650" positionY="200"/>
+<Connection from="and" to="2/bağ" with="op1"/>
+<Word name="1/et" positionX="550" positionY="300"/>
+<Connection from="2/bağ" to="1/et" with="mod"/>
+<Word name="4/mail" positionX="750" positionY="200"/>
+<Connection from="and" to="4/mail" with="op2"/>
+<Word name="3/şirket" positionX="650" positionY="300"/>
+<Connection from="4/mail" to="3/şirket" with="mod"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="7/git" positionX="750" positionY="100"/>
+<Word name="2/sonra" positionX="650" positionY="200"/>
+<Connection from="7/git" to="2/sonra" with="manner"/>
+<Word name="1/biraz" positionX="550" positionY="300"/>
+<Connection from="2/sonra" to="1/biraz" with="manner"/>
+<Word name="3/hop" positionX="750" positionY="200"/>
+<Connection from="7/git" to="3/hop"/>
+<Word name="6/hepsi" positionX="850" positionY="200"/>
+<Connection from="7/git" to="6/hepsi" with="ARG0"/>
+<Word name="5/lahmacun" positionX="750" positionY="300"/>
+<Connection from="6/hepsi" to="5/lahmacun" with="mod"/>
+<Word name="4/fındık" positionX="650" positionY="400"/>
+<Connection from="5/lahmacun" to="4/fındık" with="mod"/>
+</Amr>

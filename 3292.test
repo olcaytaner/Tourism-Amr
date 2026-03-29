@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/tahmin 6/et" positionX="750" positionY="100"/>
+<Word name="4/karşıla" positionX="650" positionY="200"/>
+<Connection from="5/tahmin 6/et" to="4/karşıla" with="ARG1"/>
+<Word name="3/güzel" positionX="550" positionY="300"/>
+<Connection from="4/karşıla" to="3/güzel" with="manner"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="4/karşıla" to="biz" with="ARG1"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="5/tahmin 6/et" to="biz" with="ARG0"/>
+</Amr>

@@ -1,0 +1,31 @@
+<Amr>
+<Word name="12/rahat" positionX="750" positionY="100"/>
+<Word name="mümkün" positionX="650" positionY="200"/>
+<Connection from="12/rahat" to="mümkün"/>
+<Word name="10/de" positionX="550" positionY="300"/>
+<Connection from="mümkün" to="10/de" with="extent"/>
+<Word name="1/bellboy" positionX="450" positionY="400"/>
+<Connection from="10/de" to="1/bellboy" with="mod"/>
+<Word name="5/al" positionX="550" positionY="400"/>
+<Connection from="10/de" to="5/al"/>
+<Word name="3/valiz" positionX="450" positionY="500"/>
+<Connection from="5/al" to="3/valiz"/>
+<Word name="2/2" positionX="350" positionY="600"/>
+<Connection from="3/valiz" to="2/2"/>
+<Word name="4/el" positionX="550" positionY="500"/>
+<Connection from="5/al" to="4/el"/>
+<Word name="o" positionX="450" positionY="600"/>
+<Connection from="4/el" to="o" with="poss"/>
+<Word name="ordinal-entity" positionX="650" positionY="400"/>
+<Connection from="10/de" to="ordinal-entity" with="ord"/>
+<Word name="3" positionX="550" positionY="500"/>
+<Connection from="ordinal-entity" to="3" with="value"/>
+<Word name="7/için" positionX="650" positionY="500"/>
+<Connection from="ordinal-entity" to="7/için"/>
+<Word name="9/al" positionX="750" positionY="400"/>
+<Connection from="10/de" to="9/al"/>
+<Word name="8/siz" positionX="650" positionY="500"/>
+<Connection from="9/al" to="8/siz"/>
+<Word name="13/personel" positionX="750" positionY="200"/>
+<Connection from="12/rahat" to="13/personel"/>
+</Amr>

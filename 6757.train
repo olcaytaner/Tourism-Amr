@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/var" positionX="750" positionY="100"/>
+<Word name="4/hizmet" positionX="650" positionY="200"/>
+<Connection from="5/var" to="4/hizmet" with="ARG1"/>
+<Word name="3/düzey" positionX="550" positionY="300"/>
+<Connection from="4/hizmet" to="3/düzey" with="mod"/>
+<Word name="1/kapasite" positionX="450" positionY="400"/>
+<Connection from="3/düzey" to="1/kapasite" with="poss"/>
+<Word name="o" positionX="350" positionY="500"/>
+<Connection from="1/kapasite" to="o" with="poss"/>
+<Word name="2/maksimum" positionX="550" positionY="400"/>
+<Connection from="3/düzey" to="2/maksimum" with="degree"/>
+</Amr>

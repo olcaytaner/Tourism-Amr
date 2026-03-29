@@ -1,0 +1,13 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/uygun" positionX="650" positionY="200"/>
+<Connection from="and" to="4/uygun" with="op1"/>
+<Word name="1/herkes" positionX="550" positionY="300"/>
+<Connection from="4/uygun" to="1/herkes" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/uygun" to="o" with="ARG0"/>
+<Word name="3/gayet" positionX="750" positionY="300"/>
+<Connection from="4/uygun" to="3/gayet" with="degree"/>
+<Word name="9/tavsiye 10/et" positionX="750" positionY="200"/>
+<Connection from="and" to="9/tavsiye 10/et" with="op2"/>
+</Amr>

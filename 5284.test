@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/sıkışık" positionX="750" positionY="100"/>
+<Word name="1/biraz" positionX="650" positionY="200"/>
+<Connection from="2/sıkışık" to="1/biraz" with="degree"/>
+</Amr>

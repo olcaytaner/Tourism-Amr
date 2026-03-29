@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/tesis" positionX="750" positionY="100"/>
+<Word name="5/ideal" positionX="650" positionY="200"/>
+<Connection from="7/tesis" to="5/ideal" with="mod"/>
+<Word name="3/aile" positionX="550" positionY="300"/>
+<Connection from="5/ideal" to="3/aile" with="mod"/>
+<Word name="1/özellikle" positionX="450" positionY="400"/>
+<Connection from="3/aile" to="1/özellikle" with="mod"/>
+<Word name="2/çocuklu" positionX="550" positionY="400"/>
+<Connection from="3/aile" to="2/çocuklu" with="mod"/>
+<Word name="4/için" positionX="650" positionY="400"/>
+<Connection from="3/aile" to="4/için"/>
+</Amr>

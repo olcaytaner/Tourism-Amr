@@ -1,0 +1,20 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/ver" positionX="650" positionY="200"/>
+<Connection from="and" to="2/ver" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="2/ver" to="biz" with="ARG0"/>
+<Word name="1/5" positionX="650" positionY="300"/>
+<Connection from="2/ver" to="1/5"/>
+<Word name="4/restoran" positionX="750" positionY="200"/>
+<Connection from="and" to="4/restoran" with="op2"/>
+<Word name="3/balık" positionX="650" positionY="300"/>
+<Connection from="4/restoran" to="3/balık" with="mod"/>
+<Word name="7/ver" positionX="850" positionY="200"/>
+<Connection from="and" to="7/ver" with="op3"/>
+<Connection from="7/ver" to="biz" with="ARG0"/>
+<Word name="6/5" positionX="850" positionY="300"/>
+<Connection from="7/ver" to="6/5"/>
+<Word name="5/tam" positionX="750" positionY="400"/>
+<Connection from="6/5" to="5/tam" with="degree"/>
+</Amr>

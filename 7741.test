@@ -1,0 +1,46 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="34/de" positionX="650" positionY="200"/>
+<Connection from="and" to="34/de" with="op1"/>
+<Word name="14/fakat" positionX="550" positionY="300"/>
+<Connection from="34/de" to="14/fakat"/>
+<Word name="22/güler 23/yüz" positionX="650" positionY="300"/>
+<Connection from="34/de" to="22/güler 23/yüz"/>
+<Word name="27/biz" positionX="750" positionY="300"/>
+<Connection from="34/de" to="27/biz" with="ARG0"/>
+<Word name="32/tercih 33/et" positionX="850" positionY="300"/>
+<Connection from="34/de" to="32/tercih 33/et" with="ARG1"/>
+<Word name="13/insan" positionX="750" positionY="200"/>
+<Connection from="and" to="13/insan" with="op2"/>
+<Word name="12/açık" positionX="650" positionY="300"/>
+<Connection from="13/insan" to="12/açık"/>
+<Word name="7/ol" positionX="550" positionY="400"/>
+<Connection from="12/açık" to="7/ol" with="cause"/>
+<Word name="biz" positionX="450" positionY="500"/>
+<Connection from="7/ol" to="biz" with="poss"/>
+<Connection from="7/ol" to="and"/>
+<Word name="3/ben" positionX="450" positionY="600"/>
+<Connection from="and" to="3/ben" with="op1"/>
+<Word name="4/de" positionX="350" positionY="700"/>
+<Connection from="3/ben" to="4/de"/>
+<Word name="1/eş" positionX="550" positionY="600"/>
+<Connection from="and" to="1/eş" with="op2"/>
+<Word name="ben" positionX="450" positionY="700"/>
+<Connection from="1/eş" to="ben" with="poss"/>
+<Word name="2/de" positionX="550" positionY="700"/>
+<Connection from="1/eş" to="2/de"/>
+<Word name="6/insan" positionX="650" positionY="500"/>
+<Connection from="7/ol" to="6/insan"/>
+<Word name="5/titiz" positionX="550" positionY="600"/>
+<Connection from="6/insan" to="5/titiz" with="mod"/>
+<Word name="11/yap" positionX="650" positionY="400"/>
+<Connection from="12/açık" to="11/yap"/>
+<Word name="o" positionX="550" positionY="500"/>
+<Connection from="11/yap" to="o" with="ARG0"/>
+<Word name="9/fazlasıyla" positionX="650" positionY="500"/>
+<Connection from="11/yap" to="9/fazlasıyla" with="manner"/>
+<Word name="10/eleştiri" positionX="750" positionY="500"/>
+<Connection from="11/yap" to="10/eleştiri"/>
+<Word name="yap" positionX="750" positionY="300"/>
+<Connection from="13/insan" to="yap"/>
+</Amr>

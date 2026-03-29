@@ -1,0 +1,8 @@
+<Amr>
+<Word name="2/tavsiye 3/et" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="2/tavsiye 3/et" to="o" with="ARG0"/>
+<Word name="1/tesis" positionX="750" positionY="200"/>
+<Connection from="2/tavsiye 3/et" to="1/tesis" with="ARG1"/>
+<Connection from="1/tesis" to="o" with="poss"/>
+</Amr>

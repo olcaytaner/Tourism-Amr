@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/otel" positionX="750" positionY="100"/>
+<Word name="1/kaliteli" positionX="650" positionY="200"/>
+<Connection from="3/otel" to="1/kaliteli" with="mod"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="3/otel" to="-" with="polarity"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="3/otel" to="o" with="domain"/>
+</Amr>

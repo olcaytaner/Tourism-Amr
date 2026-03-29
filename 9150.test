@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/fazla:degree" positionX="750" positionY="100"/>
+<Word name="1/tesis" positionX="650" positionY="200"/>
+<Connection from="4/fazla:degree" to="1/tesis"/>
+<Word name="2/göre" positionX="550" positionY="300"/>
+<Connection from="1/tesis" to="2/göre"/>
+<Word name="3/ücret" positionX="750" positionY="200"/>
+<Connection from="4/fazla:degree" to="3/ücret"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/ver" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/ver" to="ben" with="ARG0"/>
+<Word name="score-quantity" positionX="750" positionY="200"/>
+<Connection from="4/ver" to="score-quantity"/>
+<Word name="2/beş" positionX="650" positionY="300"/>
+<Connection from="score-quantity" to="2/beş" with="ARG1"/>
+<Word name="1/yıldızlı" positionX="550" positionY="400"/>
+<Connection from="2/beş" to="1/yıldızlı" with="mod"/>
+</Amr>

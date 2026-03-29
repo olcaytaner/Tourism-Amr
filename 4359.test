@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/kutla" positionX="750" positionY="100"/>
+<Word name="2/AYRI 3/AYRI" positionX="650" positionY="200"/>
+<Connection from="4/kutla" to="2/AYRI 3/AYRI" with="manner"/>
+<Word name="1/hepsi" positionX="750" positionY="200"/>
+<Connection from="4/kutla" to="1/hepsi" with="ARG1"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="4/kutla" to="ben" with="ARG0"/>
+</Amr>

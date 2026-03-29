@@ -1,0 +1,31 @@
+<Amr>
+<Word name="9/tatil 10/yap" positionX="750" positionY="100"/>
+<Word name="facility" positionX="650" positionY="200"/>
+<Connection from="9/tatil 10/yap" to="facility" with="location"/>
+<Word name="name" positionX="550" positionY="300"/>
+<Connection from="facility" to="name" with="name"/>
+<Word name="1/sıcak" positionX="450" positionY="400"/>
+<Connection from="name" to="1/sıcak" with="op1"/>
+<Word name="2/atlantis" positionX="550" positionY="400"/>
+<Connection from="name" to="2/atlantis" with="op2"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="9/tatil 10/yap" to="and" with="time"/>
+<Word name="date-entity" positionX="650" positionY="300"/>
+<Connection from="and" to="date-entity" with="op1"/>
+<Word name="3/18" positionX="550" positionY="400"/>
+<Connection from="date-entity" to="3/18" with="day"/>
+<Word name="4/5" positionX="650" positionY="400"/>
+<Connection from="date-entity" to="4/5" with="month"/>
+<Word name="5/1" positionX="750" positionY="400"/>
+<Connection from="date-entity" to="5/1" with="year"/>
+<Word name="date-entity" positionX="750" positionY="300"/>
+<Connection from="and" to="date-entity" with="op2"/>
+<Word name="6/22" positionX="650" positionY="400"/>
+<Connection from="date-entity" to="6/22" with="day"/>
+<Word name="7/5" positionX="750" positionY="400"/>
+<Connection from="date-entity" to="7/5" with="month"/>
+<Word name="8/2016" positionX="850" positionY="400"/>
+<Connection from="date-entity" to="8/2016" with="year"/>
+<Word name="biz" positionX="850" positionY="200"/>
+<Connection from="9/tatil 10/yap" to="biz" with="ARG0"/>
+</Amr>

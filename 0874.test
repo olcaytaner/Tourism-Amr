@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/iste" positionX="750" positionY="100"/>
+<Word name="5/ara" positionX="650" positionY="200"/>
+<Connection from="6/iste" to="5/ara" with="ARG1"/>
+<Word name="4/daha" positionX="550" positionY="300"/>
+<Connection from="5/ara" to="4/daha" with="time"/>
+<Word name="3/bir" positionX="450" positionY="400"/>
+<Connection from="4/daha" to="3/bir" with="ARG1"/>
+<Word name="1/anket" positionX="650" positionY="300"/>
+<Connection from="5/ara" to="1/anket" with="cause"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="6/iste" to="ben" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="6/iste" to="-" with="polarity"/>
+</Amr>

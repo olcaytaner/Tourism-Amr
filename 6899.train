@@ -1,0 +1,11 @@
+<Amr>
+<Word name="city" positionX="750" positionY="100"/>
+<Word name="name" positionX="650" positionY="200"/>
+<Connection from="city" to="name" with="name"/>
+<Word name="1/bora " positionX="550" positionY="300"/>
+<Connection from="name" to="1/bora " with="op1"/>
+<Word name="2/bora" positionX="650" positionY="300"/>
+<Connection from="name" to="2/bora" with="op2"/>
+<Word name="bora bora" positionX="750" positionY="200"/>
+<Connection from="city" to="bora bora" with="wiki"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/eski" positionX="750" positionY="100"/>
+<Word name="1/eşya" positionX="650" positionY="200"/>
+<Connection from="3/eski" to="1/eşya" with="domain"/>
+<Word name="2/biraz" positionX="550" positionY="300"/>
+<Connection from="1/eşya" to="2/biraz" with="degree"/>
+</Amr>

@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/git" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="6/git" to="biz" with="ARG0"/>
+<Word name="3/ara" positionX="750" positionY="200"/>
+<Connection from="6/git" to="3/ara" with="mod"/>
+<Word name="date-entity" positionX="650" positionY="300"/>
+<Connection from="3/ara" to="date-entity" with="date"/>
+<Word name="1/haziran" positionX="550" positionY="400"/>
+<Connection from="date-entity" to="1/haziran" with="month"/>
+<Word name="2/814" positionX="650" positionY="400"/>
+<Connection from="date-entity" to="2/814"/>
+<Word name="5/aile" positionX="850" positionY="200"/>
+<Connection from="6/git" to="5/aile"/>
+<Word name="4/2" positionX="750" positionY="300"/>
+<Connection from="5/aile" to="4/2"/>
+</Amr>

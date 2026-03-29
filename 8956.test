@@ -1,0 +1,13 @@
+<Amr>
+<Word name="3/karşıla" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="3/karşıla" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/karşıla" to="o" with="ARG0"/>
+<Word name="2/fiyat" positionX="850" positionY="200"/>
+<Connection from="3/karşıla" to="2/fiyat"/>
+<Word name="1/ver" positionX="750" positionY="300"/>
+<Connection from="2/fiyat" to="1/ver"/>
+<Word name="ben" positionX="650" positionY="400"/>
+<Connection from="1/ver" to="ben" with="poss"/>
+</Amr>

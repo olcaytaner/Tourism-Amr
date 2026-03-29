@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/seyahat" positionX="650" positionY="200"/>
+<Connection from="and" to="2/seyahat" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="2/seyahat" to="biz" with="poss"/>
+<Word name="1/ilk" positionX="650" positionY="300"/>
+<Connection from="2/seyahat" to="1/ilk" with="mod"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="2/seyahat" to="-" with="polarity"/>
+<Word name="5/git" positionX="750" positionY="200"/>
+<Connection from="and" to="5/git" with="op2"/>
+<Connection from="5/git" to="biz" with="ARG0"/>
+<Word name="4/kaba" positionX="750" positionY="300"/>
+<Connection from="5/git" to="4/kaba" with="ARG1"/>
+<Word name="6/memnun 7/kal" positionX="850" positionY="200"/>
+<Connection from="and" to="6/memnun 7/kal" with="op3"/>
+<Connection from="6/memnun 7/kal" to="biz" with="ARG0"/>
+</Amr>

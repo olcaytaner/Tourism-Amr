@@ -1,0 +1,5 @@
+<Amr>
+<Word name="5/kötü:concession" positionX="750" positionY="100"/>
+<Word name="4/hizmet" positionX="650" positionY="200"/>
+<Connection from="5/kötü:concession" to="4/hizmet"/>
+</Amr>

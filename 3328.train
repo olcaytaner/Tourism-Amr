@@ -1,0 +1,49 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/iyi" positionX="650" positionY="200"/>
+<Connection from="and" to="5/iyi" with="op1"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="5/iyi" to="person"/>
+<Word name="name" positionX="450" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/RESTARURANTLAR" positionX="350" positionY="500"/>
+<Connection from="name" to="3/RESTARURANTLAR" with="op1"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="1/ala 2/carte" positionX="650" positionY="400"/>
+<Connection from="person" to="1/ala 2/carte"/>
+<Word name="4/çok" positionX="650" positionY="300"/>
+<Connection from="5/iyi" to="4/çok" with="degree"/>
+<Word name="20/ücretli" positionX="750" positionY="200"/>
+<Connection from="and" to="20/ücretli" with="op2"/>
+<Word name="16/fakat" positionX="650" positionY="300"/>
+<Connection from="20/ücretli" to="16/fakat"/>
+<Word name="17/içer" positionX="750" positionY="300"/>
+<Connection from="20/ücretli" to="17/içer"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="17/içer" to="o" with="poss"/>
+<Word name="19/seçenek" positionX="850" positionY="300"/>
+<Connection from="20/ücretli" to="19/seçenek"/>
+<Word name="18/bazı" positionX="750" positionY="400"/>
+<Connection from="19/seçenek" to="18/bazı"/>
+<Word name="15/ol" positionX="850" positionY="200"/>
+<Connection from="and" to="15/ol" with="op3"/>
+<Word name="7/sene" positionX="750" positionY="300"/>
+<Connection from="15/ol" to="7/sene" with="mod"/>
+<Word name="6/geçen" positionX="650" positionY="400"/>
+<Connection from="7/sene" to="6/geçen" with="mod"/>
+<Word name="10/iken" positionX="850" positionY="300"/>
+<Connection from="15/ol" to="10/iken" with="ARG0"/>
+<Word name="9/euro" positionX="750" positionY="400"/>
+<Connection from="10/iken" to="9/euro"/>
+<Word name="8/10" positionX="650" positionY="500"/>
+<Connection from="9/euro" to="8/10"/>
+<Word name="12/sene" positionX="950" positionY="300"/>
+<Connection from="15/ol" to="12/sene" with="ARG0"/>
+<Word name="11/bu" positionX="850" positionY="400"/>
+<Connection from="12/sene" to="11/bu" with="mod"/>
+<Word name="14/euro" positionX="1050" positionY="300"/>
+<Connection from="15/ol" to="14/euro" with="ARG0"/>
+<Word name="13/20" positionX="950" positionY="400"/>
+<Connection from="14/euro" to="13/20"/>
+</Amr>

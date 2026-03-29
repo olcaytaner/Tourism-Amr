@@ -1,0 +1,11 @@
+<Amr>
+<Word name="1/gör" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="1/gör" to="ben" with="ARG0"/>
+<Word name="2/kendi" positionX="750" positionY="200"/>
+<Connection from="1/gör" to="2/kendi" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/kendi" to="o" with="poss"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="1/gör" to="-" with="polarity"/>
+</Amr>

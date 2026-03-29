@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/temiz" positionX="750" positionY="100"/>
+<Word name="2/çok" positionX="650" positionY="200"/>
+<Connection from="3/temiz" to="2/çok" with="degree"/>
+<Word name="1/oda" positionX="750" positionY="200"/>
+<Connection from="3/temiz" to="1/oda" with="domain"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="1/oda" to="biz" with="poss"/>
+</Amr>

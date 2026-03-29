@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/yüksek" positionX="750" positionY="100"/>
+<Word name="2/hizmet" positionX="650" positionY="200"/>
+<Connection from="5/yüksek" to="2/hizmet"/>
+<Word name="1/al" positionX="550" positionY="300"/>
+<Connection from="2/hizmet" to="1/al"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/al" to="ben" with="poss"/>
+<Word name="3/göre" positionX="650" positionY="300"/>
+<Connection from="2/hizmet" to="3/göre"/>
+<Word name="4/fiyat" positionX="750" positionY="200"/>
+<Connection from="5/yüksek" to="4/fiyat"/>
+</Amr>

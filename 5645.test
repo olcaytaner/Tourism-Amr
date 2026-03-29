@@ -1,0 +1,18 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/değerlendir" positionX="650" positionY="200"/>
+<Connection from="and" to="3/değerlendir" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="3/değerlendir" to="ben" with="ARG0"/>
+<Word name="2/iyi" positionX="650" positionY="300"/>
+<Connection from="3/değerlendir" to="2/iyi" with="manner"/>
+<Word name="1/çok" positionX="550" positionY="400"/>
+<Connection from="2/iyi" to="1/çok" with="degree"/>
+<Word name="5/puan 6/ver" positionX="750" positionY="200"/>
+<Connection from="and" to="5/puan 6/ver" with="op2"/>
+<Connection from="5/puan 6/ver" to="ben" with="ARG0"/>
+<Word name="score-quantity" positionX="750" positionY="300"/>
+<Connection from="5/puan 6/ver" to="score-quantity" with="ARG1"/>
+<Word name="4/100" positionX="650" positionY="400"/>
+<Connection from="score-quantity" to="4/100" with="quant"/>
+</Amr>

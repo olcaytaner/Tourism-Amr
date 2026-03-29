@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/tercih 4/et" positionX="750" positionY="100"/>
+<Word name="rate-entity" positionX="650" positionY="200"/>
+<Connection from="3/tercih 4/et" to="rate-entity" with="frequency"/>
+<Word name="2/sene" positionX="550" positionY="300"/>
+<Connection from="rate-entity" to="2/sene" with="unit"/>
+<Word name="1" positionX="650" positionY="300"/>
+<Connection from="rate-entity" to="1" with="quant"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="3/tercih 4/et" to="biz" with="ARG0"/>
+</Amr>

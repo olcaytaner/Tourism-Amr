@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/üst" positionX="750" positionY="100"/>
+<Word name="1/beklenti" positionX="650" positionY="200"/>
+<Connection from="2/üst" to="1/beklenti" with="poss"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="1/beklenti" to="ben" with="poss"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="2/üst" to="o" with="location-of"/>
+</Amr>

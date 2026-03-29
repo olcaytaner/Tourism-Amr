@@ -1,0 +1,19 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="8/yap" positionX="650" positionY="200"/>
+<Connection from="yap" to="8/yap"/>
+<Word name="1/misafir" positionX="550" positionY="300"/>
+<Connection from="8/yap" to="1/misafir" with="ARG0"/>
+<Word name="biz" positionX="450" positionY="400"/>
+<Connection from="1/misafir" to="biz" with="poss"/>
+<Word name="5/hal 6/ilk" positionX="650" positionY="300"/>
+<Connection from="8/yap" to="5/hal 6/ilk" with="mod"/>
+<Word name="4/grup" positionX="550" positionY="400"/>
+<Connection from="5/hal 6/ilk" to="4/grup" with="mod"/>
+<Word name="3/kişilik" positionX="450" positionY="500"/>
+<Connection from="4/grup" to="3/kişilik" with="mod"/>
+<Word name="2/40" positionX="350" positionY="600"/>
+<Connection from="3/kişilik" to="2/40"/>
+<Word name="7/kez" positionX="750" positionY="300"/>
+<Connection from="8/yap" to="7/kez" with="mod"/>
+</Amr>

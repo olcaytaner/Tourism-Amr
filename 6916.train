@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/pasif" positionX="750" positionY="100"/>
+<Word name="1/biraz" positionX="650" positionY="200"/>
+<Connection from="2/pasif" to="1/biraz" with="degree"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="2/pasif" to="o" with="domain"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="var" positionX="750" positionY="100"/>
+<Word name="3/niyet" positionX="650" positionY="200"/>
+<Connection from="var" to="3/niyet" with="ARG1"/>
+<Word name="2/iyi" positionX="550" positionY="300"/>
+<Connection from="3/niyet" to="2/iyi" with="mod"/>
+<Word name="onlar" positionX="750" positionY="200"/>
+<Connection from="var" to="onlar" with="ARG0"/>
+<Word name="1/çok" positionX="850" positionY="200"/>
+<Connection from="var" to="1/çok" with="degree"/>
+</Amr>

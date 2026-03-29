@@ -1,0 +1,60 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/gerek" positionX="650" positionY="200"/>
+<Connection from="and" to="5/gerek" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="5/gerek" to="o" with="ARG0"/>
+<Word name="1/sabahları" positionX="650" positionY="300"/>
+<Connection from="5/gerek" to="1/sabahları" with="ARG1"/>
+<Word name="4/kalk" positionX="750" positionY="300"/>
+<Connection from="5/gerek" to="4/kalk" with="ARG1"/>
+<Word name="siz" positionX="650" positionY="400"/>
+<Connection from="4/kalk" to="siz" with="ARG0"/>
+<Word name="3/erken" positionX="750" positionY="400"/>
+<Connection from="4/kalk" to="3/erken" with="manner"/>
+<Word name="2/çok" positionX="650" positionY="500"/>
+<Connection from="3/erken" to="2/çok" with="degree"/>
+<Word name="9/kalk" positionX="750" positionY="200"/>
+<Connection from="and" to="9/kalk" with="op2"/>
+<Word name="6/ben" positionX="650" positionY="300"/>
+<Connection from="9/kalk" to="6/ben" with="ARG0"/>
+<Word name="8/yedi" positionX="750" positionY="300"/>
+<Connection from="9/kalk" to="8/yedi"/>
+<Word name="7/sabah" positionX="650" positionY="400"/>
+<Connection from="8/yedi" to="7/sabah" with="mod"/>
+<Word name="14/bul" positionX="850" positionY="200"/>
+<Connection from="and" to="14/bul" with="op3"/>
+<Word name="10/ki" positionX="750" positionY="300"/>
+<Connection from="14/bul" to="10/ki"/>
+<Word name="12/yer" positionX="850" positionY="300"/>
+<Connection from="14/bul" to="12/yer" with="ARG1"/>
+<Word name="11/iste" positionX="750" positionY="400"/>
+<Connection from="12/yer" to="11/iste"/>
+<Word name="ben" positionX="650" positionY="500"/>
+<Connection from="11/iste" to="ben" with="poss"/>
+<Word name="13/şezlong" positionX="950" positionY="300"/>
+<Connection from="14/bul" to="13/şezlong" with="ARG1"/>
+<Word name="18/yaşa" positionX="950" positionY="200"/>
+<Connection from="and" to="18/yaşa" with="op4"/>
+<Word name="biz" positionX="850" positionY="300"/>
+<Connection from="18/yaşa" to="biz" with="ARG0"/>
+<Word name="16/gün" positionX="950" positionY="300"/>
+<Connection from="18/yaşa" to="16/gün"/>
+<Word name="15/ilk" positionX="850" positionY="400"/>
+<Connection from="16/gün" to="15/ilk" with="mod"/>
+<Word name="17/şok" positionX="1050" positionY="300"/>
+<Connection from="18/yaşa" to="17/şok" with="ARG1"/>
+<Word name="23/bırak" positionX="1050" positionY="200"/>
+<Connection from="and" to="23/bırak" with="op5"/>
+<Connection from="23/bırak" to="o" with="ARG0"/>
+<Word name="mümkün" positionX="1050" positionY="300"/>
+<Connection from="23/bırak" to="mümkün"/>
+<Word name="20/7" positionX="1150" positionY="300"/>
+<Connection from="23/bırak" to="20/7"/>
+<Word name="19/sabah" positionX="1050" positionY="400"/>
+<Connection from="20/7" to="19/sabah" with="mod"/>
+<Word name="21/şezlong" positionX="1250" positionY="300"/>
+<Connection from="23/bırak" to="21/şezlong"/>
+<Word name="22/havlu" positionX="1350" positionY="300"/>
+<Connection from="23/bırak" to="22/havlu" with="ARG1"/>
+</Amr>

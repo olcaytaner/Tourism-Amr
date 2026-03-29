@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/mevcut" positionX="750" positionY="100"/>
+<Word name="2/kayıt" positionX="650" positionY="200"/>
+<Connection from="5/mevcut" to="2/kayıt" with="domain"/>
+<Word name="1/misafir" positionX="550" positionY="300"/>
+<Connection from="2/kayıt" to="1/misafir" with="poss"/>
+<Word name="4/ilişki" positionX="750" positionY="200"/>
+<Connection from="5/mevcut" to="4/ilişki" with="location"/>
+<Word name="3/müşteri" positionX="650" positionY="300"/>
+<Connection from="4/ilişki" to="3/müşteri" with="mod"/>
+</Amr>

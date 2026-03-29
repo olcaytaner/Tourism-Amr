@@ -1,0 +1,15 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="2/yokuş" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="2/yokuş" with="ARG1"/>
+<Word name="1/hafif" positionX="550" positionY="300"/>
+<Connection from="2/yokuş" to="1/hafif" with="degree"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/yokuş" to="o" with="domain"/>
+<Word name="6/harika" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="6/harika" with="ARG2"/>
+<Word name="5/manzara" positionX="650" positionY="300"/>
+<Connection from="6/harika" to="5/manzara" with="domain"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="5/manzara" to="o" with="poss"/>
+</Amr>

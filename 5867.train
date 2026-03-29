@@ -1,0 +1,31 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="11/sonlan" positionX="650" positionY="200"/>
+<Connection from="yap" to="11/sonlan"/>
+<Word name="1/misafir" positionX="550" positionY="300"/>
+<Connection from="11/sonlan" to="1/misafir" with="ARG0"/>
+<Word name="biz" positionX="450" positionY="400"/>
+<Connection from="1/misafir" to="biz" with="poss"/>
+<Word name="9/belirt" positionX="650" positionY="300"/>
+<Connection from="11/sonlan" to="9/belirt" with="manner"/>
+<Word name="8/yap" positionX="550" positionY="400"/>
+<Connection from="9/belirt" to="8/yap" with="ARG1"/>
+<Word name="o" positionX="450" positionY="500"/>
+<Connection from="8/yap" to="o" with="ARG0"/>
+<Connection from="8/yap" to="o" with="poss"/>
+<Word name="2/kendi" positionX="650" positionY="500"/>
+<Connection from="8/yap" to="2/kendi" with="instrument"/>
+<Word name="4/önce" positionX="750" positionY="500"/>
+<Connection from="8/yap" to="4/önce" with="manner"/>
+<Word name="3/daha" positionX="650" positionY="600"/>
+<Connection from="4/önce" to="3/daha" with="manner"/>
+<Word name="7/çalış" positionX="850" positionY="500"/>
+<Connection from="8/yap" to="7/çalış" with="ARG1"/>
+<Connection from="7/çalış" to="o" with="ARG0"/>
+<Word name="6/anket" positionX="850" positionY="600"/>
+<Connection from="7/çalış" to="6/anket" with="mod"/>
+<Word name="5/bu" positionX="750" positionY="700"/>
+<Connection from="6/anket" to="5/bu"/>
+<Word name="10/görüşme" positionX="750" positionY="300"/>
+<Connection from="11/sonlan" to="10/görüşme" with="ARG1"/>
+</Amr>

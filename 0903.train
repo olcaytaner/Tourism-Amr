@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/müthiş" positionX="750" positionY="100"/>
+<Word name="3/yemek" positionX="650" positionY="200"/>
+<Connection from="4/müthiş" to="3/yemek" with="domain"/>
+<Word name="2/sebze" positionX="550" positionY="300"/>
+<Connection from="3/yemek" to="2/sebze" with="mod"/>
+<Word name="1/özellikle" positionX="750" positionY="200"/>
+<Connection from="4/müthiş" to="1/özellikle" with="degree"/>
+</Amr>

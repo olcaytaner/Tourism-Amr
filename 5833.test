@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/kalite" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="4/kalite" to="and" with="mod"/>
+<Word name="1/servis" positionX="550" positionY="300"/>
+<Connection from="and" to="1/servis" with="op1"/>
+<Word name="3/hizmet" positionX="650" positionY="300"/>
+<Connection from="and" to="3/hizmet" with="op2"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/ol" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="5/ol" to="-" with="polarity"/>
+<Word name="4/konaklama" positionX="750" positionY="200"/>
+<Connection from="5/ol" to="4/konaklama" with="ARG0"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="4/konaklama" to="ben" with="poss"/>
+<Word name="1/ben" positionX="750" positionY="300"/>
+<Connection from="4/konaklama" to="1/ben" with="mod"/>
+<Word name="2/öyle" positionX="850" positionY="300"/>
+<Connection from="4/konaklama" to="2/öyle" with="mod"/>
+</Amr>

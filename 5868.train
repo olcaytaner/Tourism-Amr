@@ -1,0 +1,9 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="1/yararlan" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="1/yararlan" with="ARG1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="1/yararlan" to="biz" with="ARG0"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="1/yararlan" to="-" with="polarity"/>
+</Amr>

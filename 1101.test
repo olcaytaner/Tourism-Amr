@@ -1,0 +1,10 @@
+<Amr>
+<Word name="3/kalite" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/kalite" to="o" with="poss"/>
+<Word name="1/ücret" positionX="750" positionY="200"/>
+<Connection from="3/kalite" to="1/ücret"/>
+<Connection from="1/ücret" to="o" with="poss"/>
+<Word name="2/göre" positionX="750" positionY="300"/>
+<Connection from="1/ücret" to="2/göre"/>
+</Amr>

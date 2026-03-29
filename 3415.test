@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/gel" positionX="750" positionY="100"/>
+<Word name="2/bilgi" positionX="650" positionY="200"/>
+<Connection from="5/gel" to="2/bilgi" with="cause"/>
+<Word name="1/detaylı" positionX="550" positionY="300"/>
+<Connection from="2/bilgi" to="1/detaylı" with="mod"/>
+<Word name="4/ofis" positionX="750" positionY="200"/>
+<Connection from="5/gel" to="4/ofis" with="destination"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="5/gel" to="o" with="ARG0"/>
+</Amr>

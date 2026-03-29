@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/oda" positionX="750" positionY="100"/>
+<Word name="2/seviye" positionX="650" positionY="200"/>
+<Connection from="4/oda" to="2/seviye" with="mod"/>
+<Word name="1/orta" positionX="550" positionY="300"/>
+<Connection from="2/seviye" to="1/orta" with="degree"/>
+</Amr>

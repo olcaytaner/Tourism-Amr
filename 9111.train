@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/beğen" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="2/beğen" to="biz" with="ARG0"/>
+<Word name="1/çok" positionX="750" positionY="200"/>
+<Connection from="2/beğen" to="1/çok" with="degree"/>
+</Amr>

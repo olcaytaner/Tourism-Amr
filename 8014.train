@@ -1,0 +1,17 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="6/değiş" positionX="650" positionY="200"/>
+<Connection from="yap" to="6/değiş"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="6/değiş" to="o" with="ARG0"/>
+<Word name="2/çarşaf" positionX="650" positionY="300"/>
+<Connection from="6/değiş" to="2/çarşaf"/>
+<Word name="1/havlu" positionX="550" positionY="400"/>
+<Connection from="2/çarşaf" to="1/havlu" with="mod"/>
+<Word name="5/bir" positionX="750" positionY="300"/>
+<Connection from="6/değiş" to="5/bir" with="manner"/>
+<Word name="4/günde" positionX="650" positionY="400"/>
+<Connection from="5/bir" to="4/günde" with="manner"/>
+<Word name="3/3" positionX="550" positionY="500"/>
+<Connection from="4/günde" to="3/3"/>
+</Amr>

@@ -1,0 +1,16 @@
+<Amr>
+<Word name="4/belirt" positionX="750" positionY="100"/>
+<Word name="thing" positionX="650" positionY="200"/>
+<Connection from="4/belirt" to="thing" with="ARG1"/>
+<Word name="3/düşün" positionX="550" positionY="300"/>
+<Connection from="thing" to="3/düşün" with="ARG1-of"/>
+<Word name="-polarity" positionX="450" positionY="400"/>
+<Connection from="3/düşün" to="-polarity"/>
+<Word name="onlar" positionX="550" positionY="400"/>
+<Connection from="3/düşün" to="onlar" with="ARG0"/>
+<Word name="2/an" positionX="650" positionY="400"/>
+<Connection from="3/düşün" to="2/an" with="time"/>
+<Word name="1/şu" positionX="550" positionY="500"/>
+<Connection from="2/an" to="1/şu" with="mod"/>
+<Connection from="4/belirt" to="onlar" with="ARG0"/>
+</Amr>

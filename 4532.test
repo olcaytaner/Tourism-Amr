@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/bakanlık" positionX="750" positionY="100"/>
+<Word name="1/çevre" positionX="650" positionY="200"/>
+<Connection from="4/bakanlık" to="1/çevre" with="mod"/>
+<Word name="3/şehircilik" positionX="550" positionY="300"/>
+<Connection from="1/çevre" to="3/şehircilik"/>
+</Amr>

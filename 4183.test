@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/gör" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="4/gör" to="and" with="prep-while"/>
+<Word name="1/gir" positionX="550" positionY="300"/>
+<Connection from="and" to="1/gir" with="op1"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/gir" to="ben" with="ARG0"/>
+<Word name="3/çık" positionX="650" positionY="300"/>
+<Connection from="and" to="3/çık" with="op2"/>
+<Connection from="3/çık" to="ben" with="ARG0"/>
+<Connection from="4/gör" to="ben" with="ARG0"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/aksa" positionX="750" positionY="100"/>
+<Word name="1/hizmet" positionX="650" positionY="200"/>
+<Connection from="3/aksa" to="1/hizmet" with="ARG0"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/hizmet" to="o" with="poss"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="3/aksa" to="-" with="polarity"/>
+</Amr>

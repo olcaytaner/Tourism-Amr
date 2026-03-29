@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/ol" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/ol" to="ben" with="ARG0"/>
+<Word name="1/öğretmen" positionX="750" positionY="200"/>
+<Connection from="5/ol" to="1/öğretmen"/>
+<Word name="2/ol" positionX="650" positionY="300"/>
+<Connection from="1/öğretmen" to="2/ol"/>
+<Word name="4/indirim" positionX="850" positionY="200"/>
+<Connection from="5/ol" to="4/indirim" with="ARG0"/>
+</Amr>

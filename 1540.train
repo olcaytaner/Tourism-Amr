@@ -1,0 +1,17 @@
+<Amr>
+<Word name="gerek" positionX="750" positionY="100"/>
+<Word name="9/yap" positionX="650" positionY="200"/>
+<Connection from="gerek" to="9/yap" with="ARG1"/>
+<Word name="8/şey" positionX="550" positionY="300"/>
+<Connection from="9/yap" to="8/şey" with="ARG1"/>
+<Word name="or" positionX="450" positionY="400"/>
+<Connection from="8/şey" to="or" with="example"/>
+<Word name="2/branda" positionX="350" positionY="500"/>
+<Connection from="or" to="2/branda" with="op1"/>
+<Word name="5/merdiven" positionX="450" positionY="500"/>
+<Connection from="or" to="5/merdiven" with="op2"/>
+<Word name="4/yürü" positionX="350" positionY="600"/>
+<Connection from="5/merdiven" to="4/yürü" with="ARG0-of"/>
+<Word name="1/üstüne" positionX="650" positionY="300"/>
+<Connection from="9/yap" to="1/üstüne"/>
+</Amr>

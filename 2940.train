@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/belirt" positionX="750" positionY="100"/>
+<Word name="5/yap" positionX="650" positionY="200"/>
+<Connection from="6/belirt" to="5/yap" with="ARG1"/>
+<Word name="4/görüşme" positionX="550" positionY="300"/>
+<Connection from="5/yap" to="4/görüşme" with="ARG1"/>
+<Word name="3/gel" positionX="650" positionY="300"/>
+<Connection from="5/yap" to="3/gel" with="prep-by"/>
+<Word name="2/acente" positionX="550" positionY="400"/>
+<Connection from="3/gel" to="2/acente" with="destination"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="3/gel" to="o" with="ARG0"/>
+<Word name="1/misafir" positionX="750" positionY="200"/>
+<Connection from="6/belirt" to="1/misafir" with="ARG0"/>
+</Amr>

@@ -1,0 +1,25 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="facility" positionX="650" positionY="200"/>
+<Connection from="and" to="facility" with="op1"/>
+<Word name="name" positionX="550" positionY="300"/>
+<Connection from="facility" to="name" with="name"/>
+<Word name="1/bodrum " positionX="450" positionY="400"/>
+<Connection from="name" to="1/bodrum " with="op1"/>
+<Word name="2/park" positionX="550" positionY="400"/>
+<Connection from="name" to="2/park" with="op2"/>
+<Word name="3/resort" positionX="650" positionY="400"/>
+<Connection from="name" to="3/resort" with="op3"/>
+<Word name="4/hotel" positionX="750" positionY="400"/>
+<Connection from="name" to="4/hotel" with="op4"/>
+<Word name="8/gel" positionX="750" positionY="200"/>
+<Connection from="and" to="8/gel" with="op2"/>
+<Word name="6/tavsiye" positionX="650" positionY="300"/>
+<Connection from="8/gel" to="6/tavsiye" with="cause"/>
+<Word name="5/arkadaş" positionX="550" positionY="400"/>
+<Connection from="6/tavsiye" to="5/arkadaş" with="poss"/>
+<Word name="ben" positionX="450" positionY="500"/>
+<Connection from="5/arkadaş" to="ben" with="poss"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="8/gel" to="ben" with="ARG0"/>
+</Amr>

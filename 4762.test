@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/ucuz" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="1/ucuz" to="o" with="domain"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="1/ucuz" to="-" with="polarity"/>
+</Amr>

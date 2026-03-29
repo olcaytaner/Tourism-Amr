@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/ara" positionX="750" positionY="100"/>
+<Word name="1/telefon" positionX="650" positionY="200"/>
+<Connection from="3/ara" to="1/telefon" with="medium"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/ara" to="ben" with="ARG1"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="10/yer" positionX="750" positionY="100"/>
+<Word name="6/iste" positionX="650" positionY="200"/>
+<Connection from="10/yer" to="6/iste" with="condition"/>
+<Word name="4/tat 5/çık" positionX="550" positionY="300"/>
+<Connection from="6/iste" to="4/tat 5/çık" with="ARG1"/>
+<Word name="and" positionX="450" positionY="400"/>
+<Connection from="4/tat 5/çık" to="and" with="poss"/>
+<Word name="1/deniz" positionX="350" positionY="500"/>
+<Connection from="and" to="1/deniz" with="op1"/>
+<Word name="3/güneş" positionX="450" positionY="500"/>
+<Connection from="and" to="3/güneş" with="op2"/>
+<Word name="7/tercih 8/et" positionX="750" positionY="200"/>
+<Connection from="10/yer" to="7/tercih 8/et" with="ARG1-of"/>
+</Amr>

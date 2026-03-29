@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/muhteşem" positionX="750" positionY="100"/>
+<Word name="2/kelime" positionX="650" positionY="200"/>
+<Connection from="3/muhteşem" to="2/kelime" with="mod"/>
+<Word name="1/tek" positionX="550" positionY="300"/>
+<Connection from="2/kelime" to="1/tek" with="mod"/>
+</Amr>

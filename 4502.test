@@ -1,0 +1,20 @@
+<Amr>
+<Word name="9/bırak" positionX="750" positionY="100"/>
+<Word name="5/ara" positionX="650" positionY="200"/>
+<Connection from="9/bırak" to="5/ara" with="cause"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="5/ara" to="o" with="ARG0"/>
+<Connection from="5/ara" to="o" with="poss"/>
+<Word name="1/bugün" positionX="750" positionY="300"/>
+<Connection from="5/ara" to="1/bugün" with="manner"/>
+<Word name="3/yetkili" positionX="850" positionY="300"/>
+<Connection from="5/ara" to="3/yetkili"/>
+<Word name="4/ben" positionX="950" positionY="300"/>
+<Connection from="5/ara" to="4/ben"/>
+<Word name="7/dün" positionX="750" positionY="200"/>
+<Connection from="9/bırak" to="7/dün" with="mod"/>
+<Word name="8/kart" positionX="850" positionY="200"/>
+<Connection from="9/bırak" to="8/kart" with="ARG1"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="8/kart" to="ben" with="poss"/>
+</Amr>

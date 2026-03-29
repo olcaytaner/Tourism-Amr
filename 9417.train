@@ -1,0 +1,12 @@
+<Amr>
+<Word name="3/sağlık" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="3/sağlık" to="and" with="ARG1"/>
+<Word name="1/el" positionX="550" positionY="300"/>
+<Connection from="and" to="1/el" with="op1"/>
+<Word name="siz" positionX="450" positionY="400"/>
+<Connection from="1/el" to="siz" with="poss"/>
+<Word name="2/emek" positionX="650" positionY="300"/>
+<Connection from="and" to="2/emek" with="op2"/>
+<Connection from="2/emek" to="siz" with="poss"/>
+</Amr>

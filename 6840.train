@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/alt:location" positionX="750" positionY="100"/>
+<Word name="1/kalite" positionX="650" positionY="200"/>
+<Connection from="3/alt:location" to="1/kalite"/>
+<Word name="2/beklenti" positionX="750" positionY="200"/>
+<Connection from="3/alt:location" to="2/beklenti" with="mod"/>
+</Amr>

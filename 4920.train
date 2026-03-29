@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/dolayı" positionX="750" positionY="100"/>
+<Word name="4/ol" positionX="650" positionY="200"/>
+<Connection from="5/dolayı" to="4/ol" with="mod"/>
+<Word name="2/kalite" positionX="550" positionY="300"/>
+<Connection from="4/ol" to="2/kalite" with="mod"/>
+<Word name="1/hizmet" positionX="450" positionY="400"/>
+<Connection from="2/kalite" to="1/hizmet" with="mod"/>
+<Word name="3/kötü" positionX="650" positionY="300"/>
+<Connection from="4/ol" to="3/kötü" with="mod"/>
+</Amr>

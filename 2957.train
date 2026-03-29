@@ -1,0 +1,13 @@
+<Amr>
+<Word name="düşün" positionX="750" positionY="100"/>
+<Word name="4/güzel" positionX="650" positionY="200"/>
+<Connection from="düşün" to="4/güzel" with="ARG1"/>
+<Word name="1/oda" positionX="550" positionY="300"/>
+<Connection from="4/güzel" to="1/oda" with="domain"/>
+<Word name="3/derece" positionX="650" positionY="300"/>
+<Connection from="4/güzel" to="3/derece" with="degree"/>
+<Word name="2/son" positionX="550" positionY="400"/>
+<Connection from="3/derece" to="2/son" with="degree"/>
+<Word name="5/ben" positionX="750" positionY="200"/>
+<Connection from="düşün" to="5/ben" with="ARG0"/>
+</Amr>

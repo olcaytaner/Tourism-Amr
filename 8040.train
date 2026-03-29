@@ -1,0 +1,31 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="12/ol" positionX="650" positionY="200"/>
+<Connection from="and" to="12/ol" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="12/ol" to="-" with="polarity"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="12/ol" to="o" with="ARG0"/>
+<Connection from="12/ol" to="and"/>
+<Word name="9/içecek" positionX="650" positionY="400"/>
+<Connection from="and" to="9/içecek" with="instrument"/>
+<Word name="8/yerli" positionX="550" positionY="500"/>
+<Connection from="9/içecek" to="8/yerli" with="manner"/>
+<Word name="4/gazoz" positionX="750" positionY="400"/>
+<Connection from="and" to="4/gazoz" with="op2"/>
+<Word name="3/kola" positionX="650" positionY="500"/>
+<Connection from="4/gazoz" to="3/kola" with="mod"/>
+<Word name="1/bir" positionX="550" positionY="600"/>
+<Connection from="3/kola" to="1/bir" with="mod"/>
+<Word name="2/bardak" positionX="650" positionY="600"/>
+<Connection from="3/kola" to="2/bardak" with="mod"/>
+<Word name="10/işletme" positionX="850" positionY="300"/>
+<Connection from="12/ol" to="10/işletme"/>
+<Word name="11/zengin" positionX="950" positionY="300"/>
+<Connection from="12/ol" to="11/zengin" with="mod"/>
+<Word name="16/durum" positionX="750" positionY="200"/>
+<Connection from="and" to="16/durum" with="op2"/>
+<Word name="14/hoş" positionX="650" positionY="300"/>
+<Connection from="16/durum" to="14/hoş" with="mod"/>
+<Connection from="16/durum" to="-" with="polarity"/>
+</Amr>

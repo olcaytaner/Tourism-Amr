@@ -1,0 +1,13 @@
+<Amr>
+<Word name="3/gör" positionX="750" positionY="100"/>
+<Word name="2/hiç" positionX="650" positionY="200"/>
+<Connection from="3/gör" to="2/hiç" with="degree"/>
+<Word name="1/kendi" positionX="750" positionY="200"/>
+<Connection from="3/gör" to="1/kendi" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="1/kendi" to="o" with="poss"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="3/gör" to="ben" with="ARG0"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="3/gör" to="-" with="polarity"/>
+</Amr>

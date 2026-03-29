@@ -1,0 +1,43 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="10/yok" positionX="650" positionY="200"/>
+<Connection from="and" to="10/yok" with="op1"/>
+<Word name="date-entity" positionX="550" positionY="300"/>
+<Connection from="10/yok" to="date-entity" with="time"/>
+<Word name="2/11" positionX="450" positionY="400"/>
+<Connection from="date-entity" to="2/11" with="time"/>
+<Word name="8/yer" positionX="650" positionY="300"/>
+<Connection from="10/yok" to="8/yer" with="ARG1"/>
+<Word name="mümkün" positionX="550" positionY="400"/>
+<Connection from="8/yer" to="mümkün" with="ARG1-of"/>
+<Word name="6/otur" positionX="450" positionY="500"/>
+<Connection from="mümkün" to="6/otur" with="ARG1"/>
+<Word name="4/hayat 5/boy" positionX="350" positionY="600"/>
+<Connection from="6/otur" to="4/hayat 5/boy" with="duration"/>
+<Word name="sen" positionX="450" positionY="600"/>
+<Connection from="6/otur" to="sen" with="ARG0"/>
+<Word name="ol" positionX="750" positionY="200"/>
+<Connection from="and" to="ol" with="op2"/>
+<Word name="11/kampanya" positionX="650" positionY="300"/>
+<Connection from="ol" to="11/kampanya" with="ARG0"/>
+<Connection from="ol" to="date-entity" with="time"/>
+<Word name="13/gündüz" positionX="650" positionY="400"/>
+<Connection from="date-entity" to="13/gündüz" with="time"/>
+<Word name="mümkün" positionX="850" positionY="200"/>
+<Connection from="and" to="mümkün" with="op3"/>
+<Word name="18/otur" positionX="750" positionY="300"/>
+<Connection from="mümkün" to="18/otur" with="ARG1"/>
+<Word name="16/şezlong" positionX="650" positionY="400"/>
+<Connection from="18/otur" to="16/şezlong" with="location"/>
+<Connection from="16/şezlong" to="mümkün" with="ARG1-of"/>
+<Word name="15/bul" positionX="450" positionY="600"/>
+<Connection from="mümkün" to="15/bul" with="ARG1"/>
+<Word name="14/boş" positionX="350" positionY="700"/>
+<Connection from="15/bul" to="14/boş" with="manner"/>
+<Connection from="15/bul" to="sen" with="ARG0"/>
+<Word name="-" positionX="550" positionY="600"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+<Word name="17/iste" positionX="750" positionY="400"/>
+<Connection from="18/otur" to="17/iste" with="condition"/>
+<Connection from="17/iste" to="sen" with="ARG0"/>
+</Amr>

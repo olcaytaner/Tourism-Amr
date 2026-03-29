@@ -1,0 +1,52 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="9/güzel" positionX="650" positionY="200"/>
+<Connection from="and" to="9/güzel" with="op1"/>
+<Word name="1/otel" positionX="550" positionY="300"/>
+<Connection from="9/güzel" to="1/otel"/>
+<Connection from="9/güzel" to="and"/>
+<Word name="6/pist" positionX="550" positionY="400"/>
+<Connection from="and" to="6/pist" with="op1"/>
+<Word name="5/kayak" positionX="450" positionY="500"/>
+<Connection from="6/pist" to="5/kayak" with="mod"/>
+<Word name="7/ol" positionX="550" positionY="500"/>
+<Connection from="6/pist" to="7/ol"/>
+<Word name="2/konum" positionX="650" positionY="400"/>
+<Connection from="and" to="2/konum" with="op2"/>
+<Word name="3/ol" positionX="550" positionY="500"/>
+<Connection from="2/konum" to="3/ol"/>
+<Word name="8/çok" positionX="750" positionY="300"/>
+<Connection from="9/güzel" to="8/çok" with="degree"/>
+<Word name="13/var" positionX="750" positionY="200"/>
+<Connection from="and" to="13/var" with="op2"/>
+<Word name="11/yer" positionX="650" positionY="300"/>
+<Connection from="13/var" to="11/yer" with="mod"/>
+<Word name="10/her" positionX="550" positionY="400"/>
+<Connection from="11/yer" to="10/her"/>
+<Word name="12/lift" positionX="750" positionY="300"/>
+<Connection from="13/var" to="12/lift"/>
+<Word name="18/inşa 19/et" positionX="850" positionY="200"/>
+<Connection from="and" to="18/inşa 19/et" with="op3"/>
+<Word name="onlar" positionX="750" positionY="300"/>
+<Connection from="18/inşa 19/et" to="onlar" with="ARG0"/>
+<Word name="17/pis" positionX="850" positionY="300"/>
+<Connection from="18/inşa 19/et" to="17/pis" with="ARG1"/>
+<Word name="14/güzel" positionX="750" positionY="400"/>
+<Connection from="17/pis" to="14/güzel" with="mod"/>
+<Word name="16/kayak" positionX="850" positionY="400"/>
+<Connection from="17/pis" to="16/kayak" with="mod"/>
+<Word name="25/güzel" positionX="950" positionY="200"/>
+<Connection from="and" to="25/güzel" with="op4"/>
+<Word name="20/genel" positionX="850" positionY="300"/>
+<Connection from="25/güzel" to="20/genel"/>
+<Word name="21/ol" positionX="750" positionY="400"/>
+<Connection from="20/genel" to="21/ol"/>
+<Word name="23/kalite" positionX="950" positionY="300"/>
+<Connection from="25/güzel" to="23/kalite"/>
+<Word name="22/otel" positionX="850" positionY="400"/>
+<Connection from="23/kalite" to="22/otel" with="mod"/>
+<Word name="24/de" positionX="950" positionY="400"/>
+<Connection from="23/kalite" to="24/de"/>
+<Word name="26/memnun" positionX="1050" positionY="200"/>
+<Connection from="and" to="26/memnun" with="op5"/>
+</Amr>

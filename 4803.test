@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/say" positionX="750" positionY="100"/>
+<Word name="1/memnun 2/kal" positionX="650" positionY="200"/>
+<Connection from="3/say" to="1/memnun 2/kal" with="ARG0"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="1/memnun 2/kal" to="biz" with="ARG0"/>
+</Amr>

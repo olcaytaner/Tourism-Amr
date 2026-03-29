@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/ortam" positionX="750" positionY="100"/>
+<Word name="1/sıcak" positionX="650" positionY="200"/>
+<Connection from="4/ortam" to="1/sıcak" with="mod"/>
+<Word name="2/samimi" positionX="750" positionY="200"/>
+<Connection from="4/ortam" to="2/samimi" with="mod"/>
+</Amr>

@@ -1,0 +1,14 @@
+<Amr>
+<Word name="4/süper" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="4/süper" to="and" with="domain"/>
+<Word name="1/plaj" positionX="550" positionY="300"/>
+<Connection from="and" to="1/plaj" with="op1"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="1/plaj" to="o" with="poss"/>
+<Word name="2/havuz" positionX="650" positionY="300"/>
+<Connection from="and" to="2/havuz" with="op2"/>
+<Connection from="2/havuz" to="o" with="poss"/>
+<Word name="3/aktivite" positionX="750" positionY="300"/>
+<Connection from="and" to="3/aktivite" with="op3"/>
+</Amr>

@@ -1,0 +1,38 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="11/iste" positionX="650" positionY="200"/>
+<Connection from="and" to="11/iste" with="op1"/>
+<Word name="10/al" positionX="550" positionY="300"/>
+<Connection from="11/iste" to="10/al" with="ARG1"/>
+<Word name="9/bilgi" positionX="450" positionY="400"/>
+<Connection from="10/al" to="9/bilgi" with="ARG1"/>
+<Word name="6/tur" positionX="350" positionY="500"/>
+<Connection from="9/bilgi" to="6/tur" with="topic"/>
+<Word name="continent" positionX="250" positionY="600"/>
+<Connection from="6/tur" to="continent" with="mod"/>
+<Word name="name" positionX="150" positionY="700"/>
+<Connection from="continent" to="name" with="name"/>
+<Word name="5/avrupa" positionX="50" positionY="800"/>
+<Connection from="name" to="5/avrupa" with="op1"/>
+<Word name="avrupa" positionX="250" positionY="700"/>
+<Connection from="continent" to="avrupa" with="wiki"/>
+<Word name="mümkün" positionX="350" positionY="600"/>
+<Connection from="6/tur" to="mümkün" with="ARG1-of"/>
+<Word name="4/git" positionX="250" positionY="700"/>
+<Connection from="mümkün" to="4/git" with="ARG1"/>
+<Word name="3/sonra" positionX="150" positionY="800"/>
+<Connection from="4/git" to="3/sonra" with="time"/>
+<Word name="2/bayram" positionX="50" positionY="900"/>
+<Connection from="3/sonra" to="2/bayram" with="ARG1"/>
+<Word name="1/ramazan" positionX="150" positionY="900"/>
+<Connection from="3/sonra" to="1/ramazan" with="ARG1"/>
+<Word name="biz" positionX="250" positionY="800"/>
+<Connection from="4/git" to="biz" with="ARG0"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="11/iste" to="ben" with="ARG0"/>
+<Word name="12/teşekkür 13/et" positionX="750" positionY="200"/>
+<Connection from="and" to="12/teşekkür 13/et" with="op2"/>
+<Word name="14/siz" positionX="650" positionY="300"/>
+<Connection from="12/teşekkür 13/et" to="14/siz" with="ARG1"/>
+<Connection from="12/teşekkür 13/et" to="ben" with="ARG0"/>
+</Amr>

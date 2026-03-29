@@ -1,0 +1,18 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/puan 4/ver" positionX="650" positionY="200"/>
+<Connection from="and" to="3/puan 4/ver" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="3/puan 4/ver" to="ben" with="ARG0"/>
+<Word name="2/fiyat" positionX="650" positionY="300"/>
+<Connection from="3/puan 4/ver" to="2/fiyat" with="ARG1"/>
+<Word name="1/çok" positionX="550" positionY="400"/>
+<Connection from="2/fiyat" to="1/çok" with="degree"/>
+<Word name="6/gel" positionX="750" positionY="200"/>
+<Connection from="and" to="6/gel" with="op2"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="6/gel" to="-" with="polarity"/>
+<Word name="5/fatura" positionX="750" positionY="300"/>
+<Connection from="6/gel" to="5/fatura" with="ARG0"/>
+<Connection from="5/fatura" to="ben" with="poss"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/sebep:cause" positionX="750" positionY="100"/>
+<Word name="1/belirt" positionX="650" positionY="200"/>
+<Connection from="2/sebep:cause" to="1/belirt"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="1/belirt" to="ben" with="poss"/>
+</Amr>

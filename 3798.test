@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/olumlu" positionX="750" positionY="100"/>
+<Word name="1/gayet" positionX="650" positionY="200"/>
+<Connection from="2/olumlu" to="1/gayet" with="degree"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="2/olumlu" to="o" with="domain"/>
+</Amr>

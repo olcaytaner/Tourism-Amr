@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/yap" positionX="750" positionY="100"/>
+<Word name="2/kardeş" positionX="650" positionY="200"/>
+<Connection from="3/yap" to="2/kardeş" with="ARG0"/>
+<Word name="1/kız" positionX="550" positionY="300"/>
+<Connection from="2/kardeş" to="1/kız" with="mod"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/kardeş" to="ben" with="poss"/>
+</Amr>

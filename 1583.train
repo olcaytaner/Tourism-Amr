@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/yok" positionX="750" positionY="100"/>
+<Word name="4/plan" positionX="650" positionY="200"/>
+<Connection from="5/yok" to="4/plan" with="ARG1"/>
+<Word name="3/tatil" positionX="550" positionY="300"/>
+<Connection from="4/plan" to="3/tatil" with="purpose"/>
+<Word name="1/henüz" positionX="750" positionY="200"/>
+<Connection from="5/yok" to="1/henüz" with="time"/>
+</Amr>

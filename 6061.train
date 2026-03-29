@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/iyi 4/ol" positionX="750" positionY="100"/>
+<Word name="1/rehber" positionX="650" positionY="200"/>
+<Connection from="3/iyi 4/ol" to="1/rehber" with="condition"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/iyi 4/ol" to="o" with="domain"/>
+</Amr>

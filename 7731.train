@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/ol" positionX="750" positionY="100"/>
+<Word name="1/servis" positionX="650" positionY="200"/>
+<Connection from="4/ol" to="1/servis" with="location"/>
+<Word name="3/aksa" positionX="750" positionY="200"/>
+<Connection from="4/ol" to="3/aksa" with="ARG0"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/aksa" to="o" with="ARG0"/>
+<Word name="2/biraz" positionX="750" positionY="300"/>
+<Connection from="3/aksa" to="2/biraz" with="mod"/>
+</Amr>

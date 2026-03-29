@@ -1,0 +1,61 @@
+<Amr>
+<Word name="22/teşekkür" positionX="750" positionY="100"/>
+<Word name="person" positionX="650" positionY="200"/>
+<Connection from="22/teşekkür" to="person"/>
+<Word name="name" positionX="550" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/pınar" positionX="450" positionY="400"/>
+<Connection from="name" to="3/pınar" with="op1"/>
+<Word name="4/kara" positionX="550" positionY="400"/>
+<Connection from="name" to="4/kara" with="op2"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="22/teşekkür" to="and"/>
+<Connection from="and" to="person" with="op1"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="16/batuhan" positionX="450" positionY="500"/>
+<Connection from="name" to="16/batuhan" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="15/aşçı" positionX="750" positionY="400"/>
+<Connection from="person" to="15/aşçı" with="mod"/>
+<Word name="yap" positionX="650" positionY="500"/>
+<Connection from="15/aşçı" to="yap"/>
+<Word name="14/piş" positionX="550" positionY="600"/>
+<Connection from="yap" to="14/piş"/>
+<Word name="11/restorant" positionX="450" positionY="700"/>
+<Connection from="14/piş" to="11/restorant" with="location"/>
+<Word name="10/ana" positionX="350" positionY="800"/>
+<Connection from="11/restorant" to="10/ana" with="mod"/>
+<Word name="12/balık" positionX="550" positionY="700"/>
+<Connection from="14/piş" to="12/balık"/>
+<Word name="o" positionX="450" positionY="800"/>
+<Connection from="12/balık" to="o" with="poss"/>
+<Word name="13/kıvam" positionX="650" positionY="700"/>
+<Connection from="14/piş" to="13/kıvam" with="mod"/>
+<Word name="20/kardeş" positionX="850" positionY="400"/>
+<Connection from="person" to="20/kardeş"/>
+<Word name="ben" positionX="750" positionY="500"/>
+<Connection from="20/kardeş" to="ben" with="poss"/>
+<Connection from="20/kardeş" to="person"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="19/ali" positionX="650" positionY="700"/>
+<Connection from="name" to="19/ali" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="18/garson" positionX="950" positionY="600"/>
+<Connection from="person" to="18/garson" with="mod"/>
+<Connection from="and" to="person" with="op2"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="9/erol" positionX="550" positionY="500"/>
+<Connection from="name" to="9/erol" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="8/barmen" positionX="850" positionY="400"/>
+<Connection from="person" to="8/barmen" with="mod"/>
+<Word name="7/ev" positionX="750" positionY="500"/>
+<Connection from="8/barmen" to="7/ev" with="mod"/>
+<Word name="6/göl" positionX="650" positionY="600"/>
+<Connection from="7/ev" to="6/göl" with="mod"/>
+<Connection from="person" to="and"/>
+<Word name="21/ayrıyeten" positionX="850" positionY="200"/>
+<Connection from="22/teşekkür" to="21/ayrıyeten" with="manner"/>
+</Amr>

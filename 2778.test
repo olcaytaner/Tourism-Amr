@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/ye" positionX="750" positionY="100"/>
+<Word name="2/şey" positionX="650" positionY="200"/>
+<Connection from="3/ye" to="2/şey" with="ARG0"/>
+<Word name="1/bir" positionX="550" positionY="300"/>
+<Connection from="2/şey" to="1/bir" with="mod"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="3/ye" to="-" with="polarity"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="3/ye" to="ben" with="ARG0"/>
+</Amr>

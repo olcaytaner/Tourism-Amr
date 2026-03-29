@@ -1,0 +1,7 @@
+<Amr>
+<Word name="5/yer 1/dinlen" positionX="750" positionY="100"/>
+<Word name="2/için" positionX="650" positionY="200"/>
+<Connection from="5/yer 1/dinlen" to="2/için"/>
+<Word name="3/güzel" positionX="750" positionY="200"/>
+<Connection from="5/yer 1/dinlen" to="3/güzel"/>
+</Amr>

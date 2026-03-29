@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/harika" positionX="750" positionY="100"/>
+<Word name="4/iç" positionX="650" positionY="200"/>
+<Connection from="5/harika" to="4/iç" with="domain"/>
+<Word name="1/kahve" positionX="550" positionY="300"/>
+<Connection from="4/iç" to="1/kahve" with="ARG1"/>
+<Word name="biz" biz:poss" positionX="650" positionY="300"/>
+<Connection from="4/iç" to="biz:ARG0 biz:poss"/>
+<Word name="3/sonra" positionX="750" positionY="200"/>
+<Connection from="5/harika" to="3/sonra"/>
+<Word name="2/deniz" positionX="650" positionY="300"/>
+<Connection from="3/sonra" to="2/deniz"/>
+</Amr>

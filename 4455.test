@@ -1,0 +1,30 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="9/gör" positionX="650" positionY="200"/>
+<Connection from="and" to="9/gör" with="op1"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="9/gör" to="onlar" with="ARG0"/>
+<Word name="7/üye" positionX="650" positionY="300"/>
+<Connection from="9/gör" to="7/üye"/>
+<Word name="3/çok" positionX="550" positionY="400"/>
+<Connection from="7/üye" to="3/çok" with="degree"/>
+<Word name="2/müşteri" positionX="450" positionY="500"/>
+<Connection from="3/çok" to="2/müşteri" with="mod"/>
+<Word name="5/takım" positionX="650" positionY="400"/>
+<Connection from="7/üye" to="5/takım" with="mod"/>
+<Word name="4/animasyon" positionX="550" positionY="500"/>
+<Connection from="5/takım" to="4/animasyon" with="mod"/>
+<Word name="8/ol" positionX="750" positionY="400"/>
+<Connection from="7/üye" to="8/ol" with="manner"/>
+<Word name="10/ben" positionX="750" positionY="300"/>
+<Connection from="9/gör" to="10/ben" with="ARG1"/>
+<Word name="12/inan" positionX="850" positionY="300"/>
+<Connection from="9/gör" to="12/inan"/>
+<Word name="siz" positionX="750" positionY="400"/>
+<Connection from="12/inan" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="850" positionY="400"/>
+<Connection from="12/inan" to="imperative" with="mode"/>
+<Word name="15/vakit 16/geçir" positionX="750" positionY="200"/>
+<Connection from="and" to="15/vakit 16/geçir" with="op2"/>
+<Connection from="15/vakit 16/geçir" to="and"/>
+</Amr>

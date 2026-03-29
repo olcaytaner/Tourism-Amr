@@ -1,0 +1,12 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="3/al" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="3/al"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="3/al" to="ben" with="ARG0"/>
+<Word name="1/fatura" positionX="650" positionY="300"/>
+<Connection from="3/al" to="1/fatura" with="ARG1"/>
+<Connection from="1/fatura" to="ben" with="poss"/>
+<Word name="2/nasıl" positionX="750" positionY="300"/>
+<Connection from="3/al" to="2/nasıl" with="manner"/>
+</Amr>

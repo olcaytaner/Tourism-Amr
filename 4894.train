@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/geçir" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="4/geçir" to="biz" with="ARG0"/>
+<Word name="2/gün" positionX="750" positionY="200"/>
+<Connection from="4/geçir" to="2/gün" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/gün" to="o" with="poss"/>
+<Word name="1/tüm" positionX="750" positionY="300"/>
+<Connection from="2/gün" to="1/tüm"/>
+<Word name="3/plaj" positionX="850" positionY="200"/>
+<Connection from="4/geçir" to="3/plaj" with="location"/>
+</Amr>

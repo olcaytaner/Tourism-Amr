@@ -1,0 +1,25 @@
+<Amr>
+<Word name="1/anla" positionX="750" positionY="100"/>
+<Word name="2/ki" positionX="650" positionY="200"/>
+<Connection from="1/anla" to="2/ki"/>
+<Word name="3/otel" positionX="750" positionY="200"/>
+<Connection from="1/anla" to="3/otel" with="ARG1"/>
+<Word name="4/sahip" positionX="850" positionY="200"/>
+<Connection from="1/anla" to="4/sahip" with="ARG1"/>
+<Word name="5/yakın" positionX="950" positionY="200"/>
+<Connection from="1/anla" to="5/yakın" with="ARG1"/>
+<Word name="6/özel" positionX="1050" positionY="200"/>
+<Connection from="1/anla" to="6/özel" with="ARG1"/>
+<Word name="7/yer" positionX="1150" positionY="200"/>
+<Connection from="1/anla" to="7/yer" with="ARG1"/>
+<Word name="8/git" positionX="1250" positionY="200"/>
+<Connection from="1/anla" to="8/git"/>
+<Word name="9/yemek" positionX="1350" positionY="200"/>
+<Connection from="1/anla" to="9/yemek"/>
+<Word name="10/yeme" positionX="1450" positionY="200"/>
+<Connection from="1/anla" to="10/yeme"/>
+<Word name="11/yasak" positionX="1550" positionY="200"/>
+<Connection from="1/anla" to="11/yasak"/>
+<Word name="12/." positionX="1650" positionY="200"/>
+<Connection from="1/anla" to="12/."/>
+</Amr>

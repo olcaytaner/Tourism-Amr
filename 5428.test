@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/dahil" positionX="750" positionY="100"/>
+<Word name="2/herşey" positionX="650" positionY="200"/>
+<Connection from="3/dahil" to="2/herşey"/>
+<Word name="1/ultra" positionX="550" positionY="300"/>
+<Connection from="2/herşey" to="1/ultra" with="mod"/>
+</Amr>

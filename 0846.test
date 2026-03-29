@@ -1,0 +1,11 @@
+<Amr>
+<Word name="benze" positionX="750" positionY="100"/>
+<Word name="thing" positionX="650" positionY="200"/>
+<Connection from="benze" to="thing" with="ARG1"/>
+<Word name="1/bekle" positionX="550" positionY="300"/>
+<Connection from="thing" to="1/bekle" with="ARG1-of"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/bekle" to="ben" with="ARG0"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="benze" to="o" with="ARG0"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="have-degree o:ARG1" positionX="750" positionY="100"/>
+<Word name="3/kalite" 4/iyi:ARG2" positionX="650" positionY="200"/>
+<Connection from="have-degree o" to="3/kalite:ARG1 4/iyi:ARG2"/>
+<Word name="iyi" 3/gayet:mod" positionX="750" positionY="200"/>
+<Connection from="have-degree o" to="iyi:ARG2 3/gayet:mod"/>
+<Word name="gayet" 1/fiyat:ARG4" positionX="650" positionY="300"/>
+<Connection from="iyi:ARG2 3/gayet" to="gayet:mod 1/fiyat:ARG4"/>
+<Word name="1/fiyat" o:poss" positionX="850" positionY="200"/>
+<Connection from="have-degree o" to="1/fiyat:ARG4 o:poss"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="1/fiyat:ARG4 o" to="o" with="poss"/>
+</Amr>

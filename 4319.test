@@ -1,0 +1,21 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="düşün" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="düşün" with="ARG1"/>
+<Word name="3/tarih" positionX="550" positionY="300"/>
+<Connection from="düşün" to="3/tarih" with="ARG1"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="düşün" to="biz" with="ARG0"/>
+<Word name="1/henüz" positionX="750" positionY="300"/>
+<Connection from="düşün" to="1/henüz" with="time"/>
+<Word name="9/ulaş" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="9/ulaş" with="ARG2"/>
+<Word name="7/ol" positionX="650" positionY="300"/>
+<Connection from="9/ulaş" to="7/ol" with="condition"/>
+<Connection from="7/ol" to="3/tarih" with="ARG1"/>
+<Word name="8/siz" positionX="750" positionY="300"/>
+<Connection from="9/ulaş" to="8/siz" with="ARG1"/>
+<Connection from="9/ulaş" to="biz" with="ARG0"/>
+<Word name="10/teşekkür" positionX="850" positionY="200"/>
+<Connection from="karşılaştır" to="10/teşekkür" with="ARG3"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/çık" positionX="750" positionY="100"/>
+<Word name="1/hiç" positionX="650" positionY="200"/>
+<Connection from="4/çık" to="1/hiç" with="degree"/>
+<Word name="3/sorun" positionX="750" positionY="200"/>
+<Connection from="4/çık" to="3/sorun" with="ARG0"/>
+</Amr>

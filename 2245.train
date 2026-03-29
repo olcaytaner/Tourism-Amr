@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/yeterli" positionX="750" positionY="100"/>
+<Word name="1/animasyon" positionX="650" positionY="200"/>
+<Connection from="2/yeterli" to="1/animasyon"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/animasyon" to="o" with="poss"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="2/yeterli" to="-" with="polarity"/>
+</Amr>

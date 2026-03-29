@@ -1,0 +1,19 @@
+<Amr>
+<Word name="6/karşıla" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="6/karşıla" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="6/karşıla" to="o" with="ARG0"/>
+<Word name="2/ücret" positionX="850" positionY="200"/>
+<Connection from="6/karşıla" to="2/ücret" with="mod"/>
+<Word name="1/ver" positionX="750" positionY="300"/>
+<Connection from="2/ücret" to="1/ver"/>
+<Word name="ben" positionX="650" positionY="400"/>
+<Connection from="1/ver" to="ben" with="poss"/>
+<Word name="3/göre" positionX="850" positionY="300"/>
+<Connection from="2/ücret" to="3/göre"/>
+<Word name="5/kalite" positionX="950" positionY="200"/>
+<Connection from="6/karşıla" to="5/kalite" with="ARG1"/>
+<Word name="4/hizmet" positionX="850" positionY="300"/>
+<Connection from="5/kalite" to="4/hizmet" with="mod"/>
+</Amr>

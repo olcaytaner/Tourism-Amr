@@ -1,0 +1,25 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="6/yaşa" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="6/yaşa" with="op1"/>
+<Word name="5/sorun" positionX="550" positionY="300"/>
+<Connection from="6/yaşa" to="5/sorun" with="ARG1"/>
+<Word name="4/biraz" positionX="450" positionY="400"/>
+<Connection from="5/sorun" to="4/biraz" with="mod"/>
+<Word name="3/temizlik" positionX="650" positionY="300"/>
+<Connection from="6/yaşa" to="3/temizlik" with="location"/>
+<Word name="2/gün" positionX="750" positionY="300"/>
+<Connection from="6/yaşa" to="2/gün" with="time"/>
+<Word name="ordinal-entity" positionX="650" positionY="400"/>
+<Connection from="2/gün" to="ordinal-entity" with="ord"/>
+<Word name="1/ilk" positionX="550" positionY="500"/>
+<Connection from="ordinal-entity" to="1/ilk" with="value"/>
+<Word name="biz" positionX="850" positionY="300"/>
+<Connection from="6/yaşa" to="biz" with="ARG0"/>
+<Word name="10/gider" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="10/gider" with="op2"/>
+<Word name="9/sorun" positionX="650" positionY="300"/>
+<Connection from="10/gider" to="9/sorun" with="ARG1"/>
+<Word name="8/bu" positionX="550" positionY="400"/>
+<Connection from="9/sorun" to="8/bu" with="mod"/>
+</Amr>

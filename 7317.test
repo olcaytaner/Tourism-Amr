@@ -1,0 +1,20 @@
+<Amr>
+<Word name="9/puan 10/ver" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="9/puan 10/ver" to="ben" with="ARG0"/>
+<Word name="2/gel" positionX="750" positionY="200"/>
+<Connection from="9/puan 10/ver" to="2/gel" with="cause"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/gel" to="o" with="poss"/>
+<Word name="1/akıl" positionX="750" positionY="300"/>
+<Connection from="2/gel" to="1/akıl"/>
+<Connection from="1/akıl" to="ben" with="poss"/>
+<Word name="7/şey" positionX="850" positionY="200"/>
+<Connection from="9/puan 10/ver" to="7/şey" with="ARG1"/>
+<Word name="5/ol" positionX="750" positionY="300"/>
+<Connection from="7/şey" to="5/ol"/>
+<Word name="4/4" positionX="650" positionY="400"/>
+<Connection from="5/ol" to="4/4"/>
+<Word name="6/her" positionX="850" positionY="300"/>
+<Connection from="7/şey" to="6/her"/>
+</Amr>

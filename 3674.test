@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/temizle" positionX="750" positionY="100"/>
+<Word name="1/hiç" positionX="650" positionY="200"/>
+<Connection from="2/temizle" to="1/hiç" with="degree"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="2/temizle" to="o" with="ARG1"/>
+</Amr>

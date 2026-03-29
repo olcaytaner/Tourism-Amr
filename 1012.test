@@ -1,0 +1,52 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="21/gel" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="21/gel"/>
+<Word name="and" positionX="550" positionY="300"/>
+<Connection from="21/gel" to="and"/>
+<Word name="10/kal" positionX="450" positionY="400"/>
+<Connection from="and" to="10/kal" with="op1"/>
+<Word name="o" positionX="350" positionY="500"/>
+<Connection from="10/kal" to="o" with="poss"/>
+<Word name="8/malzeme" positionX="450" positionY="500"/>
+<Connection from="10/kal" to="8/malzeme"/>
+<Word name="7/ol" positionX="350" positionY="600"/>
+<Connection from="8/malzeme" to="7/ol"/>
+<Word name="6/ihtiyaç" positionX="250" positionY="700"/>
+<Connection from="7/ol" to="6/ihtiyaç"/>
+<Word name="ben" positionX="150" positionY="800"/>
+<Connection from="6/ihtiyaç" to="ben" with="poss"/>
+<Word name="9/kilitli" positionX="550" positionY="500"/>
+<Connection from="10/kal" to="9/kilitli"/>
+<Word name="11/için" positionX="650" positionY="500"/>
+<Connection from="10/kal" to="11/için"/>
+<Word name="4/çalış" positionX="550" positionY="400"/>
+<Connection from="and" to="4/çalış" with="op2"/>
+<Word name="-" positionX="450" positionY="500"/>
+<Connection from="4/çalış" to="-" with="polarity"/>
+<Connection from="4/çalış" to="o" with="poss"/>
+<Word name="3/kasa" positionX="650" positionY="500"/>
+<Connection from="4/çalış" to="3/kasa"/>
+<Word name="2/bul" positionX="550" positionY="600"/>
+<Connection from="3/kasa" to="2/bul"/>
+<Word name="1/oda" positionX="450" positionY="700"/>
+<Connection from="2/bul" to="1/oda" with="mod"/>
+<Word name="14/servis" positionX="650" positionY="300"/>
+<Connection from="21/gel" to="14/servis" with="ARG0"/>
+<Word name="12/çağır" positionX="550" positionY="400"/>
+<Connection from="14/servis" to="12/çağır"/>
+<Word name="13/teknik" positionX="650" positionY="400"/>
+<Connection from="14/servis" to="13/teknik" with="mod"/>
+<Connection from="21/gel" to="and"/>
+<Word name="19/saat" positionX="650" positionY="400"/>
+<Connection from="and" to="19/saat" with="op1"/>
+<Word name="18/3" positionX="550" positionY="500"/>
+<Connection from="19/saat" to="18/3"/>
+<Word name="20/sonra" positionX="650" positionY="500"/>
+<Connection from="19/saat" to="20/sonra"/>
+<Word name="16/ara" positionX="750" positionY="400"/>
+<Connection from="and" to="16/ara" with="op2"/>
+<Connection from="16/ara" to="ben" with="ARG0"/>
+<Word name="15/3" positionX="750" positionY="500"/>
+<Connection from="16/ara" to="15/3"/>
+</Amr>

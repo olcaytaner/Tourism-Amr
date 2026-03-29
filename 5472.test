@@ -1,0 +1,20 @@
+<Amr>
+<Word name="7/belirt" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="7/belirt" to="o" with="ARG0"/>
+<Word name="6/ol" positionX="750" positionY="200"/>
+<Connection from="7/belirt" to="6/ol" with="ARG1"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="6/ol" to="-" with="polarity"/>
+<Connection from="6/ol" to="o" with="ARG0"/>
+<Word name="2/şua" positionX="850" positionY="300"/>
+<Connection from="6/ol" to="2/şua" with="mod"/>
+<Word name="1/şu" positionX="750" positionY="400"/>
+<Connection from="2/şua" to="1/şu" with="mod"/>
+<Word name="3/için" positionX="850" positionY="400"/>
+<Connection from="2/şua" to="3/için"/>
+<Word name="5/plan" positionX="950" positionY="300"/>
+<Connection from="6/ol" to="5/plan"/>
+<Word name="4/tatil" positionX="850" positionY="400"/>
+<Connection from="5/plan" to="4/tatil" with="mod"/>
+</Amr>

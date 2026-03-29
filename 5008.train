@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/bul" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/bul" to="ben" with="ARG0"/>
+<Word name="4/başarılı" positionX="750" positionY="200"/>
+<Connection from="5/bul" to="4/başarılı" with="ARG1"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="4/başarılı" to="and" with="domain"/>
+<Word name="1/fiyat" positionX="550" positionY="400"/>
+<Connection from="and" to="1/fiyat" with="op1"/>
+<Word name="2/performans" positionX="650" positionY="400"/>
+<Connection from="and" to="2/performans" with="op2"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="5/bul" to="-" with="polarity"/>
+</Amr>

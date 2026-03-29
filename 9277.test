@@ -1,0 +1,22 @@
+<Amr>
+<Word name="9/ol" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="9/ol" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="9/ol" to="o" with="ARG0"/>
+<Word name="8/biri" positionX="850" positionY="200"/>
+<Connection from="9/ol" to="8/biri"/>
+<Connection from="8/biri" to="o" with="poss"/>
+<Word name="2/karşıla" positionX="850" positionY="300"/>
+<Connection from="8/biri" to="2/karşıla"/>
+<Word name="1/giriş" positionX="750" positionY="400"/>
+<Connection from="2/karşıla" to="1/giriş" with="location"/>
+<Word name="4/uğurla" positionX="950" positionY="300"/>
+<Connection from="8/biri" to="4/uğurla"/>
+<Word name="3/çıkış" positionX="850" positionY="400"/>
+<Connection from="4/uğurla" to="3/çıkış" with="location"/>
+<Word name="7/ara" positionX="1050" positionY="300"/>
+<Connection from="8/biri" to="7/ara"/>
+<Word name="6/telefon" positionX="950" positionY="400"/>
+<Connection from="7/ara" to="6/telefon" with="instrument"/>
+</Amr>

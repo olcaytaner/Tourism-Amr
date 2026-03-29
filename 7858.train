@@ -1,0 +1,13 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/güleryüzlü" positionX="650" positionY="200"/>
+<Connection from="and" to="2/güleryüzlü" with="op1"/>
+<Word name="1/personel" positionX="550" positionY="300"/>
+<Connection from="2/güleryüzlü" to="1/personel" with="domain"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="1/personel" to="o" with="poss"/>
+<Word name="4/beğen" positionX="750" positionY="200"/>
+<Connection from="and" to="4/beğen" with="op2"/>
+<Word name="3/konum" positionX="650" positionY="300"/>
+<Connection from="4/beğen" to="3/konum" with="ARG1"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="1/yardımcı 2/ol" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="1/yardımcı 2/ol" with="ARG1"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="1/yardımcı 2/ol" to="onlar" with="ARG0"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="1/yardımcı 2/ol" to="-" with="polarity"/>
+</Amr>

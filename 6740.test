@@ -1,0 +1,15 @@
+<Amr>
+<Word name="4/memnun 5/kal" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="4/memnun 5/kal" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="4/memnun 5/kal" to="ben" with="ARG0"/>
+<Word name="3/denge" positionX="850" positionY="200"/>
+<Connection from="4/memnun 5/kal" to="3/denge" with="ARG1"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="3/denge" to="o" with="poss"/>
+<Word name="2/performans" positionX="850" positionY="300"/>
+<Connection from="3/denge" to="2/performans"/>
+<Word name="1/fiyat" positionX="750" positionY="400"/>
+<Connection from="2/performans" to="1/fiyat"/>
+</Amr>

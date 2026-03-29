@@ -1,0 +1,10 @@
+<Amr>
+<Word name="2/imkansız" positionX="750" positionY="100"/>
+<Word name="1/bul" positionX="650" positionY="200"/>
+<Connection from="2/imkansız" to="1/bul"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="1/bul" to="-" with="polarity"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="1/bul" to="o" with="ARG0"/>
+<Connection from="1/bul" to="o" with="poss"/>
+</Amr>

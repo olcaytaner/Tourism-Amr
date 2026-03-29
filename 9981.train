@@ -1,0 +1,13 @@
+<Amr>
+<Word name="puan ver" positionX="750" positionY="100"/>
+<Word name="score-quantity" positionX="650" positionY="200"/>
+<Connection from="puan ver" to="score-quantity" with="ARG1"/>
+<Word name="3/dört" positionX="550" positionY="300"/>
+<Connection from="score-quantity" to="3/dört" with="quant"/>
+<Word name="puan" positionX="650" positionY="300"/>
+<Connection from="score-quantity" to="puan" with="unit"/>
+<Word name="1/hizmet" positionX="750" positionY="200"/>
+<Connection from="puan ver" to="1/hizmet" with="ARG2"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="puan ver" to="ben" with="ARG0"/>
+</Amr>

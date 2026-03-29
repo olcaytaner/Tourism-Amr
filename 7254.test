@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/ver" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="3/ver" to="ben" with="ARG0"/>
+<Word name="2/üst" positionX="750" positionY="200"/>
+<Connection from="3/ver" to="2/üst"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/üst" to="o" with="poss"/>
+<Word name="1/5" positionX="750" positionY="300"/>
+<Connection from="2/üst" to="1/5"/>
+</Amr>

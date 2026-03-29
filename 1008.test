@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/bil" positionX="750" positionY="100"/>
+<Word name="mümkün" positionX="650" positionY="200"/>
+<Connection from="6/bil" to="mümkün" with="ARG1"/>
+<Word name="4/ol" positionX="550" positionY="300"/>
+<Connection from="mümkün" to="4/ol" with="ARG1"/>
+<Word name="1/yemek" positionX="450" positionY="400"/>
+<Connection from="4/ol" to="1/yemek" with="ARG0"/>
+<Word name="3/kötü" positionX="550" positionY="400"/>
+<Connection from="4/ol" to="3/kötü" with="manner"/>
+<Word name="2/daha" positionX="450" positionY="500"/>
+<Connection from="3/kötü" to="2/daha" with="degree"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="6/bil" to="ben" with="ARG0"/>
+</Amr>

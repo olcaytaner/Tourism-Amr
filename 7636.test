@@ -1,0 +1,18 @@
+<Amr>
+<Word name="5/tut" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="5/tut" to="-" with="polarity"/>
+<Word name="siz" positionX="750" positionY="200"/>
+<Connection from="5/tut" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="850" positionY="200"/>
+<Connection from="5/tut" to="imperative" with="mode"/>
+<Word name="2/beklenti" positionX="950" positionY="200"/>
+<Connection from="5/tut" to="2/beklenti"/>
+<Connection from="2/beklenti" to="siz" with="poss"/>
+<Word name="1/deniz" positionX="950" positionY="300"/>
+<Connection from="2/beklenti" to="1/deniz"/>
+<Word name="4/yüksek" positionX="1050" positionY="200"/>
+<Connection from="5/tut" to="4/yüksek" with="manner"/>
+<Word name="3/çok" positionX="950" positionY="300"/>
+<Connection from="4/yüksek" to="3/çok" with="degree"/>
+</Amr>

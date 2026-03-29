@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/yok" positionX="650" positionY="200"/>
+<Connection from="and" to="4/yok" with="op1"/>
+<Word name="2/çık" positionX="550" positionY="300"/>
+<Connection from="4/yok" to="2/çık" with="time"/>
+<Word name="biz" positionX="450" positionY="400"/>
+<Connection from="2/çık" to="biz" with="ARG0"/>
+<Word name="1/oda" positionX="550" positionY="400"/>
+<Connection from="2/çık" to="1/oda" with="ARG1"/>
+<Word name="biz" positionX="450" positionY="500"/>
+<Connection from="1/oda" to="biz" with="poss"/>
+<Word name="3/telefon" positionX="650" positionY="300"/>
+<Connection from="4/yok" to="3/telefon" with="ARG1"/>
+<Word name="6/inan" positionX="750" positionY="200"/>
+<Connection from="and" to="6/inan" with="op2"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="6/inan" to="siz" with="ARG0"/>
+<Word name="9/bak" positionX="850" positionY="200"/>
+<Connection from="and" to="9/bak" with="op3"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="9/bak" to="ben" with="ARG0"/>
+<Word name="8/yer" positionX="850" positionY="300"/>
+<Connection from="9/bak" to="8/yer" with="ARG1"/>
+<Word name="7/her" positionX="750" positionY="400"/>
+<Connection from="8/yer" to="7/her" with="mod"/>
+</Amr>

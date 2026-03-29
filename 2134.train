@@ -1,0 +1,9 @@
+<Amr>
+<Word name="benze" positionX="750" positionY="100"/>
+<Word name="1/bekle" positionX="650" positionY="200"/>
+<Connection from="benze" to="1/bekle" with="ARG1"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="benze" to="-" with="polarity"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="benze" to="o" with="ARG0"/>
+</Amr>

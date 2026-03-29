@@ -1,0 +1,33 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/soru 6/sor" positionX="650" positionY="200"/>
+<Connection from="and" to="5/soru 6/sor" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="5/soru 6/sor" to="-" with="polarity"/>
+<Word name="2/eleman" positionX="650" positionY="300"/>
+<Connection from="5/soru 6/sor" to="2/eleman" with="ARG0"/>
+<Word name="person" positionX="550" positionY="400"/>
+<Connection from="2/eleman" to="person"/>
+<Word name="name" positionX="450" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/ets" positionX="350" positionY="600"/>
+<Connection from="name" to="1/ets" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="3/asla" positionX="750" positionY="300"/>
+<Connection from="5/soru 6/sor" to="3/asla" with="manner"/>
+<Word name="7/selam 8/ver" positionX="750" positionY="200"/>
+<Connection from="and" to="7/selam 8/ver" with="op2"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="7/selam 8/ver" to="biz" with="ARG0"/>
+<Word name="9/al" positionX="850" positionY="200"/>
+<Connection from="and" to="9/al" with="op3"/>
+<Connection from="9/al" to="-" with="polarity"/>
+<Word name="onlar" positionX="850" positionY="300"/>
+<Connection from="9/al" to="onlar" with="ARG0"/>
+<Word name="10/bile" positionX="950" positionY="300"/>
+<Connection from="9/al" to="10/bile"/>
+<Word name="12/ilgi" positionX="950" positionY="200"/>
+<Connection from="and" to="12/ilgi" with="op4"/>
+<Word name="11/0" positionX="850" positionY="300"/>
+<Connection from="12/ilgi" to="11/0"/>
+</Amr>

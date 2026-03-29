@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/mükemmel" positionX="750" positionY="100"/>
+<Word name="3/bar" positionX="650" positionY="200"/>
+<Connection from="4/mükemmel" to="3/bar"/>
+<Word name="1/al" positionX="550" positionY="300"/>
+<Connection from="3/bar" to="1/al" with="mod"/>
+<Word name="2/carte" positionX="450" positionY="400"/>
+<Connection from="1/al" to="2/carte"/>
+</Amr>

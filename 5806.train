@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/yok 1/çok" positionX="750" positionY="100"/>
+<Word name="2/fazla" positionX="650" positionY="200"/>
+<Connection from="5/yok 1/çok" to="2/fazla"/>
+<Word name="3/bir" positionX="750" positionY="200"/>
+<Connection from="5/yok 1/çok" to="3/bir"/>
+<Word name="4/şey" positionX="850" positionY="200"/>
+<Connection from="5/yok 1/çok" to="4/şey"/>
+</Amr>

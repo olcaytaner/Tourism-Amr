@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/tercih 4/et" positionX="750" positionY="100"/>
+<Word name="2/ekstra" positionX="650" positionY="200"/>
+<Connection from="3/tercih 4/et" to="2/ekstra" with="manner"/>
+<Word name="1/devamlı" positionX="750" positionY="200"/>
+<Connection from="3/tercih 4/et" to="1/devamlı" with="manner"/>
+<Word name="biz" positionX="850" positionY="200"/>
+<Connection from="3/tercih 4/et" to="biz" with="ARG0"/>
+</Amr>

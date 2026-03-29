@@ -1,0 +1,11 @@
+<Amr>
+<Word name="1/havuz" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="1/havuz" to="o" with="poss"/>
+<Word name="2/deniz" positionX="750" positionY="200"/>
+<Connection from="1/havuz" to="2/deniz"/>
+<Connection from="2/deniz" to="o" with="poss"/>
+<Word name="3/hizmet" positionX="750" positionY="300"/>
+<Connection from="2/deniz" to="3/hizmet"/>
+<Connection from="3/hizmet" to="o" with="poss"/>
+</Amr>

@@ -1,0 +1,22 @@
+<Amr>
+<Word name="5/katıl" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/katıl" to="ben" with="ARG0"/>
+<Word name="4/tur" positionX="750" positionY="200"/>
+<Connection from="5/katıl" to="4/tur" with="ARG1"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="4/tur" to="and"/>
+<Word name="person" positionX="550" positionY="400"/>
+<Connection from="and" to="person" with="op1"/>
+<Word name="name" positionX="450" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/santorini" positionX="350" positionY="600"/>
+<Connection from="name" to="3/santorini" with="op1"/>
+<Word name="-" positionX="550" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+<Connection from="and" to="person" with="op2"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/rodos" positionX="450" positionY="600"/>
+<Connection from="name" to="1/rodos" with="op1"/>
+<Connection from="person" to="-" with="wiki"/>
+</Amr>

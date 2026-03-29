@@ -1,0 +1,11 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/konakla" positionX="650" positionY="200"/>
+<Connection from="and" to="4/konakla" with="op1"/>
+<Word name="3/oda" positionX="550" positionY="300"/>
+<Connection from="4/konakla" to="3/oda" with="location"/>
+<Word name="1/kusursuz" positionX="450" positionY="400"/>
+<Connection from="3/oda" to="1/kusursuz" with="mod"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="4/konakla" to="biz" with="ARG0"/>
+</Amr>

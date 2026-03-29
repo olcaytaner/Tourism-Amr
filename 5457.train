@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/yerine 6/getir" positionX="750" positionY="100"/>
+<Word name="1/HERKES" positionX="650" positionY="200"/>
+<Connection from="5/yerine 6/getir" to="1/HERKES" with="ARG0"/>
+<Word name="2/iş" positionX="750" positionY="200"/>
+<Connection from="5/yerine 6/getir" to="2/iş" with="ARG1"/>
+<Word name="3/tam 4/anlam" positionX="850" positionY="200"/>
+<Connection from="5/yerine 6/getir" to="3/tam 4/anlam" with="manner"/>
+</Amr>

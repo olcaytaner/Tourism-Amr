@@ -1,0 +1,5 @@
+<Amr>
+<Word name="1/uygun" positionX="750" positionY="100"/>
+<Word name="2/yemek" positionX="650" positionY="200"/>
+<Connection from="1/uygun" to="2/yemek" with="domain"/>
+</Amr>

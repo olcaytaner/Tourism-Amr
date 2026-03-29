@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/gör" positionX="750" positionY="100"/>
+<Word name="1/bir" positionX="650" positionY="200"/>
+<Connection from="3/gör" to="1/bir" with="frequency"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="3/gör" to="biz" with="ARG0"/>
+</Amr>

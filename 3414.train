@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/eski" positionX="750" positionY="100"/>
+<Word name="1/araç" positionX="650" positionY="200"/>
+<Connection from="2/eski" to="1/araç" with="domain"/>
+</Amr>

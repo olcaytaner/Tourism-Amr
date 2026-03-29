@@ -1,0 +1,7 @@
+<Amr>
+<Word name="have-degree 1/biraz 2/daha" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="have-degree 1/biraz 2/daha" to="o" with="ARG1"/>
+<Word name="3/temiz" positionX="750" positionY="200"/>
+<Connection from="have-degree 1/biraz 2/daha" to="3/temiz"/>
+</Amr>

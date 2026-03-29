@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/yaşa" positionX="750" positionY="100"/>
+<Word name="5/olay" positionX="650" positionY="200"/>
+<Connection from="6/yaşa" to="5/olay" with="ARG1"/>
+<Word name="3/kötü" positionX="550" positionY="300"/>
+<Connection from="5/olay" to="3/kötü" with="mod"/>
+<Word name="2/çok" positionX="450" positionY="400"/>
+<Connection from="3/kötü" to="2/çok" with="degree"/>
+<Word name="1/bugün" positionX="750" positionY="200"/>
+<Connection from="6/yaşa" to="1/bugün" with="time"/>
+<Word name="biz" positionX="850" positionY="200"/>
+<Connection from="6/yaşa" to="biz" with="ARG0"/>
+</Amr>

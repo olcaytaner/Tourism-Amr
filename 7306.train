@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/emanet 7/et" positionX="750" positionY="100"/>
+<Word name="1/o" positionX="650" positionY="200"/>
+<Connection from="6/emanet 7/et" to="1/o" with="cause"/>
+<Word name="3/çocuk" positionX="750" positionY="200"/>
+<Connection from="6/emanet 7/et" to="3/çocuk" with="ARG1"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="3/çocuk" to="ben" with="poss"/>
+<Word name="4/gönül 5/rahatlık" positionX="850" positionY="200"/>
+<Connection from="6/emanet 7/et" to="4/gönül 5/rahatlık" with="manner"/>
+<Word name="ben" positionX="950" positionY="200"/>
+<Connection from="6/emanet 7/et" to="ben" with="ARG0"/>
+</Amr>

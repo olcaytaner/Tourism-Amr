@@ -1,0 +1,29 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/belli" positionX="650" positionY="200"/>
+<Connection from="and" to="3/belli" with="op1"/>
+<Word name="1/henüz" positionX="550" positionY="300"/>
+<Connection from="3/belli" to="1/henüz" with="time"/>
+<Word name="2/tarih" positionX="650" positionY="300"/>
+<Connection from="3/belli" to="2/tarih" with="ARG1"/>
+<Word name="biz" positionX="550" positionY="400"/>
+<Connection from="2/tarih" to="biz" with="poss"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="3/belli" to="-" with="polarity"/>
+<Word name="8/ulaş" positionX="750" positionY="200"/>
+<Connection from="and" to="8/ulaş" with="op2"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="8/ulaş" to="biz" with="ARG0"/>
+<Word name="5/karar 6/ver" positionX="750" positionY="300"/>
+<Connection from="8/ulaş" to="5/karar 6/ver" with="time"/>
+<Word name="7/siz" positionX="850" positionY="300"/>
+<Connection from="8/ulaş" to="7/siz" with="ARG1"/>
+<Word name="9/teşekkür et" positionX="850" positionY="200"/>
+<Connection from="and" to="9/teşekkür et" with="op3"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="9/teşekkür et" to="ben" with="ARG0"/>
+<Word name="10/bilgi 11/ver" positionX="850" positionY="300"/>
+<Connection from="9/teşekkür et" to="10/bilgi 11/ver" with="cause"/>
+<Word name="siz" positionX="750" positionY="400"/>
+<Connection from="10/bilgi 11/ver" to="siz" with="ARG0"/>
+</Amr>

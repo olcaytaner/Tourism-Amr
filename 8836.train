@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/düşün" positionX="750" positionY="100"/>
+<Word name="1/misafir" positionX="650" positionY="200"/>
+<Connection from="4/düşün" to="1/misafir" with="ARG0"/>
+<Word name="3/tur" positionX="750" positionY="200"/>
+<Connection from="4/düşün" to="3/tur" with="ARG1"/>
+<Word name="2/gemi" positionX="650" positionY="300"/>
+<Connection from="3/tur" to="2/gemi" with="poss"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="4/düşün" to="-" with="polarity"/>
+</Amr>

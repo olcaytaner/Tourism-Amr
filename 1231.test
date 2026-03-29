@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/müsait" positionX="650" positionY="200"/>
+<Connection from="and" to="1/müsait" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="1/müsait" to="ben" with="domain"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="1/müsait" to="-" with="polarity"/>
+<Word name="5/ara" positionX="750" positionY="200"/>
+<Connection from="and" to="5/ara" with="op2"/>
+<Word name="mode" positionX="650" positionY="300"/>
+<Connection from="5/ara" to="mode" with="imperative"/>
+<Word name="4/sonra" positionX="750" positionY="300"/>
+<Connection from="5/ara" to="4/sonra" with="time"/>
+<Word name="3/daha" positionX="650" positionY="400"/>
+<Connection from="4/sonra" to="3/daha" with="degree"/>
+<Word name="siz" positionX="850" positionY="300"/>
+<Connection from="5/ara" to="siz" with="ARG0"/>
+</Amr>

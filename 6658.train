@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/hal" positionX="750" positionY="100"/>
+<Word name="2/iletişim" positionX="650" positionY="200"/>
+<Connection from="3/hal" to="2/iletişim" with="mod"/>
+<Word name="1/misafir" positionX="750" positionY="200"/>
+<Connection from="3/hal" to="1/misafir" with="ARG1"/>
+<Word name="biz" positionX="850" positionY="200"/>
+<Connection from="3/hal" to="biz" with="ARG0"/>
+</Amr>

@@ -1,0 +1,33 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="14/çalış" positionX="650" positionY="200"/>
+<Connection from="and" to="14/çalış" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="14/çalış" to="ben" with="ARG0"/>
+<Word name="11/ol" positionX="650" positionY="300"/>
+<Connection from="14/çalış" to="11/ol" with="cond"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="11/ol" to="o" with="ARG0"/>
+<Word name="12/eğer" positionX="650" positionY="400"/>
+<Connection from="11/ol" to="12/eğer"/>
+<Word name="13/değerlendir" positionX="750" positionY="300"/>
+<Connection from="14/çalış" to="13/değerlendir"/>
+<Connection from="13/değerlendir" to="o" with="ARG0"/>
+<Word name="8/yok" positionX="750" positionY="200"/>
+<Connection from="and" to="8/yok" with="op2"/>
+<Word name="7/planla" positionX="650" positionY="300"/>
+<Connection from="8/yok" to="7/planla"/>
+<Connection from="7/planla" to="ben" with="ARG0"/>
+<Word name="6/seyahat" positionX="650" positionY="400"/>
+<Connection from="7/planla" to="6/seyahat" with="mod"/>
+<Word name="4/düşün" positionX="550" positionY="500"/>
+<Connection from="6/seyahat" to="4/düşün"/>
+<Connection from="4/düşün" to="ben" with="poss"/>
+<Word name="2/yıl" positionX="550" positionY="600"/>
+<Connection from="4/düşün" to="2/yıl" with="cause"/>
+<Connection from="2/yıl" to="o" with="poss"/>
+<Word name="1/2017" positionX="550" positionY="700"/>
+<Connection from="2/yıl" to="1/2017"/>
+<Word name="9/henüz" positionX="750" positionY="300"/>
+<Connection from="8/yok" to="9/henüz" with="manner"/>
+</Amr>

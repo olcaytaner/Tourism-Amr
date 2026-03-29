@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/el:location" positionX="750" positionY="100"/>
+<Word name="1/git 2/git" positionX="650" positionY="200"/>
+<Connection from="4/el:location" to="1/git 2/git"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="1/git 2/git" to="-" with="polarity"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="1/git 2/git" to="o" with="ARG0"/>
+<Word name="3/siz" positionX="750" positionY="200"/>
+<Connection from="4/el:location" to="3/siz" with="mod"/>
+</Amr>

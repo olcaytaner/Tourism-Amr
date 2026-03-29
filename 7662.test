@@ -1,0 +1,40 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="10/götür" positionX="650" positionY="200"/>
+<Connection from="and" to="10/götür" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="10/götür" to="-" with="polarity"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="10/götür" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="300"/>
+<Connection from="10/götür" to="imperative" with="mode"/>
+<Word name="5/başar" positionX="850" positionY="300"/>
+<Connection from="10/götür" to="5/başar" with="cond"/>
+<Connection from="5/başar" to="siz" with="ARG0"/>
+<Word name="1/fakat" positionX="850" positionY="400"/>
+<Connection from="5/başar" to="1/fakat"/>
+<Word name="2/kazara" positionX="950" positionY="400"/>
+<Connection from="5/başar" to="2/kazara" with="manner"/>
+<Word name="4/al" positionX="1050" positionY="400"/>
+<Connection from="5/başar" to="4/al"/>
+<Word name="o" positionX="950" positionY="500"/>
+<Connection from="4/al" to="o" with="ARG0"/>
+<Word name="3/hamburger" positionX="1050" positionY="500"/>
+<Connection from="4/al" to="3/hamburger"/>
+<Word name="6/sakin" positionX="950" positionY="300"/>
+<Connection from="10/götür" to="6/sakin" with="manner"/>
+<Word name="7/ha" positionX="850" positionY="400"/>
+<Connection from="6/sakin" to="7/ha"/>
+<Word name="8/sakin" positionX="1050" positionY="300"/>
+<Connection from="10/götür" to="8/sakin" with="manner"/>
+<Word name="9/plaj" positionX="1150" positionY="300"/>
+<Connection from="10/götür" to="9/plaj"/>
+<Word name="14/yer" positionX="750" positionY="200"/>
+<Connection from="and" to="14/yer" with="op2"/>
+<Word name="11/çalışan" positionX="650" positionY="300"/>
+<Connection from="14/yer" to="11/çalışan"/>
+<Word name="12/iyi" positionX="750" positionY="300"/>
+<Connection from="14/yer" to="12/iyi" with="manner"/>
+<Word name="13/fırça" positionX="850" positionY="300"/>
+<Connection from="14/yer" to="13/fırça"/>
+</Amr>

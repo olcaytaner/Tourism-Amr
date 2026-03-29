@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/ol" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/ol" to="o" with="domain"/>
+<Word name="1/biraz" positionX="750" positionY="200"/>
+<Connection from="4/ol" to="1/biraz" with="degree"/>
+<Word name="2/daha" positionX="650" positionY="300"/>
+<Connection from="1/biraz" to="2/daha" with="degree"/>
+<Word name="3/büyük" positionX="850" positionY="200"/>
+<Connection from="4/ol" to="3/büyük" with="mod"/>
+</Amr>

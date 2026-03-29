@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/zengin" positionX="750" positionY="100"/>
+<Word name="1/mutfak" positionX="650" positionY="200"/>
+<Connection from="3/zengin" to="1/mutfak"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/mutfak" to="o" with="poss"/>
+<Word name="2/çok" positionX="750" positionY="200"/>
+<Connection from="3/zengin" to="2/çok" with="degree"/>
+</Amr>

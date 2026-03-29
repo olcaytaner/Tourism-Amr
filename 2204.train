@@ -1,0 +1,13 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="1/müsait" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="1/müsait" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="1/müsait" to="ben" with="domain"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="1/müsait" to="-" with="polarity"/>
+<Word name="4/memnun 5/kal" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="4/memnun 5/kal"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="4/memnun 5/kal" to="ben" with="ARG0"/>
+</Amr>

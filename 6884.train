@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/yap" positionX="750" positionY="100"/>
+<Word name="2/gün" positionX="650" positionY="200"/>
+<Connection from="4/yap" to="2/gün" with="frequency"/>
+<Word name="1/her" positionX="550" positionY="300"/>
+<Connection from="2/gün" to="1/her" with="mod"/>
+<Word name="3/zamanında" positionX="750" positionY="200"/>
+<Connection from="4/yap" to="3/zamanında" with="manner"/>
+</Amr>

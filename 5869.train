@@ -1,0 +1,5 @@
+<Amr>
+<Word name="3/bilgi 4/ver 1/misafir:ARG1" positionX="750" positionY="100"/>
+<Word name="2/gerekli" positionX="650" positionY="200"/>
+<Connection from="3/bilgi 4/ver 1/misafir" to="2/gerekli" with="ARG1"/>
+</Amr>

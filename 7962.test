@@ -1,0 +1,18 @@
+<Amr>
+<Word name="7/bul" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="7/bul" to="ben" with="ARG0"/>
+<Word name="2/ücret" positionX="750" positionY="200"/>
+<Connection from="7/bul" to="2/ücret"/>
+<Word name="1/öde" positionX="650" positionY="300"/>
+<Connection from="2/ücret" to="1/öde"/>
+<Connection from="1/öde" to="ben" with="poss"/>
+<Word name="3/göre" positionX="750" positionY="300"/>
+<Connection from="2/ücret" to="3/göre"/>
+<Word name="5/kalite" positionX="850" positionY="200"/>
+<Connection from="7/bul" to="5/kalite" with="ARG0"/>
+<Word name="4/hizmet" positionX="750" positionY="300"/>
+<Connection from="5/kalite" to="4/hizmet" with="mod"/>
+<Word name="6/iyi" positionX="950" positionY="200"/>
+<Connection from="7/bul" to="6/iyi" with="manner"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/yaz" positionX="750" positionY="100"/>
+<Word name="siz" positionX="650" positionY="200"/>
+<Connection from="3/yaz" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="200"/>
+<Connection from="3/yaz" to="imperative" with="mode"/>
+<Word name="2/neden" positionX="850" positionY="200"/>
+<Connection from="3/yaz" to="2/neden" with="ARG0"/>
+<Word name="1/orta" positionX="750" positionY="300"/>
+<Connection from="2/neden" to="1/orta" with="mod"/>
+</Amr>

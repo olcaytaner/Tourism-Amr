@@ -1,0 +1,23 @@
+<Amr>
+<Word name="10/bozuk" positionX="750" positionY="100"/>
+<Word name="9/makina" positionX="650" positionY="200"/>
+<Connection from="10/bozuk" to="9/makina"/>
+<Word name="7/bul" positionX="550" positionY="300"/>
+<Connection from="9/makina" to="7/bul"/>
+<Word name="4/otel" positionX="450" positionY="400"/>
+<Connection from="7/bul" to="4/otel" with="mod"/>
+<Word name="3/kal" positionX="350" positionY="500"/>
+<Connection from="4/otel" to="3/kal"/>
+<Word name="biz" positionX="250" positionY="600"/>
+<Connection from="3/kal" to="biz" with="poss"/>
+<Word name="2/gün" positionX="350" positionY="600"/>
+<Connection from="3/kal" to="2/gün" with="manner"/>
+<Word name="1/3" positionX="250" positionY="700"/>
+<Connection from="2/gün" to="1/3"/>
+<Word name="6/yer" positionX="550" positionY="400"/>
+<Connection from="7/bul" to="6/yer" with="mod"/>
+<Word name="5/2" positionX="450" positionY="500"/>
+<Connection from="6/yer" to="5/2"/>
+<Word name="8/kahve" positionX="650" positionY="300"/>
+<Connection from="9/makina" to="8/kahve" with="mod"/>
+</Amr>

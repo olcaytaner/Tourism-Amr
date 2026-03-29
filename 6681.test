@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/içeri:location" positionX="750" positionY="100"/>
+<Word name="5/üzüntü" positionX="650" positionY="200"/>
+<Connection from="6/içeri:location" to="5/üzüntü" with="mod"/>
+<Word name="4/yap" positionX="550" positionY="300"/>
+<Connection from="5/üzüntü" to="4/yap" with="mod"/>
+<Word name="2/gün" positionX="450" positionY="400"/>
+<Connection from="4/yap" to="2/gün" with="mod"/>
+<Word name="date-entity" positionX="350" positionY="500"/>
+<Connection from="2/gün" to="date-entity" with="date"/>
+<Word name="1/cumartesi" positionX="250" positionY="600"/>
+<Connection from="date-entity" to="1/cumartesi" with="weekday"/>
+<Word name="3/çıkış" positionX="550" positionY="400"/>
+<Connection from="4/yap" to="3/çıkış"/>
+</Amr>

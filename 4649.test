@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/uy" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="4/uy" to="-" with="polarity"/>
+<Word name="1/yemek" positionX="750" positionY="200"/>
+<Connection from="4/uy" to="1/yemek" with="ARG0"/>
+<Word name="2/damak 3/tat" positionX="850" positionY="200"/>
+<Connection from="4/uy" to="2/damak 3/tat" with="ARG1"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="2/damak 3/tat" to="ben" with="poss"/>
+</Amr>

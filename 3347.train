@@ -1,0 +1,30 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="9/git" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="9/git"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="9/git" to="o" with="ARG0"/>
+<Word name="person" positionX="650" positionY="300"/>
+<Connection from="9/git" to="person"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/HATRINA" positionX="450" positionY="500"/>
+<Connection from="name" to="3/HATRINA" with="op1"/>
+<Word name="-" positionX="650" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="1/sırf" positionX="750" positionY="400"/>
+<Connection from="person" to="1/sırf" with="mod"/>
+<Word name="2/çalışan" positionX="850" positionY="400"/>
+<Connection from="person" to="2/çalışan" with="mod"/>
+<Word name="8/getir" positionX="750" positionY="300"/>
+<Connection from="9/git" to="8/getir" with="cond"/>
+<Connection from="8/getir" to="o" with="ARG0"/>
+<Word name="6/fiyat" positionX="750" positionY="400"/>
+<Connection from="8/getir" to="6/fiyat"/>
+<Word name="5/ucuz" positionX="650" positionY="500"/>
+<Connection from="6/fiyat" to="5/ucuz" with="mod"/>
+<Word name="4/çok" positionX="550" positionY="600"/>
+<Connection from="5/ucuz" to="4/çok" with="degree"/>
+<Word name="7/denk" positionX="850" positionY="400"/>
+<Connection from="8/getir" to="7/denk"/>
+</Amr>

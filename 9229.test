@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/mükemmel" positionX="750" positionY="100"/>
+<Word name="1/hepsi" positionX="650" positionY="200"/>
+<Connection from="2/mükemmel" to="1/hepsi"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="1/hepsi" to="onlar" with="poss"/>
+</Amr>

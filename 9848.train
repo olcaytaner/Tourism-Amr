@@ -1,0 +1,11 @@
+<Amr>
+<Word name="person 1/bülent 2/ULUÇAY" positionX="750" positionY="100"/>
+<Word name="name" positionX="650" positionY="200"/>
+<Connection from="person 1/bülent 2/ULUÇAY" to="name" with="name"/>
+<Word name="1/bülent" positionX="550" positionY="300"/>
+<Connection from="name" to="1/bülent" with="op1"/>
+<Word name="2/uluçay" positionX="650" positionY="300"/>
+<Connection from="name" to="2/uluçay" with="op2"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="person 1/bülent 2/ULUÇAY" to="-" with="wiki"/>
+</Amr>

@@ -1,0 +1,21 @@
+<Amr>
+<Word name="9/otel" positionX="750" positionY="100"/>
+<Word name="5/kal" positionX="650" positionY="200"/>
+<Connection from="9/otel" to="5/kal"/>
+<Word name="siz" positionX="550" positionY="300"/>
+<Connection from="5/kal" to="siz" with="ARG0"/>
+<Word name="2/çık" positionX="650" positionY="300"/>
+<Connection from="5/kal" to="2/çık"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="2/çık" to="-" with="polarity"/>
+<Word name="1/oda" positionX="650" positionY="400"/>
+<Connection from="2/çık" to="1/oda"/>
+<Word name="3/sadece" positionX="750" positionY="300"/>
+<Connection from="5/kal" to="3/sadece" with="manner"/>
+<Word name="4/oda" positionX="850" positionY="300"/>
+<Connection from="5/kal" to="4/oda" with="location"/>
+<Word name="7/ideal" positionX="750" positionY="200"/>
+<Connection from="9/otel" to="7/ideal" with="mod"/>
+<Word name="6/gayet" positionX="650" positionY="300"/>
+<Connection from="7/ideal" to="6/gayet" with="degree"/>
+</Amr>

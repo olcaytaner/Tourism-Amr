@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/otel" positionX="750" positionY="100"/>
+<Word name="1/orta 2/hal" positionX="650" positionY="200"/>
+<Connection from="4/otel" to="1/orta 2/hal" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="4/otel" to="o" with="domain"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="4/ol" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="4/ol" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="4/ol" to="o" with="ARG0"/>
+<Word name="imperative" positionX="850" positionY="200"/>
+<Connection from="4/ol" to="imperative" with="mode"/>
+<Word name="1/neden" positionX="950" positionY="200"/>
+<Connection from="4/ol" to="1/neden" with="manner"/>
+<Word name="3/iyi" positionX="1050" positionY="200"/>
+<Connection from="4/ol" to="3/iyi"/>
+<Word name="2/daha" positionX="950" positionY="300"/>
+<Connection from="3/iyi" to="2/daha" with="mod"/>
+</Amr>

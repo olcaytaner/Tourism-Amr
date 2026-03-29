@@ -1,0 +1,16 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/katıl" positionX="650" positionY="200"/>
+<Connection from="and" to="1/katıl" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="1/katıl" to="biz" with="ARG0"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="1/katıl" to="-" with="polarity"/>
+<Word name="3/gez" positionX="750" positionY="200"/>
+<Connection from="and" to="3/gez" with="op2"/>
+<Word name="2/kendi" positionX="650" positionY="300"/>
+<Connection from="3/gez" to="2/kendi" with="manner"/>
+<Word name="biz" positionX="550" positionY="400"/>
+<Connection from="2/kendi" to="biz" with="poss"/>
+<Connection from="3/gez" to="biz" with="ARG0"/>
+</Amr>

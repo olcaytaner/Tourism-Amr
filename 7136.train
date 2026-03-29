@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/otel" positionX="750" positionY="100"/>
+<Word name="3/değer" positionX="650" positionY="200"/>
+<Connection from="5/otel" to="3/değer" with="mod"/>
+<Word name="2/fiyat" positionX="550" positionY="300"/>
+<Connection from="3/değer" to="2/fiyat"/>
+<Word name="1/öde" positionX="450" positionY="400"/>
+<Connection from="2/fiyat" to="1/öde"/>
+<Word name="ben" positionX="350" positionY="500"/>
+<Connection from="1/öde" to="ben" with="poss"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="5/otel" to="-" with="polarity"/>
+</Amr>

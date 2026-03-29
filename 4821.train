@@ -1,0 +1,31 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="13/fark 14/et" positionX="650" positionY="200"/>
+<Connection from="and" to="13/fark 14/et" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="13/fark 14/et" to="ben" with="ARG0"/>
+<Word name="11/kesinlikle" positionX="650" positionY="300"/>
+<Connection from="13/fark 14/et" to="11/kesinlikle" with="ARG1"/>
+<Word name="12/yanıl" positionX="750" positionY="300"/>
+<Connection from="13/fark 14/et" to="12/yanıl" with="ARG1"/>
+<Connection from="12/yanıl" to="ben" with="ARG0"/>
+<Word name="8/fazla" positionX="750" positionY="200"/>
+<Connection from="and" to="8/fazla" with="degree"/>
+<Word name="4/neden" positionX="650" positionY="300"/>
+<Connection from="8/fazla" to="4/neden" with="mod"/>
+<Word name="3/ol" positionX="550" positionY="400"/>
+<Connection from="4/neden" to="3/ol" with="mod"/>
+<Word name="2/sezon" positionX="450" positionY="500"/>
+<Connection from="3/ol" to="2/sezon"/>
+<Word name="1/kış" positionX="350" positionY="600"/>
+<Connection from="2/sezon" to="1/kış" with="mod"/>
+<Word name="5/ile" positionX="650" positionY="400"/>
+<Connection from="4/neden" to="5/ile"/>
+<Word name="6/beklenti" positionX="750" positionY="300"/>
+<Connection from="8/fazla" to="6/beklenti"/>
+<Connection from="6/beklenti" to="ben" with="poss"/>
+<Word name="7/çok" positionX="850" positionY="300"/>
+<Connection from="8/fazla" to="7/çok" with="degree"/>
+<Word name="-" positionX="950" positionY="300"/>
+<Connection from="8/fazla" to="-" with="polarity"/>
+</Amr>

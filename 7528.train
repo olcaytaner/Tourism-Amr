@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/olabilir" positionX="750" positionY="100"/>
+<Word name="4/ol" positionX="650" positionY="200"/>
+<Connection from="7/olabilir" to="4/ol"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/ol" to="o" with="ARG0"/>
+<Word name="2/bir" positionX="650" positionY="300"/>
+<Connection from="4/ol" to="2/bir" with="manner"/>
+<Word name="1/hafta" positionX="550" positionY="400"/>
+<Connection from="2/bir" to="1/hafta" with="mod"/>
+<Word name="3/de" positionX="650" positionY="400"/>
+<Connection from="2/bir" to="3/de" with="manner"/>
+<Word name="6/müzik" positionX="750" positionY="200"/>
+<Connection from="7/olabilir" to="6/müzik"/>
+<Word name="5/canlı" positionX="650" positionY="300"/>
+<Connection from="6/müzik" to="5/canlı" with="mod"/>
+</Amr>

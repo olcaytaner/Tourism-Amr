@@ -1,0 +1,28 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/uygun" positionX="650" positionY="200"/>
+<Connection from="and" to="6/uygun" with="op1"/>
+<Word name="4/kişi" positionX="550" positionY="300"/>
+<Connection from="6/uygun" to="4/kişi" with="beneficiary"/>
+<Word name="3/sev" positionX="450" positionY="400"/>
+<Connection from="4/kişi" to="3/sev" with="mod"/>
+<Word name="and" positionX="350" positionY="500"/>
+<Connection from="3/sev" to="and" with="ARG1"/>
+<Word name="1/casino" positionX="250" positionY="600"/>
+<Connection from="and" to="1/casino" with="op1"/>
+<Word name="and 2/bahis" positionX="750" positionY="200"/>
+<Connection from="and" to="and 2/bahis"/>
+<Word name="10/donanım" positionX="650" positionY="300"/>
+<Connection from="and:op2 2/bahis" to="10/donanım" with="op1"/>
+<Word name="8/merkez" positionX="550" positionY="400"/>
+<Connection from="10/donanım" to="8/merkez" with="domain"/>
+<Word name="7/spa" positionX="450" positionY="500"/>
+<Connection from="8/merkez" to="7/spa" with="mod"/>
+<Word name="9/oldukça" positionX="650" positionY="400"/>
+<Connection from="10/donanım" to="9/oldukça" with="degree"/>
+<Word name="12/güzel" positionX="750" positionY="300"/>
+<Connection from="and:op2 2/bahis" to="12/güzel" with="op2"/>
+<Connection from="12/güzel" to="8/merkez" with="domain"/>
+<Connection from="8/merkez" to="7/spa" with="mod"/>
+<Connection from="12/güzel" to="9/oldukça" with="degree"/>
+</Amr>

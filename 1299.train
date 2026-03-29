@@ -1,0 +1,21 @@
+<Amr>
+<Word name="9/tahsis 10/et" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="9/tahsis 10/et" to="onlar" with="ARG0"/>
+<Word name="7/oda" positionX="750" positionY="200"/>
+<Connection from="9/tahsis 10/et" to="7/oda"/>
+<Word name="5/muhteşem" positionX="650" positionY="300"/>
+<Connection from="7/oda" to="5/muhteşem" with="mod"/>
+<Word name="4/ol" positionX="750" positionY="300"/>
+<Connection from="7/oda" to="4/ol" with="ARG0-of"/>
+<Word name="3/jakuzi" positionX="650" positionY="400"/>
+<Connection from="4/ol" to="3/jakuzi" with="ARG1"/>
+<Word name="o" positionX="550" positionY="500"/>
+<Connection from="3/jakuzi" to="o" with="poss"/>
+<Word name="2/manzaralı" positionX="650" positionY="500"/>
+<Connection from="3/jakuzi" to="2/manzaralı" with="mod"/>
+<Word name="1/deniz" positionX="550" positionY="600"/>
+<Connection from="2/manzaralı" to="1/deniz" with="consist-of"/>
+<Word name="8/biz" positionX="850" positionY="200"/>
+<Connection from="9/tahsis 10/et" to="8/biz"/>
+</Amr>

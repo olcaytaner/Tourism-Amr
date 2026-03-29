@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/karşıla" positionX="750" positionY="100"/>
+<Word name="3/fiyat" positionX="650" positionY="200"/>
+<Connection from="7/karşıla" to="3/fiyat" with="ARG1"/>
+<Word name="1/ver" positionX="550" positionY="300"/>
+<Connection from="3/fiyat" to="1/ver" with="ARG1-of"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/ver" to="ben" with="ARG0"/>
+<Word name="4/tesis" positionX="750" positionY="200"/>
+<Connection from="7/karşıla" to="4/tesis" with="ARG0"/>
+<Word name="5/orta 6/derece" positionX="850" positionY="200"/>
+<Connection from="7/karşıla" to="5/orta 6/derece" with="degree"/>
+</Amr>

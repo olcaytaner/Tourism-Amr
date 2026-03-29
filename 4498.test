@@ -1,0 +1,11 @@
+<Amr>
+<Word name="7/yer 8/tut:concession" positionX="750" positionY="100"/>
+<Word name="1/sahil" positionX="650" positionY="200"/>
+<Connection from="7/yer 8/tut:concession" to="1/sahil" with="mod"/>
+<Word name="2/de" positionX="550" positionY="300"/>
+<Connection from="1/sahil" to="2/de"/>
+<Word name="5/misafir" positionX="750" positionY="200"/>
+<Connection from="7/yer 8/tut:concession" to="5/misafir" with="ARG0"/>
+<Word name="6/sabahtan" positionX="850" positionY="200"/>
+<Connection from="7/yer 8/tut:concession" to="6/sabahtan" with="manner"/>
+</Amr>

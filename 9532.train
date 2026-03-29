@@ -1,0 +1,10 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="2/iyi" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="2/iyi" with="op1"/>
+<Word name="1/personel" positionX="550" positionY="300"/>
+<Connection from="2/iyi" to="1/personel" with="domain"/>
+<Word name="4/yetersiz" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="4/yetersiz" with="op2"/>
+<Connection from="4/yetersiz" to="1/personel" with="domain"/>
+</Amr>

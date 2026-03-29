@@ -1,0 +1,5 @@
+<Amr>
+<Word name="1/yetersiz" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="1/yetersiz" to="o" with="domain"/>
+</Amr>

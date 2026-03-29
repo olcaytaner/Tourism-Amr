@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/süper" positionX="750" positionY="100"/>
+<Word name="2/kelime" positionX="650" positionY="200"/>
+<Connection from="3/süper" to="2/kelime" with="medium"/>
+<Word name="1/tek" positionX="550" positionY="300"/>
+<Connection from="2/kelime" to="1/tek" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/süper" to="o" with="domain"/>
+</Amr>

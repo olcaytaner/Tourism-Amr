@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/mutlu 7/ol" positionX="650" positionY="200"/>
+<Connection from="and" to="6/mutlu 7/ol" with="op1"/>
+<Word name="3/oldukça" positionX="550" positionY="300"/>
+<Connection from="6/mutlu 7/ol" to="3/oldukça"/>
+<Word name="1/misafir" positionX="450" positionY="400"/>
+<Connection from="3/oldukça" to="1/misafir"/>
+<Word name="ben" positionX="350" positionY="500"/>
+<Connection from="1/misafir" to="ben" with="poss"/>
+<Word name="2/memnun" positionX="550" positionY="400"/>
+<Connection from="3/oldukça" to="2/memnun"/>
+<Word name="4/ben" positionX="650" positionY="300"/>
+<Connection from="6/mutlu 7/ol" to="4/ben"/>
+<Word name="5/de" positionX="550" positionY="400"/>
+<Connection from="4/ben" to="5/de"/>
+<Word name="11/ilgilen" positionX="750" positionY="200"/>
+<Connection from="and" to="11/ilgilen" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="11/ilgilen" to="o" with="ARG0"/>
+<Word name="8/personel" positionX="750" positionY="300"/>
+<Connection from="11/ilgilen" to="8/personel" with="ARG1"/>
+<Word name="9/misafir" positionX="850" positionY="300"/>
+<Connection from="11/ilgilen" to="9/misafir" with="instrument"/>
+<Word name="10/yakından" positionX="950" positionY="300"/>
+<Connection from="11/ilgilen" to="10/yakından" with="manner"/>
+</Amr>

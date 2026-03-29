@@ -1,0 +1,17 @@
+<Amr>
+<Word name="4/memnun 5/kal" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="4/memnun 5/kal" to="biz" with="ARG0"/>
+<Word name="3/çok" positionX="750" positionY="200"/>
+<Connection from="4/memnun 5/kal" to="3/çok" with="degree"/>
+<Word name="company" positionX="850" positionY="200"/>
+<Connection from="4/memnun 5/kal" to="company" with="ARG1"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="company" to="-" with="wiki"/>
+<Word name="name" positionX="850" positionY="300"/>
+<Connection from="company" to="name" with="name"/>
+<Word name="1/ets" positionX="750" positionY="400"/>
+<Connection from="name" to="1/ets" with="op1"/>
+<Word name="2/tur" positionX="850" positionY="400"/>
+<Connection from="name" to="2/tur" with="op2"/>
+</Amr>

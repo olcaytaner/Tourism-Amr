@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/hijyenik" positionX="750" positionY="100"/>
+<Word name="1/havuz" positionX="650" positionY="200"/>
+<Connection from="3/hijyenik" to="1/havuz"/>
+<Word name="2/pek" positionX="750" positionY="200"/>
+<Connection from="3/hijyenik" to="2/pek" with="manner"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="3/hijyenik" to="-" with="polarity"/>
+</Amr>

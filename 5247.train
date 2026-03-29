@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/alt:location" positionX="750" positionY="100"/>
+<Word name="1/beklenti" positionX="650" positionY="200"/>
+<Connection from="2/alt:location" to="1/beklenti" with="mod"/>
+</Amr>

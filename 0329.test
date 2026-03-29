@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/güven" positionX="750" positionY="100"/>
+<Word name="1/ekstra" positionX="650" positionY="200"/>
+<Connection from="2/güven" to="1/ekstra" with="degree"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="2/güven" to="ben" with="ARG0"/>
+</Amr>

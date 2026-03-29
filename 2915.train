@@ -1,0 +1,13 @@
+<Amr>
+<Word name="karşılaştıe" positionX="750" positionY="100"/>
+<Word name="3/var" positionX="650" positionY="200"/>
+<Connection from="karşılaştıe" to="3/var" with="op1"/>
+<Word name="2/aksa" positionX="550" positionY="300"/>
+<Connection from="3/var" to="2/aksa" with="ARG1"/>
+<Word name="1/hizmet" positionX="450" positionY="400"/>
+<Connection from="2/aksa" to="1/hizmet" with="location"/>
+<Word name="6/güzel" positionX="750" positionY="200"/>
+<Connection from="karşılaştıe" to="6/güzel" with="op2"/>
+<Word name="5/yemek" positionX="650" positionY="300"/>
+<Connection from="6/güzel" to="5/yemek" with="domain"/>
+</Amr>

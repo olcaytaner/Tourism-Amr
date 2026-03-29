@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/biri" positionX="750" positionY="100"/>
+<Word name="1/ilgili" positionX="650" positionY="200"/>
+<Connection from="2/biri" to="1/ilgili" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="2/biri" to="o" with="domain"/>
+</Amr>

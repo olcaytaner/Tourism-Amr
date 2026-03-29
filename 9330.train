@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/eleman" positionX="750" positionY="100"/>
+<Word name="1/özellikle" positionX="650" positionY="200"/>
+<Connection from="5/eleman" to="1/özellikle" with="mod"/>
+<Word name="2/beach" positionX="750" positionY="200"/>
+<Connection from="5/eleman" to="2/beach"/>
+<Word name="3/bar" positionX="850" positionY="200"/>
+<Connection from="5/eleman" to="3/bar"/>
+<Word name="4/servis" positionX="950" positionY="200"/>
+<Connection from="5/eleman" to="4/servis"/>
+</Amr>

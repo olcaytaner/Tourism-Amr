@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/görün" positionX="750" positionY="100"/>
+<Word name="3/temiz" positionX="650" positionY="200"/>
+<Connection from="4/görün" to="3/temiz" with="manner"/>
+<Word name="2/fazla" positionX="550" positionY="300"/>
+<Connection from="3/temiz" to="2/fazla" with="degree"/>
+<Word name="1/yer" positionX="750" positionY="200"/>
+<Connection from="4/görün" to="1/yer" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="4/görün" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/ideal" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/ideal" to="o" with="domain"/>
+<Word name="1/kafa 2/dinle" positionX="750" positionY="200"/>
+<Connection from="4/ideal" to="1/kafa 2/dinle" with="purpose"/>
+</Amr>

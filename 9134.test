@@ -1,0 +1,17 @@
+<Amr>
+<Word name="8/puan 9/ver" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="8/puan 9/ver" to="ben" with="ARG0"/>
+<Word name="5/hizmet" positionX="750" positionY="200"/>
+<Connection from="8/puan 9/ver" to="5/hizmet" with="cause"/>
+<Word name="4/al" positionX="650" positionY="300"/>
+<Connection from="5/hizmet" to="4/al"/>
+<Connection from="4/al" to="ben" with="poss"/>
+<Word name="2/ücret" positionX="650" positionY="400"/>
+<Connection from="4/al" to="2/ücret"/>
+<Word name="1/ver" positionX="550" positionY="500"/>
+<Connection from="2/ücret" to="1/ver"/>
+<Connection from="1/ver" to="ben" with="poss"/>
+<Word name="3/göre" positionX="650" positionY="500"/>
+<Connection from="2/ücret" to="3/göre"/>
+</Amr>

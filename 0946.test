@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/tavsiye 7/et" positionX="750" positionY="100"/>
+<Word name="2/kesinlikle" positionX="650" positionY="200"/>
+<Connection from="6/tavsiye 7/et" to="2/kesinlikle" with="manner"/>
+<Word name="1/otel" positionX="750" positionY="200"/>
+<Connection from="6/tavsiye 7/et" to="1/otel" with="ARG1"/>
+<Word name="biz" positionX="850" positionY="200"/>
+<Connection from="6/tavsiye 7/et" to="biz" with="ARG0"/>
+<Word name="5/herkes" positionX="950" positionY="200"/>
+<Connection from="6/tavsiye 7/et" to="5/herkes" with="ARG2"/>
+</Amr>

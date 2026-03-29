@@ -1,0 +1,31 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="7/iste" positionX="650" positionY="200"/>
+<Connection from="and" to="7/iste" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="7/iste" to="ben" with="ARG0"/>
+<Word name="6/bırak" positionX="650" positionY="300"/>
+<Connection from="7/iste" to="6/bırak" with="ARG1"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="6/bırak" to="o" with="ARG0"/>
+<Word name="3/kısmi" positionX="650" positionY="400"/>
+<Connection from="6/bırak" to="3/kısmi"/>
+<Word name="2/güzel" positionX="550" positionY="500"/>
+<Connection from="3/kısmi" to="2/güzel" with="mod"/>
+<Word name="1/en" positionX="450" positionY="600"/>
+<Connection from="2/güzel" to="1/en" with="manner"/>
+<Word name="5/son" positionX="750" positionY="400"/>
+<Connection from="6/bırak" to="5/son"/>
+<Word name="4/en" positionX="650" positionY="500"/>
+<Connection from="5/son" to="4/en" with="mod"/>
+<Word name="12/muhteşem" positionX="750" positionY="200"/>
+<Connection from="and" to="12/muhteşem" with="op2"/>
+<Connection from="12/muhteşem" to="and"/>
+<Word name="11/performans" positionX="550" positionY="400"/>
+<Connection from="and" to="11/performans" with="op1"/>
+<Connection from="11/performans" to="o" with="poss"/>
+<Word name="9/takım" positionX="650" positionY="400"/>
+<Connection from="and" to="9/takım" with="op2"/>
+<Word name="8/animasyon" positionX="550" positionY="500"/>
+<Connection from="9/takım" to="8/animasyon" with="mod"/>
+</Amr>

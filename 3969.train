@@ -1,0 +1,5 @@
+<Amr>
+<Word name="name" positionX="750" positionY="100"/>
+<Word name="1/emin 2/aslan" positionX="650" positionY="200"/>
+<Connection from="name" to="1/emin 2/aslan" with="op1"/>
+</Amr>

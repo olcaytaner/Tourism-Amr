@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/sahip" positionX="750" positionY="100"/>
+<Word name="2/bilgi" positionX="650" positionY="200"/>
+<Connection from="3/sahip" to="2/bilgi" with="mod"/>
+<Word name="1/çok" positionX="550" positionY="300"/>
+<Connection from="2/bilgi" to="1/çok" with="degree"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="3/sahip" to="-" with="polarity"/>
+</Amr>

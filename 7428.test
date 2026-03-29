@@ -1,0 +1,10 @@
+<Amr>
+<Word name="3/tavsiye" positionX="750" positionY="100"/>
+<Word name="1/fiyat" positionX="650" positionY="200"/>
+<Connection from="3/tavsiye" to="1/fiyat"/>
+<Word name="2/aç" positionX="550" positionY="300"/>
+<Connection from="1/fiyat" to="2/aç"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="2/aç" to="o" with="ARG0"/>
+<Connection from="2/aç" to="o" with="poss"/>
+</Amr>

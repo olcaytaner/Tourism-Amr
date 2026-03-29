@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/ol" positionX="750" positionY="100"/>
+<Word name="3/önem" positionX="650" positionY="200"/>
+<Connection from="4/ol" to="3/önem" with="manner"/>
+<Word name="1/ben" positionX="550" positionY="300"/>
+<Connection from="3/önem" to="1/ben" with="cause"/>
+</Amr>

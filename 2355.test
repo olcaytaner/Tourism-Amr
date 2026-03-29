@@ -1,0 +1,5 @@
+<Amr>
+<Word name="4/dahil 5/ol" positionX="750" positionY="100"/>
+<Word name="2/her 3/şey" positionX="650" positionY="200"/>
+<Connection from="4/dahil 5/ol" to="2/her 3/şey" with="ARG0"/>
+</Amr>

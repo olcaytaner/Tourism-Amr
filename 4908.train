@@ -1,0 +1,50 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/gel" positionX="650" positionY="200"/>
+<Connection from="and" to="6/gel" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="6/gel" to="ben" with="ARG0"/>
+<Word name="1/tur" positionX="650" positionY="300"/>
+<Connection from="6/gel" to="1/tur"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="1/tur" to="o" with="poss"/>
+<Word name="person" positionX="650" positionY="400"/>
+<Connection from="1/tur" to="person"/>
+<Word name="name" positionX="550" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="2/güral" positionX="450" positionY="600"/>
+<Connection from="name" to="2/güral" with="op1"/>
+<Word name="-" positionX="650" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="3/hotel" positionX="750" positionY="400"/>
+<Connection from="1/tur" to="3/hotel"/>
+<Word name="5/kez" positionX="750" positionY="300"/>
+<Connection from="6/gel" to="5/kez" with="mod"/>
+<Word name="4/ilk" positionX="650" positionY="400"/>
+<Connection from="5/kez" to="4/ilk" with="mod"/>
+<Word name="12/yaz" positionX="750" positionY="200"/>
+<Connection from="and" to="12/yaz" with="op2"/>
+<Connection from="12/yaz" to="ben" with="ARG0"/>
+<Word name="8/yorum" positionX="750" positionY="300"/>
+<Connection from="12/yaz" to="8/yorum" with="ARG1"/>
+<Connection from="8/yorum" to="o" with="poss"/>
+<Word name="7/bu" positionX="750" positionY="400"/>
+<Connection from="8/yorum" to="7/bu"/>
+<Word name="11/akşam" positionX="850" positionY="300"/>
+<Connection from="12/yaz" to="11/akşam" with="location"/>
+<Word name="10/gün" positionX="750" positionY="400"/>
+<Connection from="11/akşam" to="10/gün" with="mod"/>
+<Word name="ordinal-entity" positionX="650" positionY="500"/>
+<Connection from="10/gün" to="ordinal-entity" with="ord"/>
+<Word name="2" positionX="550" positionY="600"/>
+<Connection from="ordinal-entity" to="2" with="value"/>
+<Word name="16/izlenim" positionX="850" positionY="200"/>
+<Connection from="and" to="16/izlenim" with="op3"/>
+<Word name="13/dolayısıyla" positionX="750" positionY="300"/>
+<Connection from="16/izlenim" to="13/dolayısıyla" with="manner"/>
+<Word name="14/yorum" positionX="850" positionY="300"/>
+<Connection from="16/izlenim" to="14/yorum"/>
+<Connection from="14/yorum" to="ben" with="poss"/>
+<Word name="15/ilk" positionX="950" positionY="300"/>
+<Connection from="16/izlenim" to="15/ilk" with="mod"/>
+</Amr>

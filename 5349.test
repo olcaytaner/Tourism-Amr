@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/bilgilen" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="1/bilgilen" to="onlar" with="ARG0"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="1/bilgilen" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/boş 6/git" positionX="650" positionY="200"/>
+<Connection from="and" to="5/boş 6/git" with="op1"/>
+<Word name="1/yemin 2/et" positionX="550" positionY="300"/>
+<Connection from="5/boş 6/git" to="1/yemin 2/et"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/yemin 2/et" to="ben" with="ARG0"/>
+<Word name="4/para" positionX="650" positionY="300"/>
+<Connection from="5/boş 6/git" to="4/para" with="ARG0"/>
+<Word name="siz" positionX="550" positionY="400"/>
+<Connection from="4/para" to="siz" with="poss"/>
+<Word name="12/üz" positionX="750" positionY="200"/>
+<Connection from="and" to="12/üz" with="op2"/>
+<Connection from="12/üz" to="ben" with="ARG0"/>
+<Word name="8/para" positionX="750" positionY="300"/>
+<Connection from="12/üz" to="8/para"/>
+<Word name="7/ver" positionX="650" positionY="400"/>
+<Connection from="8/para" to="7/ver"/>
+<Connection from="7/ver" to="ben" with="poss"/>
+<Word name="11/kez" positionX="850" positionY="300"/>
+<Connection from="12/üz" to="11/kez" with="mod"/>
+<Word name="9/hayat" positionX="750" positionY="400"/>
+<Connection from="11/kez" to="9/hayat" with="mod"/>
+<Word name="10/ilk" positionX="850" positionY="400"/>
+<Connection from="11/kez" to="10/ilk" with="mod"/>
+</Amr>

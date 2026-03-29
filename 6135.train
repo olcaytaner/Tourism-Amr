@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/konakla" positionX="750" positionY="100"/>
+<Word name="1/ben" positionX="650" positionY="200"/>
+<Connection from="5/konakla" to="1/ben" with="ARG0"/>
+<Word name="4/otel" positionX="750" positionY="200"/>
+<Connection from="5/konakla" to="4/otel" with="ARG1"/>
+<Word name="benze" positionX="650" positionY="300"/>
+<Connection from="4/otel" to="benze" with="ARG0-of"/>
+<Word name="bu" positionX="550" positionY="400"/>
+<Connection from="benze" to="bu" with="ARG1"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="5/konakla" to="-" with="polarity"/>
+</Amr>

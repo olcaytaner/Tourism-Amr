@@ -1,0 +1,5 @@
+<Amr>
+<Word name="3/güzel" positionX="750" positionY="100"/>
+<Word name="1/o" positionX="650" positionY="200"/>
+<Connection from="3/güzel" to="1/o" with="domain"/>
+</Amr>

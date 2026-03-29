@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/sağla" positionX="750" positionY="100"/>
+<Word name="2/düşün" positionX="650" positionY="200"/>
+<Connection from="5/sağla" to="2/düşün" with="prep-after"/>
+<Word name="1/misafir" positionX="550" positionY="300"/>
+<Connection from="2/düşün" to="1/misafir" with="ARG0"/>
+<Word name="biz" positionX="450" positionY="400"/>
+<Connection from="1/misafir" to="biz" with="poss"/>
+<Word name="3/geri 4/dönüş" positionX="750" positionY="200"/>
+<Connection from="5/sağla" to="3/geri 4/dönüş" with="ARG1"/>
+</Amr>

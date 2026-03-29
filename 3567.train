@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/haket" positionX="750" positionY="100"/>
+<Word name="2/ücret" positionX="650" positionY="200"/>
+<Connection from="3/haket" to="2/ücret" with="ARG1"/>
+<Word name="1/o" positionX="550" positionY="300"/>
+<Connection from="2/ücret" to="1/o" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/haket" to="o" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="3/haket" to="-" with="polarity"/>
+</Amr>

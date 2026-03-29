@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/kahvaltı" positionX="750" positionY="100"/>
+<Word name="1/normal" positionX="650" positionY="200"/>
+<Connection from="3/kahvaltı" to="1/normal" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/kahvaltı" to="o" with="domain"/>
+</Amr>

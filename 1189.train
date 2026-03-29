@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/harika" positionX="750" positionY="100"/>
+<Word name="2/hizmet" positionX="650" positionY="200"/>
+<Connection from="4/harika" to="2/hizmet" with="domain"/>
+<Word name="1/bar" positionX="550" positionY="300"/>
+<Connection from="2/hizmet" to="1/bar" with="purpose"/>
+</Amr>

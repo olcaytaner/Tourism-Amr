@@ -1,0 +1,31 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/yaşa" positionX="650" positionY="200"/>
+<Connection from="and" to="6/yaşa" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="6/yaşa" to="biz" with="ARG0"/>
+<Word name="3/oda" positionX="650" positionY="300"/>
+<Connection from="6/yaşa" to="3/oda" with="location"/>
+<Word name="2/kal" positionX="550" positionY="400"/>
+<Connection from="3/oda" to="2/kal" with="location-of"/>
+<Word name="1/biz" positionX="450" positionY="500"/>
+<Connection from="2/kal" to="1/biz" with="ARG0"/>
+<Word name="5/sorun" positionX="750" positionY="300"/>
+<Connection from="6/yaşa" to="5/sorun" with="ARG1"/>
+<Word name="4/temizlik" positionX="650" positionY="400"/>
+<Connection from="5/sorun" to="4/temizlik" with="poss"/>
+<Word name="12/temiz" positionX="750" positionY="200"/>
+<Connection from="and" to="12/temiz" with="op2"/>
+<Word name="7/biz -:polarity" positionX="850" positionY="200"/>
+<Connection from="and" to="7/biz -:polarity"/>
+<Word name="9/oda" positionX="750" positionY="300"/>
+<Connection from="7/biz -" to="9/oda" with="domain"/>
+<Word name="8/önce" positionX="850" positionY="300"/>
+<Connection from="7/biz -" to="8/önce"/>
+<Word name="biz" positionX="750" positionY="400"/>
+<Connection from="8/önce" to="biz"/>
+<Word name="11/ol" positionX="950" positionY="300"/>
+<Connection from="7/biz -" to="11/ol"/>
+<Word name="10/tam" positionX="850" positionY="400"/>
+<Connection from="11/ol" to="10/tam"/>
+</Amr>

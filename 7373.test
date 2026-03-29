@@ -1,0 +1,21 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="6/ol" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="6/ol"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="6/ol" to="o" with="ARG0"/>
+<Word name="1/ya 2/da" positionX="650" positionY="300"/>
+<Connection from="6/ol" to="1/ya 2/da" with="manner"/>
+<Word name="person" positionX="750" positionY="300"/>
+<Connection from="6/ol" to="person"/>
+<Word name="name" positionX="650" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/yunanistan" positionX="550" positionY="500"/>
+<Connection from="name" to="3/yunanistan" with="op1"/>
+<Word name="-" positionX="750" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="4/da" positionX="850" positionY="400"/>
+<Connection from="person" to="4/da"/>
+<Word name="5/tür" positionX="850" positionY="300"/>
+<Connection from="6/ol" to="5/tür"/>
+</Amr>

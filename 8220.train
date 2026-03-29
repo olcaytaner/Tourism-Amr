@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/ilgilen" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/ilgilen" to="o" with="ARG0"/>
+<Word name="1/gerçekten" positionX="750" positionY="200"/>
+<Connection from="3/ilgilen" to="1/gerçekten" with="manner"/>
+<Word name="2/çok" positionX="850" positionY="200"/>
+<Connection from="3/ilgilen" to="2/çok" with="degree"/>
+</Amr>

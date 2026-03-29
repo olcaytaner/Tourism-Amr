@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/konum" positionX="750" positionY="100"/>
+<Word name="1/merkezi" positionX="650" positionY="200"/>
+<Connection from="3/konum" to="1/merkezi" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/konum" to="o" with="be-located-at"/>
+</Amr>

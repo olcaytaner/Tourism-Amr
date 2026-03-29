@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/git" positionX="750" positionY="100"/>
+<Word name="2/tavsiye" positionX="650" positionY="200"/>
+<Connection from="3/git" to="2/tavsiye" with="cause"/>
+<Word name="1/o" positionX="550" positionY="300"/>
+<Connection from="2/tavsiye" to="1/o" with="poss"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="3/git" to="biz" with="ARG0"/>
+</Amr>

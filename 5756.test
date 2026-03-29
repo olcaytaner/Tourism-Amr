@@ -1,0 +1,12 @@
+<Amr>
+<Word name="3/ol" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="3/ol" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/ol" to="o" with="poss"/>
+<Word name="2/iyi" positionX="850" positionY="200"/>
+<Connection from="3/ol" to="2/iyi" with="manner"/>
+<Word name="1/yemek" positionX="750" positionY="300"/>
+<Connection from="2/iyi" to="1/yemek"/>
+<Connection from="1/yemek" to="o" with="poss"/>
+</Amr>

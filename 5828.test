@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/açık" positionX="750" positionY="100"/>
+<Word name="1/internet 2/site" positionX="650" positionY="200"/>
+<Connection from="5/açık" to="1/internet 2/site"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/internet 2/site" to="o" with="poss"/>
+<Word name="3/yeter 4/kadar" positionX="750" positionY="200"/>
+<Connection from="5/açık" to="3/yeter 4/kadar" with="mod"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="5/açık" to="-" with="polarity"/>
+</Amr>

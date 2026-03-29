@@ -1,0 +1,5 @@
+<Amr>
+<Word name="1/ihtiyaç 2/duy" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="1/ihtiyaç 2/duy" to="biz" with="ARG0"/>
+</Amr>

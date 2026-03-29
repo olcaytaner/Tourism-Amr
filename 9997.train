@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/katıl" positionX="750" positionY="100"/>
+<Word name="1/ben" positionX="650" positionY="200"/>
+<Connection from="5/katıl" to="1/ben" with="ARG0"/>
+<Word name="4/çalışma" positionX="750" positionY="200"/>
+<Connection from="5/katıl" to="4/çalışma" with="ARG1"/>
+<Word name="2/bu" positionX="650" positionY="300"/>
+<Connection from="4/çalışma" to="2/bu" with="mod"/>
+<Word name="3/anket" positionX="750" positionY="300"/>
+<Connection from="4/çalışma" to="3/anket" with="mod"/>
+</Amr>

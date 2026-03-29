@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/var" positionX="750" positionY="100"/>
+<Word name="3/mutfak" positionX="650" positionY="200"/>
+<Connection from="4/var" to="3/mutfak"/>
+<Word name="1/zengin" positionX="550" positionY="300"/>
+<Connection from="3/mutfak" to="1/zengin"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/mutfak" to="o" with="poss"/>
+</Amr>

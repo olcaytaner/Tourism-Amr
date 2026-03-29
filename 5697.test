@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/tesis" positionX="650" positionY="200"/>
+<Connection from="and" to="4/tesis" with="op1"/>
+<Word name="2/iyi" positionX="550" positionY="300"/>
+<Connection from="4/tesis" to="2/iyi" with="mod"/>
+<Word name="1/inanılmaz" positionX="450" positionY="400"/>
+<Connection from="2/iyi" to="1/inanılmaz" with="manner"/>
+<Word name="6/git" positionX="750" positionY="200"/>
+<Connection from="and" to="6/git" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="6/git" to="o" with="ARG0"/>
+<Word name="5/mutlaka" positionX="750" positionY="300"/>
+<Connection from="6/git" to="5/mutlaka" with="manner"/>
+</Amr>

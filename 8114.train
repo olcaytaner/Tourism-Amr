@@ -1,0 +1,19 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="yap" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="yap" with="ARG1"/>
+<Word name="2/yap" positionX="550" positionY="300"/>
+<Connection from="yap" to="2/yap" with="ARG1"/>
+<Word name="1/ben" positionX="650" positionY="300"/>
+<Connection from="yap" to="1/ben" with="ARG0"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="yap" to="-" with="polarity"/>
+<Word name="5/puan 6/ver" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="5/puan 6/ver" with="ARG2"/>
+<Word name="score-quantity" positionX="650" positionY="300"/>
+<Connection from="5/puan 6/ver" to="score-quantity" with="ARG1"/>
+<Word name="4/5" positionX="550" positionY="400"/>
+<Connection from="score-quantity" to="4/5" with="quant"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="5/puan 6/ver" to="ben" with="ARG0"/>
+</Amr>

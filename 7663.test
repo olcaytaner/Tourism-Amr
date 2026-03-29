@@ -1,0 +1,30 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/yaz" positionX="650" positionY="200"/>
+<Connection from="and" to="1/yaz" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="1/yaz" to="ben" with="ARG0"/>
+<Word name="2/yaşa" positionX="750" positionY="200"/>
+<Connection from="and" to="2/yaşa" with="op2"/>
+<Connection from="2/yaşa" to="ben" with="ARG0"/>
+<Word name="4/git" positionX="850" positionY="200"/>
+<Connection from="and" to="4/git" with="op3"/>
+<Word name="imperative" positionX="750" positionY="300"/>
+<Connection from="4/git" to="imperative" with="mode"/>
+<Word name="3/iste" positionX="850" positionY="300"/>
+<Connection from="4/git" to="3/iste"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="3/iste" to="o" with="ARG0"/>
+<Word name="6/git" positionX="950" positionY="200"/>
+<Connection from="and" to="6/git" with="op4"/>
+<Word name="-" positionX="850" positionY="300"/>
+<Connection from="6/git" to="-" with="polarity"/>
+<Connection from="6/git" to="imperative" with="mode"/>
+<Word name="5/iste" positionX="1050" positionY="300"/>
+<Connection from="6/git" to="5/iste"/>
+<Connection from="5/iste" to="o" with="ARG0"/>
+<Word name="8/siz" positionX="1050" positionY="200"/>
+<Connection from="and" to="8/siz" with="op5"/>
+<Word name="7/para" positionX="950" positionY="300"/>
+<Connection from="8/siz" to="7/para"/>
+</Amr>

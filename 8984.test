@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/biri" positionX="750" positionY="100"/>
+<Word name="2/efendi" positionX="650" positionY="200"/>
+<Connection from="3/biri" to="2/efendi" with="mod"/>
+<Word name="1/çok" positionX="550" positionY="300"/>
+<Connection from="2/efendi" to="1/çok" with="degree"/>
+</Amr>

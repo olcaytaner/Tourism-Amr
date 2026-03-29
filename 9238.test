@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/enfes" positionX="750" positionY="100"/>
+<Word name="3/restoran" positionX="650" positionY="200"/>
+<Connection from="4/enfes" to="3/restoran"/>
+<Word name="1/ala 2/carte" positionX="550" positionY="300"/>
+<Connection from="3/restoran" to="1/ala 2/carte"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/uyumlu" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="2/uyumlu" to="o" with="ARG0"/>
+<Word name="1/gayet" positionX="750" positionY="200"/>
+<Connection from="2/uyumlu" to="1/gayet" with="degree"/>
+</Amr>

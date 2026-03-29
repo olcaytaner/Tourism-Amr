@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/tesis" positionX="750" positionY="100"/>
+<Word name="3/aile" positionX="650" positionY="200"/>
+<Connection from="1/tesis" to="3/aile" with="beneficiary"/>
+<Word name="2/çocuklu" positionX="550" positionY="300"/>
+<Connection from="3/aile" to="2/çocuklu" with="mod"/>
+</Amr>

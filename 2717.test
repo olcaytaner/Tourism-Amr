@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/tavsiye" positionX="750" positionY="100"/>
+<Word name="1/tesis" positionX="650" positionY="200"/>
+<Connection from="4/tavsiye" to="1/tesis"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/tesis" to="o" with="poss"/>
+<Word name="2/tabii" positionX="750" positionY="200"/>
+<Connection from="4/tavsiye" to="2/tabii" with="manner"/>
+<Word name="3/ki" positionX="650" positionY="300"/>
+<Connection from="2/tabii" to="3/ki"/>
+</Amr>

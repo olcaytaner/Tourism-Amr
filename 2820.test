@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/gör" positionX="750" positionY="100"/>
+<Word name="1/havuz" positionX="650" positionY="200"/>
+<Connection from="2/gör" to="1/havuz" with="ARG1"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="2/gör" to="ben" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="2/gör" to="-" with="polarity"/>
+</Amr>

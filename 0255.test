@@ -1,0 +1,13 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/harika" positionX="650" positionY="200"/>
+<Connection from="and" to="4/harika" with="op1"/>
+<Word name="1/otel" positionX="550" positionY="300"/>
+<Connection from="4/harika" to="1/otel"/>
+<Word name="6/bayıl" positionX="750" positionY="200"/>
+<Connection from="and" to="6/bayıl" with="op2"/>
+<Word name="5/ailecek" positionX="650" positionY="300"/>
+<Connection from="6/bayıl" to="5/ailecek" with="cotheme"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="6/bayıl" to="biz" with="ARG0"/>
+</Amr>

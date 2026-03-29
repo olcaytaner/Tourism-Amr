@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/değil" positionX="750" positionY="100"/>
+<Word name="1/yemek" positionX="650" positionY="200"/>
+<Connection from="4/değil" to="1/yemek" with="domain"/>
+<Word name="2/çok" positionX="750" positionY="200"/>
+<Connection from="4/değil" to="2/çok" with="degree"/>
+<Word name="3/güzel" positionX="850" positionY="200"/>
+<Connection from="4/değil" to="3/güzel" with="mod"/>
+<Word name="-" positionX="950" positionY="200"/>
+<Connection from="4/değil" to="-" with="polarity"/>
+</Amr>

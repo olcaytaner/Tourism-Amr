@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/et" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/et" to="o" with="ARG0"/>
+<Word name="1/oda" positionX="750" positionY="200"/>
+<Connection from="6/et" to="1/oda" with="ARG1"/>
+<Word name="and" positionX="850" positionY="200"/>
+<Connection from="6/et" to="and"/>
+<Word name="4/güzel" positionX="750" positionY="300"/>
+<Connection from="and" to="4/güzel" with="manner"/>
+<Word name="2/tertemiz" positionX="850" positionY="300"/>
+<Connection from="and" to="2/tertemiz" with="manner"/>
+<Word name="5/dizayn" positionX="950" positionY="200"/>
+<Connection from="6/et" to="5/dizayn"/>
+</Amr>

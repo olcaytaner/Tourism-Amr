@@ -1,0 +1,12 @@
+<Amr>
+<Word name="2/iyi" positionX="750" positionY="100"/>
+<Word name="person" positionX="650" positionY="200"/>
+<Connection from="2/iyi" to="person"/>
+<Word name="name" positionX="550" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/floransa" positionX="450" positionY="400"/>
+<Connection from="name" to="1/floransa" with="op1"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Connection from="2/iyi" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="have-degree" positionX="750" positionY="100"/>
+<Word name="1/tesis" positionX="650" positionY="200"/>
+<Connection from="have-degree" to="1/tesis" with="ARG4"/>
+<Word name="3/küçük" positionX="750" positionY="200"/>
+<Connection from="have-degree" to="3/küçük" with="ARG2"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="have-degree" to="o" with="ARG1"/>
+</Amr>

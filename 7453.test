@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/aciz" positionX="750" positionY="100"/>
+<Word name="3/kul" positionX="650" positionY="200"/>
+<Connection from="6/aciz" to="3/kul"/>
+<Word name="2/asla" positionX="550" positionY="300"/>
+<Connection from="3/kul" to="2/asla" with="mod"/>
+<Word name="5/de" positionX="750" positionY="200"/>
+<Connection from="6/aciz" to="5/de"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="5/de" to="o" with="ARG0"/>
+<Word name="4/günaydın" positionX="750" positionY="300"/>
+<Connection from="5/de" to="4/günaydın"/>
+</Amr>

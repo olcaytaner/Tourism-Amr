@@ -1,0 +1,9 @@
+<Amr>
+<Word name="var" positionX="750" positionY="100"/>
+<Word name="şey" positionX="650" positionY="200"/>
+<Connection from="var" to="şey" with="ARG1"/>
+<Word name="her" positionX="550" positionY="300"/>
+<Connection from="şey" to="her" with="mod"/>
+<Word name="1/açık 2/büfe" positionX="750" positionY="200"/>
+<Connection from="var" to="1/açık 2/büfe" with="location"/>
+</Amr>

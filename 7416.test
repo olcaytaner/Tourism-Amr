@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/uygun" positionX="750" positionY="100"/>
+<Word name="1/çocuk" positionX="650" positionY="200"/>
+<Connection from="4/uygun" to="1/çocuk" with="cause"/>
+<Word name="3/çok" positionX="750" positionY="200"/>
+<Connection from="4/uygun" to="3/çok" with="degree"/>
+</Amr>

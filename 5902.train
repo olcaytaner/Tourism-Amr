@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="12/etki" positionX="650" positionY="200"/>
+<Connection from="and" to="12/etki" with="op1"/>
+<Word name="11/çok" positionX="550" positionY="300"/>
+<Connection from="12/etki" to="11/çok" with="degree"/>
+<Word name="9/gel" positionX="750" positionY="200"/>
+<Connection from="and" to="9/gel" with="op2"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="9/gel" to="biz" with="ARG0"/>
+<Word name="5/neden" positionX="750" positionY="300"/>
+<Connection from="9/gel" to="5/neden"/>
+<Word name="4/organizasyon" positionX="650" positionY="400"/>
+<Connection from="5/neden" to="4/organizasyon" with="mod"/>
+<Word name="3/düzenle" positionX="550" positionY="500"/>
+<Connection from="4/organizasyon" to="3/düzenle"/>
+<Word name="1/ile" positionX="450" positionY="600"/>
+<Connection from="3/düzenle" to="1/ile"/>
+<Word name="2/ile" positionX="350" positionY="700"/>
+<Connection from="1/ile" to="2/ile"/>
+<Word name="6/ile" positionX="750" positionY="400"/>
+<Connection from="5/neden" to="6/ile"/>
+<Word name="8/otel" positionX="850" positionY="300"/>
+<Connection from="9/gel" to="8/otel" with="ARG1"/>
+<Word name="7/bu" positionX="750" positionY="400"/>
+<Connection from="8/otel" to="7/bu"/>
+</Amr>

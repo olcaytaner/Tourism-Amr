@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/var" positionX="750" positionY="100"/>
+<Word name="3/facia" positionX="650" positionY="200"/>
+<Connection from="4/var" to="3/facia" with="ARG1"/>
+<Word name="2/kap" positionX="550" positionY="300"/>
+<Connection from="3/facia" to="2/kap" with="mod"/>
+<Word name="1/şezlong" positionX="450" positionY="400"/>
+<Connection from="2/kap" to="1/şezlong" with="ARG1"/>
+</Amr>

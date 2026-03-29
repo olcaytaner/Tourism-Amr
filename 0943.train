@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/gör" positionX="750" positionY="100"/>
+<Word name="rate-entity" positionX="650" positionY="200"/>
+<Connection from="3/gör" to="rate-entity"/>
+<Word name="1/bir" positionX="550" positionY="300"/>
+<Connection from="rate-entity" to="1/bir" with="frequency"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/gör" to="ben" with="ARG0"/>
+</Amr>

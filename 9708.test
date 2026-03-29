@@ -1,0 +1,14 @@
+<Amr>
+<Word name="5/görüş" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/görüş" to="o" with="ARG0"/>
+<Word name="2/önce" positionX="750" positionY="200"/>
+<Connection from="5/görüş" to="2/önce" with="manner"/>
+<Word name="1/daha" positionX="650" positionY="300"/>
+<Connection from="2/önce" to="1/daha" with="manner"/>
+<Word name="3/kendi" positionX="850" positionY="200"/>
+<Connection from="5/görüş" to="3/kendi"/>
+<Connection from="3/kendi" to="o" with="poss"/>
+<Word name="4/ile" positionX="850" positionY="300"/>
+<Connection from="3/kendi" to="4/ile"/>
+</Amr>

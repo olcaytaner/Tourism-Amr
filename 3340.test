@@ -1,0 +1,11 @@
+<Amr>
+<Word name="person" positionX="750" positionY="100"/>
+<Word name="name" positionX="650" positionY="200"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/mehmet" positionX="550" positionY="300"/>
+<Connection from="name" to="1/mehmet" with="op1"/>
+<Word name="2/sabri " positionX="650" positionY="300"/>
+<Connection from="name" to="2/sabri " with="op2"/>
+<Word name=" 3/kan" positionX="750" positionY="300"/>
+<Connection from="name" to=" 3/kan" with="op3"/>
+</Amr>

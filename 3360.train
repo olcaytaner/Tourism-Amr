@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/büyük" positionX="750" positionY="100"/>
+<Word name="otel" facility" positionX="650" positionY="200"/>
+<Connection from="1/büyük" to="otel:ARG1 facility"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="1/büyük" to="-" with="polarity"/>
+</Amr>

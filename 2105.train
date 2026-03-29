@@ -1,0 +1,14 @@
+<Amr>
+<Word name="5/tavsiye 6/et" positionX="750" positionY="100"/>
+<Word name="3/neden" positionX="650" positionY="200"/>
+<Connection from="5/tavsiye 6/et" to="3/neden" with="cause"/>
+<Word name="2/belirt" positionX="550" positionY="300"/>
+<Connection from="3/neden" to="2/belirt" with="ARG1-of"/>
+<Word name="1/aşağı" positionX="450" positionY="400"/>
+<Connection from="2/belirt" to="1/aşağı" with="location"/>
+<Word name="ben" positionX="550" positionY="400"/>
+<Connection from="2/belirt" to="ben" with="ARG0"/>
+<Connection from="5/tavsiye 6/et" to="ben" with="ARG0"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="5/tavsiye 6/et" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="1/ufak" positionX="750" positionY="100"/>
+<Word name="2/oda" positionX="650" positionY="200"/>
+<Connection from="1/ufak" to="2/oda" with="domain"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="2/oda" to="biz" with="poss"/>
+</Amr>

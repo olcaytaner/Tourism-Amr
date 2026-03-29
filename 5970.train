@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/uygun" positionX="750" positionY="100"/>
+<Word name="2/zevk" positionX="650" positionY="200"/>
+<Connection from="3/uygun" to="2/zevk" with="beneficiary"/>
+<Word name="1/damak" positionX="550" positionY="300"/>
+<Connection from="2/zevk" to="1/damak" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="3/uygun" to="o" with="domain"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="3/uygun" to="-" with="polarity"/>
+</Amr>

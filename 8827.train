@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/temiz" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/temiz" to="o" with="domain"/>
+<Word name="1/o 2/kadar" positionX="750" positionY="200"/>
+<Connection from="3/temiz" to="1/o 2/kadar" with="degree"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="3/temiz" to="-" with="polarity"/>
+</Amr>

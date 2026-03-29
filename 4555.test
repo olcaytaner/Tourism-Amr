@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/puan 6/ver" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/puan 6/ver" to="ben" with="ARG0"/>
+<Word name="2/ol" positionX="750" positionY="200"/>
+<Connection from="5/puan 6/ver" to="2/ol" with="cause"/>
+<Word name="1/ortalama" positionX="650" positionY="300"/>
+<Connection from="2/ol" to="1/ortalama" with="mod"/>
+</Amr>

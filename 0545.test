@@ -1,0 +1,5 @@
+<Amr>
+<Word name="1/denk" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="1/denk" to="o" with="domain"/>
+</Amr>

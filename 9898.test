@@ -1,0 +1,5 @@
+<Amr>
+<Word name="7/gönder 1/eylül" positionX="750" positionY="100"/>
+<Word name="2/ay" positionX="650" positionY="200"/>
+<Connection from="7/gönder 1/eylül" to="2/ay"/>
+</Amr>

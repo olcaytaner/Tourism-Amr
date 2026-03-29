@@ -1,0 +1,23 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/yok" positionX="650" positionY="200"/>
+<Connection from="and" to="4/yok" with="op1"/>
+<Word name="2/yakın" positionX="550" positionY="300"/>
+<Connection from="4/yok" to="2/yakın" with="location"/>
+<Word name="1/sahil" positionX="450" positionY="400"/>
+<Connection from="2/yakın" to="1/sahil" with="mod"/>
+<Word name="3/tuvalet" positionX="650" positionY="300"/>
+<Connection from="4/yok" to="3/tuvalet" with="ARG1"/>
+<Word name="9/gerek" positionX="750" positionY="200"/>
+<Connection from="and" to="9/gerek" with="op1"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="9/gerek" to="siz" with="ARG0"/>
+<Word name="8/yürü" positionX="750" positionY="300"/>
+<Connection from="9/gerek" to="8/yürü" with="ARG1"/>
+<Word name="6/metre" positionX="650" positionY="400"/>
+<Connection from="8/yürü" to="6/metre" with="distance"/>
+<Word name="5/100" positionX="550" positionY="500"/>
+<Connection from="6/metre" to="5/100" with="quant"/>
+<Word name="metre" positionX="650" positionY="500"/>
+<Connection from="6/metre" to="metre" with="unit"/>
+</Amr>

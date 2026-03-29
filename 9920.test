@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/uy" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/uy" to="o" with="ARG0"/>
+<Word name="2/damak 3/tat" positionX="750" positionY="200"/>
+<Connection from="4/uy" to="2/damak 3/tat" with="ARG1"/>
+<Word name="1/biz" positionX="650" positionY="300"/>
+<Connection from="2/damak 3/tat" to="1/biz" with="poss"/>
+</Amr>

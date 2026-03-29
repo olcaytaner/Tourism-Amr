@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/kal" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="6/kal" to="ben" with="ARG0"/>
+<Word name="2/fiyat" positionX="750" positionY="200"/>
+<Connection from="6/kal" to="2/fiyat" with="mod"/>
+<Word name="1/o" positionX="650" positionY="300"/>
+<Connection from="2/fiyat" to="1/o"/>
+<Word name="5/otel" positionX="850" positionY="200"/>
+<Connection from="6/kal" to="5/otel" with="ARG1"/>
+<Word name="4/iyi" positionX="750" positionY="300"/>
+<Connection from="5/otel" to="4/iyi" with="mod"/>
+<Word name="3/daha" positionX="650" positionY="400"/>
+<Connection from="4/iyi" to="3/daha" with="manner"/>
+</Amr>

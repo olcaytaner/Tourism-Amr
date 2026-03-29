@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/yap" positionX="750" positionY="100"/>
+<Word name="1/mail" positionX="650" positionY="200"/>
+<Connection from="4/yap" to="1/mail" with="medium"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="4/yap" to="ben" with="ARG0"/>
+</Amr>

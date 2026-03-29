@@ -1,0 +1,7 @@
+<Amr>
+<Word name="var" positionX="750" positionY="100"/>
+<Word name="2/yosun" positionX="650" positionY="200"/>
+<Connection from="var" to="2/yosun" with="ARG1"/>
+<Word name="1/deniz" positionX="750" positionY="200"/>
+<Connection from="var" to="1/deniz" with="location"/>
+</Amr>

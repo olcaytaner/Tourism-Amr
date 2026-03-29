@@ -1,0 +1,7 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="2/git" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="2/git" with="ARG1"/>
+<Word name="1/ailece" positionX="550" positionY="300"/>
+<Connection from="2/git" to="1/ailece" with="manner"/>
+</Amr>

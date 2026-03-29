@@ -1,0 +1,21 @@
+<Amr>
+<Word name="4/memnun" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/memnun" to="ben" with="poss"/>
+<Word name="person" positionX="750" positionY="200"/>
+<Connection from="4/memnun" to="person"/>
+<Word name="name" positionX="650" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/ets" positionX="550" positionY="400"/>
+<Connection from="name" to="1/ets" with="op1"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="2/de" positionX="850" positionY="300"/>
+<Connection from="person" to="2/de"/>
+<Word name="sen" positionX="750" positionY="400"/>
+<Connection from="2/de" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="850" positionY="400"/>
+<Connection from="2/de" to="imperative" with="mode"/>
+<Word name="3/çok" positionX="850" positionY="200"/>
+<Connection from="4/memnun" to="3/çok" with="degree"/>
+</Amr>

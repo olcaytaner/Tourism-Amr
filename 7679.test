@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/tatil 5/yap" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="4/tatil 5/yap" to="biz" with="ARG0"/>
+<Word name="1/eş" positionX="750" positionY="200"/>
+<Connection from="4/tatil 5/yap" to="1/eş" with="instrument"/>
+<Word name="3/hafta" positionX="850" positionY="200"/>
+<Connection from="4/tatil 5/yap" to="3/hafta" with="ARG1"/>
+<Word name="2/1" positionX="750" positionY="300"/>
+<Connection from="3/hafta" to="2/1"/>
+</Amr>

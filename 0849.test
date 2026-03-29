@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/normal" positionX="750" positionY="100"/>
+<Word name="2/ücret" positionX="650" positionY="200"/>
+<Connection from="4/normal" to="2/ücret"/>
+<Word name="1/ver" positionX="550" positionY="300"/>
+<Connection from="2/ücret" to="1/ver" with="mod"/>
+<Word name="3/göre" positionX="650" positionY="300"/>
+<Connection from="2/ücret" to="3/göre"/>
+</Amr>

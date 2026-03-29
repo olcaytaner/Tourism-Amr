@@ -1,0 +1,25 @@
+<Amr>
+<Word name="11/ol" positionX="750" positionY="100"/>
+<Word name="7/ol" positionX="650" positionY="200"/>
+<Connection from="11/ol" to="7/ol" with="cond"/>
+<Word name="1/sadece" positionX="550" positionY="300"/>
+<Connection from="7/ol" to="1/sadece" with="manner"/>
+<Word name="6/ilgili" positionX="650" positionY="300"/>
+<Connection from="7/ol" to="6/ilgili" with="mod"/>
+<Word name="2/yemek" positionX="550" positionY="400"/>
+<Connection from="6/ilgili" to="2/yemek"/>
+<Word name="3/üzeri" positionX="450" positionY="500"/>
+<Connection from="2/yemek" to="3/üzeri"/>
+<Word name="sen" positionX="350" positionY="600"/>
+<Connection from="3/üzeri" to="sen" with="poss"/>
+<Word name="5/daha" positionX="650" positionY="400"/>
+<Connection from="6/ilgili" to="5/daha" with="manner"/>
+<Word name="4/biraz" positionX="550" positionY="500"/>
+<Connection from="5/daha" to="4/biraz" with="manner"/>
+<Word name="10/güzel" positionX="750" positionY="200"/>
+<Connection from="11/ol" to="10/güzel" with="ARG0"/>
+<Word name="9/daha" positionX="650" positionY="300"/>
+<Connection from="10/güzel" to="9/daha" with="manner"/>
+<Word name="8/çok" positionX="550" positionY="400"/>
+<Connection from="9/daha" to="8/çok" with="degree"/>
+</Amr>

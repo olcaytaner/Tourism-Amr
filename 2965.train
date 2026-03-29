@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/al" positionX="750" positionY="100"/>
+<Word name="2/hizmet" positionX="650" positionY="200"/>
+<Connection from="3/al" to="2/hizmet" with="ARG1"/>
+<Word name="1/iyi" positionX="550" positionY="300"/>
+<Connection from="2/hizmet" to="1/iyi" with="mod"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/al" to="ben" with="ARG0"/>
+</Amr>

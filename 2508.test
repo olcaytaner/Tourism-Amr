@@ -1,0 +1,13 @@
+<Amr>
+<Word name="3/düşün" positionX="750" positionY="100"/>
+<Word name="2/tur" positionX="650" positionY="200"/>
+<Connection from="3/düşün" to="2/tur" with="ARG1"/>
+<Word name="province" positionX="550" positionY="300"/>
+<Connection from="2/tur" to="province" with="mod"/>
+<Word name="karadeniz" positionX="450" positionY="400"/>
+<Connection from="province" to="karadeniz"/>
+<Word name="1/karadeniz" positionX="550" positionY="400"/>
+<Connection from="province" to="1/karadeniz" with="op1"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="3/düşün" to="ben" with="ARG0"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/git" positionX="750" positionY="100"/>
+<Word name="1/o" positionX="650" positionY="200"/>
+<Connection from="3/git" to="1/o" with="cause"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="3/git" to="biz" with="ARG0"/>
+</Amr>

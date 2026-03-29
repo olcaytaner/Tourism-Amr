@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/karşıla" positionX="750" positionY="100"/>
+<Word name="2/günden" positionX="650" positionY="200"/>
+<Connection from="4/karşıla" to="2/günden" with="time"/>
+<Word name="1/ilk" positionX="550" positionY="300"/>
+<Connection from="2/günden" to="1/ilk" with="mod"/>
+<Word name="3/GÜLERYÜZLE" positionX="750" positionY="200"/>
+<Connection from="4/karşıla" to="3/GÜLERYÜZLE" with="manner"/>
+</Amr>

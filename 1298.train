@@ -1,0 +1,16 @@
+<Amr>
+<Word name="6/eğlen" positionX="750" positionY="100"/>
+<Word name="5/çok" positionX="650" positionY="200"/>
+<Connection from="6/eğlen" to="5/çok" with="degree"/>
+<Word name="biz" positionX="750" positionY="200"/>
+<Connection from="6/eğlen" to="biz" with="ARG0"/>
+<Word name="4/otel" positionX="850" positionY="200"/>
+<Connection from="6/eğlen" to="4/otel" with="location"/>
+<Word name="3/bu" positionX="750" positionY="300"/>
+<Connection from="4/otel" to="3/bu" with="mod"/>
+<Word name="2/geçir" positionX="850" positionY="300"/>
+<Connection from="4/otel" to="2/geçir" with=" location-of"/>
+<Word name="1/balay" positionX="750" positionY="400"/>
+<Connection from="2/geçir" to="1/balay" with="ARG1"/>
+<Connection from="2/geçir" to="biz" with="ARG0"/>
+</Amr>

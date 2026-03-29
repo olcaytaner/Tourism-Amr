@@ -1,0 +1,13 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="3/bekle" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="3/bekle"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="3/bekle" to="o" with="ARG0"/>
+<Word name="1/daha" positionX="650" positionY="300"/>
+<Connection from="3/bekle" to="1/daha" with="manner"/>
+<Word name="2/ne" positionX="750" positionY="300"/>
+<Connection from="3/bekle" to="2/ne" with="ARG1"/>
+<Word name="4/ki" positionX="850" positionY="300"/>
+<Connection from="3/bekle" to="4/ki"/>
+</Amr>

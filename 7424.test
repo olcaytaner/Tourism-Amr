@@ -1,0 +1,19 @@
+<Amr>
+<Word name="9/müzik" positionX="750" positionY="100"/>
+<Word name="1/ayrıca" positionX="650" positionY="200"/>
+<Connection from="9/müzik" to="1/ayrıca" with="manner"/>
+<Word name="3/clup" positionX="750" positionY="200"/>
+<Connection from="9/müzik" to="3/clup"/>
+<Word name="2/beach" positionX="650" positionY="300"/>
+<Connection from="3/clup" to="2/beach" with="mod"/>
+<Word name="4/gibi" positionX="750" positionY="300"/>
+<Connection from="3/clup" to="4/gibi"/>
+<Word name="6/boy" positionX="850" positionY="200"/>
+<Connection from="9/müzik" to="6/boy" with="mod"/>
+<Word name="5/gün" positionX="750" positionY="300"/>
+<Connection from="6/boy" to="5/gün"/>
+<Word name="8/ses" positionX="950" positionY="200"/>
+<Connection from="9/müzik" to="8/ses" with="mod"/>
+<Word name="7/son" positionX="850" positionY="300"/>
+<Connection from="8/ses" to="7/son" with="mod"/>
+</Amr>

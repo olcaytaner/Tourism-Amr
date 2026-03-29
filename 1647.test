@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/talep 8/et" positionX="750" positionY="100"/>
+<Word name="2/gün" positionX="650" positionY="200"/>
+<Connection from="7/talep 8/et" to="2/gün" with="time"/>
+<Word name="1/ertesi" positionX="550" positionY="300"/>
+<Connection from="2/gün" to="1/ertesi" with="mod"/>
+<Word name="5/gör" positionX="750" positionY="200"/>
+<Connection from="7/talep 8/et" to="5/gör" with="time"/>
+<Word name="4/temizle" positionX="650" positionY="300"/>
+<Connection from="5/gör" to="4/temizle" with="ARG1"/>
+<Word name="3/oda" positionX="550" positionY="400"/>
+<Connection from="4/temizle" to="3/oda" with="poss"/>
+<Word name="6/temizlik" positionX="850" positionY="200"/>
+<Connection from="7/talep 8/et" to="6/temizlik" with="ARG1"/>
+<Word name="biz" positionX="950" positionY="200"/>
+<Connection from="7/talep 8/et" to="biz" with="ARG0"/>
+</Amr>

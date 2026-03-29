@@ -1,0 +1,25 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/bağ" positionX="650" positionY="200"/>
+<Connection from="and" to="2/bağ" with="op1"/>
+<Word name="1/şirket" positionX="550" positionY="300"/>
+<Connection from="2/bağ" to="1/şirket" with="mod"/>
+<Word name="4/bağ" positionX="750" positionY="200"/>
+<Connection from="and" to="4/bağ" with="op2"/>
+<Word name="3/şirket" positionX="650" positionY="300"/>
+<Connection from="4/bağ" to="3/şirket" with="mod"/>
+<Word name="6/bağ" positionX="850" positionY="200"/>
+<Connection from="and" to="6/bağ" with="op3"/>
+<Word name="5/şirket" positionX="750" positionY="300"/>
+<Connection from="6/bağ" to="5/şirket" with="mod"/>
+<Word name="8/bağ" positionX="950" positionY="200"/>
+<Connection from="and" to="8/bağ" with="op4"/>
+<Word name="7/şirket" positionX="850" positionY="300"/>
+<Connection from="8/bağ" to="7/şirket" with="mod"/>
+<Word name="10/bağ" positionX="1050" positionY="200"/>
+<Connection from="and" to="10/bağ" with="op5"/>
+<Word name="9/şirket" positionX="950" positionY="300"/>
+<Connection from="10/bağ" to="9/şirket" with="mod"/>
+<Word name="11/şirket" positionX="1050" positionY="300"/>
+<Connection from="10/bağ" to="11/şirket" with="location"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/konu:location" positionX="750" positionY="100"/>
+<Word name="1/özellikle" positionX="650" positionY="200"/>
+<Connection from="3/konu:location" to="1/özellikle" with="manner"/>
+<Word name="2/yemek" positionX="750" positionY="200"/>
+<Connection from="3/konu:location" to="2/yemek" with="mod"/>
+</Amr>

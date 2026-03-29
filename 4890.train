@@ -1,0 +1,27 @@
+<Amr>
+<Word name="10/imkansız" positionX="750" positionY="100"/>
+<Word name="9/bul" positionX="650" positionY="200"/>
+<Connection from="10/imkansız" to="9/bul"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="9/bul" to="o" with="ARG0"/>
+<Word name="person" positionX="650" positionY="300"/>
+<Connection from="9/bul" to="person"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/bodrum" positionX="450" positionY="500"/>
+<Connection from="name" to="1/bodrum" with="op1"/>
+<Word name="-" positionX="650" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="2/da" positionX="750" positionY="400"/>
+<Connection from="person" to="2/da"/>
+<Word name="8/otel" positionX="750" positionY="300"/>
+<Connection from="9/bul" to="8/otel" with="ARG1"/>
+<Word name="4/çevrili" positionX="650" positionY="400"/>
+<Connection from="8/otel" to="4/çevrili" with="mod"/>
+<Word name="3/ağaç" positionX="550" positionY="500"/>
+<Connection from="4/çevrili" to="3/ağaç" with="mod"/>
+<Word name="6/yeşil" positionX="750" positionY="400"/>
+<Connection from="8/otel" to="6/yeşil" with="mod"/>
+<Word name="5/böylesine" positionX="650" positionY="500"/>
+<Connection from="6/yeşil" to="5/böylesine" with="manner"/>
+</Amr>

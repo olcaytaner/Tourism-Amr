@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/var" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/var" to="o" with="ARG0"/>
+<Word name="2/müzik" positionX="750" positionY="200"/>
+<Connection from="3/var" to="2/müzik"/>
+<Word name="1/çan" positionX="650" positionY="300"/>
+<Connection from="2/müzik" to="1/çan" with="mod"/>
+<Word name="4/sadece" positionX="850" positionY="200"/>
+<Connection from="3/var" to="4/sadece" with="manner"/>
+</Amr>

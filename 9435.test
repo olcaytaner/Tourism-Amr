@@ -1,0 +1,9 @@
+<Amr>
+<Word name="1/haket" positionX="750" positionY="100"/>
+<Word name="2/o" positionX="650" positionY="200"/>
+<Connection from="1/haket" to="2/o" with="ARG1"/>
+<Word name="3/para" positionX="750" positionY="200"/>
+<Connection from="1/haket" to="3/para" with="ARG1"/>
+<Word name="4/." positionX="850" positionY="200"/>
+<Connection from="1/haket" to="4/." with="ARG1"/>
+</Amr>

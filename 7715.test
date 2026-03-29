@@ -1,0 +1,18 @@
+<Amr>
+<Word name="7/ol" positionX="750" positionY="100"/>
+<Word name="5/doldur" positionX="650" positionY="200"/>
+<Connection from="7/ol" to="5/doldur"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="5/doldur" to="onlar" with="ARG0"/>
+<Word name="2/servis" positionX="650" positionY="300"/>
+<Connection from="5/doldur" to="2/servis" with="mod"/>
+<Word name="1/oda" positionX="550" positionY="400"/>
+<Connection from="2/servis" to="1/oda" with="mod"/>
+<Word name="4/bar" positionX="750" positionY="300"/>
+<Connection from="5/doldur" to="4/bar" with="mod"/>
+<Word name="3/mini" positionX="650" positionY="400"/>
+<Connection from="4/bar" to="3/mini" with="mod"/>
+<Word name="6/aksa" positionX="750" positionY="200"/>
+<Connection from="7/ol" to="6/aksa" with="ARG0"/>
+<Connection from="6/aksa" to="onlar" with="ARG0"/>
+</Amr>

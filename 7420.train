@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/iyi" positionX="750" positionY="100"/>
+<Word name="have-degree" positionX="650" positionY="200"/>
+<Connection from="4/iyi" to="have-degree" with="ARG1-of"/>
+<Word name="2/otel" positionX="550" positionY="300"/>
+<Connection from="have-degree" to="2/otel" with="ARG4"/>
+<Word name="1/diğer" positionX="450" positionY="400"/>
+<Connection from="2/otel" to="1/diğer" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="4/iyi" to="o" with="domain"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="4/iyi" to="-" with="polarity"/>
+</Amr>

@@ -1,0 +1,40 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="16/uzat" positionX="650" positionY="200"/>
+<Connection from="and" to="16/uzat" with="op1"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="16/uzat" to="onlar" with="ARG0"/>
+<Word name="14/sırıt 15/sırıt" positionX="650" positionY="300"/>
+<Connection from="16/uzat" to="14/sırıt 15/sırıt"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="14/sırıt 15/sırıt" to="o" with="ARG0"/>
+<Word name="11/çık" positionX="750" positionY="200"/>
+<Connection from="and" to="11/çık" with="op2"/>
+<Connection from="11/çık" to="o" with="ARG0"/>
+<Word name="2/karışıklık" positionX="750" positionY="300"/>
+<Connection from="11/çık" to="2/karışıklık" with="location"/>
+<Word name="1/bu" positionX="650" positionY="400"/>
+<Connection from="2/karışıklık" to="1/bu"/>
+<Word name="8/yer" positionX="850" positionY="300"/>
+<Connection from="11/çık" to="8/yer"/>
+<Word name="7/ol" positionX="750" positionY="400"/>
+<Connection from="8/yer" to="7/ol"/>
+<Word name="ben" positionX="650" positionY="500"/>
+<Connection from="7/ol" to="ben" with="poss"/>
+<Word name="3/bak" positionX="750" positionY="500"/>
+<Connection from="7/ol" to="3/bak"/>
+<Connection from="3/bak" to="ben" with="ARG0"/>
+<Word name="6/emin" positionX="850" positionY="500"/>
+<Connection from="7/ol" to="6/emin" with="mod"/>
+<Word name="5/çok" positionX="750" positionY="600"/>
+<Connection from="6/emin" to="5/çok" with="degree"/>
+<Word name="4/en" positionX="650" positionY="700"/>
+<Connection from="5/çok" to="4/en" with="manner"/>
+<Word name="10/alt" positionX="850" positionY="400"/>
+<Connection from="8/yer" to="10/alt"/>
+<Word name="9/pike" positionX="750" positionY="500"/>
+<Connection from="10/alt" to="9/pike" with="mod"/>
+<Word name="12/telefon" positionX="950" positionY="300"/>
+<Connection from="11/çık" to="12/telefon"/>
+<Connection from="12/telefon" to="ben" with="poss"/>
+</Amr>

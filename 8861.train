@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/sonlan" positionX="750" positionY="100"/>
+<Word name="1/misafir" positionX="650" positionY="200"/>
+<Connection from="5/sonlan" to="1/misafir" with="ARG0"/>
+<Word name="2/görüşme" positionX="750" positionY="200"/>
+<Connection from="5/sonlan" to="2/görüşme" with="ARG1"/>
+<Word name="3/tek 4/taraf" positionX="850" positionY="200"/>
+<Connection from="5/sonlan" to="3/tek 4/taraf" with="manner"/>
+</Amr>

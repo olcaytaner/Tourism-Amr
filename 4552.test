@@ -1,0 +1,15 @@
+<Amr>
+<Word name="1/teşekkür" positionX="750" positionY="100"/>
+<Word name="4/ekip" positionX="650" positionY="200"/>
+<Connection from="1/teşekkür" to="4/ekip"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="4/ekip" to="person"/>
+<Word name="name" positionX="450" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/sapanca" positionX="350" positionY="500"/>
+<Connection from="name" to="3/sapanca" with="op1"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="2/ne" positionX="650" positionY="400"/>
+<Connection from="person" to="2/ne" with="mod"/>
+</Amr>

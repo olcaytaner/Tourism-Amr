@@ -1,0 +1,35 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="7/ol" positionX="650" positionY="200"/>
+<Connection from="and" to="7/ol" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="7/ol" to="o" with="ARG0"/>
+<Word name="2/önceden" positionX="650" positionY="300"/>
+<Connection from="7/ol" to="2/önceden" with="manner"/>
+<Word name="1/daha" positionX="550" positionY="400"/>
+<Connection from="2/önceden" to="1/daha" with="manner"/>
+<Word name="6/şans" positionX="750" positionY="300"/>
+<Connection from="7/ol" to="6/şans"/>
+<Word name="ben" positionX="650" positionY="400"/>
+<Connection from="6/şans" to="ben" with="poss"/>
+<Word name="5/izle" positionX="750" positionY="400"/>
+<Connection from="6/şans" to="5/izle" with="mod"/>
+<Word name="4/final" positionX="650" positionY="500"/>
+<Connection from="5/izle" to="4/final"/>
+<Word name="person" positionX="550" positionY="600"/>
+<Connection from="4/final" to="person"/>
+<Word name="name" positionX="450" positionY="700"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="3/survivor" positionX="350" positionY="800"/>
+<Connection from="name" to="3/survivor" with="op1"/>
+<Word name="-" positionX="550" positionY="700"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="9/beğen" positionX="750" positionY="200"/>
+<Connection from="and" to="9/beğen" with="op2"/>
+<Connection from="9/beğen" to="ben" with="ARG0"/>
+<Word name="8/çok" positionX="750" positionY="300"/>
+<Connection from="9/beğen" to="8/çok" with="degree"/>
+<Word name="10/otel" positionX="850" positionY="300"/>
+<Connection from="9/beğen" to="10/otel" with="ARG1"/>
+<Connection from="10/otel" to="o" with="poss"/>
+</Amr>

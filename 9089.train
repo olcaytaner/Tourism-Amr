@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/var" positionX="750" positionY="100"/>
+<Word name="3/konum" positionX="650" positionY="200"/>
+<Connection from="4/var" to="3/konum" with="domain"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="3/konum" to="o" with="poss"/>
+<Word name="1/merkezi" positionX="650" positionY="300"/>
+<Connection from="3/konum" to="1/merkezi" with="mod"/>
+</Amr>

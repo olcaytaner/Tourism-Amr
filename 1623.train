@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/oda" positionX="750" positionY="100"/>
+<Word name="3/güzel" positionX="650" positionY="200"/>
+<Connection from="5/oda" to="3/güzel" with="mod"/>
+<Word name="2/derece" positionX="550" positionY="300"/>
+<Connection from="3/güzel" to="2/derece" with="degree"/>
+<Word name="1/inanılmaz" positionX="450" positionY="400"/>
+<Connection from="2/derece" to="1/inanılmaz" with="mod"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="5/oda" to="o" with="domain"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/güzel" positionX="750" positionY="100"/>
+<Word name="3/sunum" positionX="650" positionY="200"/>
+<Connection from="4/güzel" to="3/sunum" with="domain"/>
+<Word name="1/açık 2/büfe" positionX="550" positionY="300"/>
+<Connection from="3/sunum" to="1/açık 2/büfe" with="mod"/>
+</Amr>

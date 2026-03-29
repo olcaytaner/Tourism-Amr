@@ -1,0 +1,9 @@
+<Amr>
+<Word name="ol" positionX="750" positionY="100"/>
+<Word name="6/tesis" positionX="650" positionY="200"/>
+<Connection from="ol" to="6/tesis" with="ARG0"/>
+<Word name="1/doğa" positionX="750" positionY="200"/>
+<Connection from="ol" to="1/doğa" with="ARG2"/>
+<Word name="2/iç 3/iç" positionX="850" positionY="200"/>
+<Connection from="ol" to="2/iç 3/iç" with="ARG1"/>
+</Amr>

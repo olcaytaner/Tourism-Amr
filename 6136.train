@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/kalite:location" positionX="750" positionY="100"/>
+<Word name="3/otel" positionX="650" positionY="200"/>
+<Connection from="4/kalite:location" to="3/otel" with="mod"/>
+<Word name="2/yıldızlı" positionX="550" positionY="300"/>
+<Connection from="3/otel" to="2/yıldızlı" with="mod"/>
+<Word name="1/5" positionX="450" positionY="400"/>
+<Connection from="2/yıldızlı" to="1/5"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="4/kalite:location" to="-" with="polarity"/>
+</Amr>

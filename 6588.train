@@ -1,0 +1,14 @@
+<Amr>
+<Word name="6/yok" positionX="750" positionY="100"/>
+<Word name="2/ücret" positionX="650" positionY="200"/>
+<Connection from="6/yok" to="2/ücret" with="concession"/>
+<Word name="1/ver" positionX="550" positionY="300"/>
+<Connection from="2/ücret" to="1/ver"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/ver" to="ben" with="poss"/>
+<Word name="5/hizmet" positionX="750" positionY="200"/>
+<Connection from="6/yok" to="5/hizmet"/>
+<Word name="4/bekle" positionX="650" positionY="300"/>
+<Connection from="5/hizmet" to="4/bekle"/>
+<Connection from="4/bekle" to="ben" with="poss"/>
+</Amr>

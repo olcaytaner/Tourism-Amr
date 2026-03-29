@@ -1,0 +1,44 @@
+<Amr>
+<Word name="17/ol" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="17/ol" to="o" with="ARG0"/>
+<Word name="16/karşıla" positionX="750" positionY="200"/>
+<Connection from="17/ol" to="16/karşıla"/>
+<Connection from="16/karşıla" to="o" with="ARG0"/>
+<Word name="15/et" positionX="750" positionY="300"/>
+<Connection from="16/karşıla" to="15/et"/>
+<Word name="13/gerek" positionX="650" positionY="400"/>
+<Connection from="15/et" to="13/gerek"/>
+<Word name="12/al" positionX="550" positionY="500"/>
+<Connection from="13/gerek" to="12/al"/>
+<Connection from="12/al" to="o" with="ARG0"/>
+<Connection from="12/al" to="o" with="poss"/>
+<Word name="3/konaklama" positionX="650" positionY="600"/>
+<Connection from="12/al" to="3/konaklama"/>
+<Word name="biz" positionX="550" positionY="700"/>
+<Connection from="3/konaklama" to="biz" with="poss"/>
+<Word name="2/geç" positionX="650" positionY="700"/>
+<Connection from="3/konaklama" to="2/geç" with="mod"/>
+<Word name="1/2" positionX="550" positionY="800"/>
+<Connection from="2/geç" to="1/2"/>
+<Word name="4/da" positionX="750" positionY="700"/>
+<Connection from="3/konaklama" to="4/da"/>
+<Word name="and" positionX="750" positionY="600"/>
+<Connection from="12/al" to="and"/>
+<Word name="10/tavuk" positionX="650" positionY="700"/>
+<Connection from="and" to="10/tavuk" with="op1"/>
+<Word name="9/geç" positionX="550" positionY="800"/>
+<Connection from="10/tavuk" to="9/geç" with="mod"/>
+<Word name="8/1" positionX="450" positionY="900"/>
+<Connection from="9/geç" to="8/1"/>
+<Word name="11/ile" positionX="650" positionY="800"/>
+<Connection from="10/tavuk" to="11/ile"/>
+<Word name="7/balık" positionX="750" positionY="700"/>
+<Connection from="and" to="7/balık" with="op2"/>
+<Word name="6/gece" positionX="650" positionY="800"/>
+<Connection from="7/balık" to="6/gece" with="mod"/>
+<Word name="5/1" positionX="550" positionY="900"/>
+<Connection from="6/gece" to="5/1"/>
+<Word name="14/günlük" positionX="750" positionY="400"/>
+<Connection from="15/et" to="14/günlük" with="mod"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/git" positionX="750" positionY="100"/>
+<Word name="2/rezervasyon" positionX="650" positionY="200"/>
+<Connection from="3/git" to="2/rezervasyon" with="instrument"/>
+<Word name="1/erken" positionX="550" positionY="300"/>
+<Connection from="2/rezervasyon" to="1/erken" with="mod"/>
+</Amr>

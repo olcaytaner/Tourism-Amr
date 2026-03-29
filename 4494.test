@@ -1,0 +1,43 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="17/de" positionX="650" positionY="200"/>
+<Connection from="and" to="17/de" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="17/de" to="o" with="ARG0"/>
+<Word name="mümkün" positionX="650" positionY="300"/>
+<Connection from="17/de" to="mümkün"/>
+<Word name="16/bul" positionX="550" positionY="400"/>
+<Connection from="mümkün" to="16/bul" with="ARG1"/>
+<Word name="ben" positionX="450" positionY="500"/>
+<Connection from="16/bul" to="ben" with="ARG0"/>
+<Word name="11/kapalı" positionX="550" positionY="500"/>
+<Connection from="16/bul" to="11/kapalı"/>
+<Word name="10/çamaşırhane" positionX="450" positionY="600"/>
+<Connection from="11/kapalı" to="10/çamaşırhane" with="mod"/>
+<Word name="12/ol" positionX="550" positionY="600"/>
+<Connection from="11/kapalı" to="12/ol" with="mod"/>
+<Word name="13/için" positionX="450" positionY="700"/>
+<Connection from="12/ol" to="13/için"/>
+<Word name="15/bu" positionX="650" positionY="500"/>
+<Connection from="16/bul" to="15/bu"/>
+<Word name="14/sadece" positionX="550" positionY="600"/>
+<Connection from="15/bu" to="14/sadece" with="mod"/>
+<Word name="8/gel" positionX="750" positionY="200"/>
+<Connection from="and" to="8/gel" with="op2"/>
+<Word name="2/sonunda" positionX="650" positionY="300"/>
+<Connection from="8/gel" to="2/sonunda" with="manner"/>
+<Word name="1/en" positionX="550" positionY="400"/>
+<Connection from="2/sonunda" to="1/en" with="mod"/>
+<Connection from="8/gel" to="and"/>
+<Word name="6/ile" positionX="650" positionY="400"/>
+<Connection from="and" to="6/ile" with="mod"/>
+<Word name="5/havlu" positionX="750" positionY="400"/>
+<Connection from="and" to="5/havlu" with="mod"/>
+<Word name="4/adet" positionX="650" positionY="500"/>
+<Connection from="5/havlu" to="4/adet" with="mod"/>
+<Word name="3/1" positionX="550" positionY="600"/>
+<Connection from="4/adet" to="3/1"/>
+<Word name="7/yetkili" positionX="850" positionY="300"/>
+<Connection from="8/gel" to="7/yetkili" with="ARG0"/>
+<Connection from="7/yetkili" to="o" with="poss"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/özenli" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="2/özenli" to="o" with="ARG0"/>
+<Word name="1/çok" positionX="750" positionY="200"/>
+<Connection from="2/özenli" to="1/çok" with="degree"/>
+<Word name="-" positionX="850" positionY="200"/>
+<Connection from="2/özenli" to="-" with="polarity"/>
+</Amr>
